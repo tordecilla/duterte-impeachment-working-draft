@@ -1,0 +1,2853 @@
+{
+  "description": "The banana-chip business, disputed receipts, Customs clearance, newly produced bank records and the scheduled continuation of cross-examination.",
+  "language": "en",
+  "segments": [
+    {
+      "citations": [],
+      "heading": "Opening",
+      "id": "P001",
+      "kind": "intro",
+      "text": "This is Working Draft's audio overview of the Impeachment Trial of Vice President Sara Duterte for December 2, 2026. This is a working reference, not an official Senate record."
+    },
+    {
+      "citations": [
+        {
+          "segment_id": "S00628",
+          "start_seconds": 11809.34,
+          "clock": "03:16:49",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S00660",
+          "start_seconds": 12075.02,
+          "clock": "03:21:15",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S00707",
+          "start_seconds": 12405.79,
+          "clock": "03:26:45",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S00711",
+          "start_seconds": 12432.43,
+          "clock": "03:27:12",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S00715",
+          "start_seconds": 12465.66,
+          "clock": "03:27:45",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S00718",
+          "start_seconds": 12481.01,
+          "clock": "03:28:01",
+          "speaker_name": "Atty. Justin Nicol B. Gular"
+        },
+        {
+          "segment_id": "S00719",
+          "start_seconds": 12499.59,
+          "clock": "03:28:19",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S00731",
+          "start_seconds": 12638.94,
+          "clock": "03:30:38",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S00733",
+          "start_seconds": 12669.48,
+          "clock": "03:31:09",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S00737",
+          "start_seconds": 12682.04,
+          "clock": "03:31:22",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S00746",
+          "start_seconds": 12730.66,
+          "clock": "03:32:10",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01118",
+          "start_seconds": 16222.32,
+          "clock": "04:30:22",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S00979",
+          "start_seconds": 14999.87,
+          "clock": "04:09:59",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S00989",
+          "start_seconds": 15038.14,
+          "clock": "04:10:38",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S00992",
+          "start_seconds": 15049.7,
+          "clock": "04:10:49",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01195",
+          "start_seconds": 16860.65,
+          "clock": "04:41:00",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01198",
+          "start_seconds": 16897.02,
+          "clock": "04:41:37",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01393",
+          "start_seconds": 18366.61,
+          "clock": "05:06:06",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01434",
+          "start_seconds": 18676.03,
+          "clock": "05:11:16",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01479",
+          "start_seconds": 19050.9,
+          "clock": "05:17:30",
+          "speaker_name": "Atty. Justin Nicol B. Gular"
+        },
+        {
+          "segment_id": "S01362",
+          "start_seconds": 18064.49,
+          "clock": "05:01:04",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01860",
+          "start_seconds": 22128.75,
+          "clock": "06:08:48",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01862",
+          "start_seconds": 22147.91,
+          "clock": "06:09:07",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01864",
+          "start_seconds": 22158.25,
+          "clock": "06:09:18",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01866",
+          "start_seconds": 22170.23,
+          "clock": "06:09:30",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01873",
+          "start_seconds": 22226.3,
+          "clock": "06:10:26",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01515",
+          "start_seconds": 19462.14,
+          "clock": "05:24:22",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01517",
+          "start_seconds": 19515.21,
+          "clock": "05:25:15",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01521",
+          "start_seconds": 19567.4,
+          "clock": "05:26:07",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01522",
+          "start_seconds": 19582.47,
+          "clock": "05:26:22",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S02652",
+          "start_seconds": 27885.58,
+          "clock": "07:44:45",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S02659",
+          "start_seconds": 27907.0,
+          "clock": "07:45:07",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01573",
+          "start_seconds": 20069.71,
+          "clock": "05:34:29",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01577",
+          "start_seconds": 20119.34,
+          "clock": "05:35:19",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01581",
+          "start_seconds": 20163.79,
+          "clock": "05:36:03",
+          "speaker_name": "Atty. Justin Nicol B. Gular"
+        },
+        {
+          "segment_id": "S01583",
+          "start_seconds": 20193.0,
+          "clock": "05:36:33",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01593",
+          "start_seconds": 20291.29,
+          "clock": "05:38:11",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01632",
+          "start_seconds": 20576.22,
+          "clock": "05:42:56",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01636",
+          "start_seconds": 20592.42,
+          "clock": "05:43:12",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S00750",
+          "start_seconds": 12756.9,
+          "clock": "03:32:36",
+          "speaker_name": "Atty. James Bryan Ibrahim A. Alih"
+        },
+        {
+          "segment_id": "S00778",
+          "start_seconds": 13002.34,
+          "clock": "03:36:42",
+          "speaker_name": "Atty. James Bryan Ibrahim A. Alih"
+        },
+        {
+          "segment_id": "S00785",
+          "start_seconds": 13059.07,
+          "clock": "03:37:39",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S01349",
+          "start_seconds": 17939.36,
+          "clock": "04:58:59",
+          "speaker_name": "Atty. James Bryan Ibrahim A. Alih"
+        },
+        {
+          "segment_id": "S01351",
+          "start_seconds": 17971.31,
+          "clock": "04:59:31",
+          "speaker_name": "Atty. James Bryan Ibrahim A. Alih"
+        },
+        {
+          "segment_id": "S02034",
+          "start_seconds": 23609.93,
+          "clock": "06:33:29",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02073",
+          "start_seconds": 23843.43,
+          "clock": "06:37:23",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02149_LG4",
+          "start_seconds": 24708.12,
+          "clock": "06:51:48",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02150",
+          "start_seconds": 24710.22,
+          "clock": "06:51:50",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        }
+      ],
+      "heading": "The business behind the figures",
+      "id": "P002",
+      "kind": "finding",
+      "text": "The day's main testimony came from defense witness Dr. Lourdes Tingson-Lebosada, a dentist and former vice president for operations of Cale88 Foods Corporation. She described running a banana-chip factory, finding overseas customers and keeping production going despite shortages of cash. The prosecution challenged whether customer, shipping and financial records explained the company's receipts. Her bank records became central to the next stage of questioning."
+    },
+    {
+      "citations": [
+        {
+          "segment_id": "S00628",
+          "start_seconds": 11809.34,
+          "clock": "03:16:49",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S00660",
+          "start_seconds": 12075.02,
+          "clock": "03:21:15",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S00707",
+          "start_seconds": 12405.79,
+          "clock": "03:26:45",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S00711",
+          "start_seconds": 12432.43,
+          "clock": "03:27:12",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S00715",
+          "start_seconds": 12465.66,
+          "clock": "03:27:45",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S00718",
+          "start_seconds": 12481.01,
+          "clock": "03:28:01",
+          "speaker_name": "Atty. Justin Nicol B. Gular"
+        },
+        {
+          "segment_id": "S00719",
+          "start_seconds": 12499.59,
+          "clock": "03:28:19",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S00731",
+          "start_seconds": 12638.94,
+          "clock": "03:30:38",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S00733",
+          "start_seconds": 12669.48,
+          "clock": "03:31:09",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S00737",
+          "start_seconds": 12682.04,
+          "clock": "03:31:22",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S00746",
+          "start_seconds": 12730.66,
+          "clock": "03:32:10",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01118",
+          "start_seconds": 16222.32,
+          "clock": "04:30:22",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S00979",
+          "start_seconds": 14999.87,
+          "clock": "04:09:59",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S00989",
+          "start_seconds": 15038.14,
+          "clock": "04:10:38",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S00992",
+          "start_seconds": 15049.7,
+          "clock": "04:10:49",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01195",
+          "start_seconds": 16860.65,
+          "clock": "04:41:00",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01198",
+          "start_seconds": 16897.02,
+          "clock": "04:41:37",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01393",
+          "start_seconds": 18366.61,
+          "clock": "05:06:06",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01434",
+          "start_seconds": 18676.03,
+          "clock": "05:11:16",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01479",
+          "start_seconds": 19050.9,
+          "clock": "05:17:30",
+          "speaker_name": "Atty. Justin Nicol B. Gular"
+        },
+        {
+          "segment_id": "S01362",
+          "start_seconds": 18064.49,
+          "clock": "05:01:04",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01860",
+          "start_seconds": 22128.75,
+          "clock": "06:08:48",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01862",
+          "start_seconds": 22147.91,
+          "clock": "06:09:07",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01864",
+          "start_seconds": 22158.25,
+          "clock": "06:09:18",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01866",
+          "start_seconds": 22170.23,
+          "clock": "06:09:30",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01873",
+          "start_seconds": 22226.3,
+          "clock": "06:10:26",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S00614",
+          "start_seconds": 11587.16,
+          "clock": "03:13:07",
+          "speaker_name": "Atty. Justin Nicol B. Gular"
+        },
+        {
+          "segment_id": "S00615",
+          "start_seconds": 11622.66,
+          "clock": "03:13:42",
+          "speaker_name": "Atty. Justin Nicol B. Gular"
+        },
+        {
+          "segment_id": "S00616",
+          "start_seconds": 11643.52,
+          "clock": "03:14:03",
+          "speaker_name": "Atty. Justin Nicol B. Gular"
+        },
+        {
+          "segment_id": "S00617",
+          "start_seconds": 11662.12,
+          "clock": "03:14:22",
+          "speaker_name": "Atty. Justin Nicol B. Gular"
+        },
+        {
+          "segment_id": "S00618",
+          "start_seconds": 11691.94,
+          "clock": "03:14:51",
+          "speaker_name": "Atty. Justin Nicol B. Gular"
+        },
+        {
+          "segment_id": "S00619",
+          "start_seconds": 11720.17,
+          "clock": "03:15:20",
+          "speaker_name": "Atty. Justin Nicol B. Gular"
+        }
+      ],
+      "heading": "Operations and financing",
+      "id": "P003",
+      "kind": "finding",
+      "text": "Tingson-Lebosada said she ran the business while Atty. Manases R. Carpio provided financing. She said Vice President Sara Zimmerman Duterte, her dental patient, had no company involvement. She described building the factory in Tagum City and meeting buyers through food exhibitions. Invoices, packing lists and shipping documents featured in her account of sales to China, Ukraine and Russia. Defense counsel Atty. Justin Nicol B. Gular offered her testimony to establish a legitimate exporter and rebut the unexplained-wealth allegations under Article Two."
+    },
+    {
+      "citations": [
+        {
+          "segment_id": "S00628",
+          "start_seconds": 11809.34,
+          "clock": "03:16:49",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S00660",
+          "start_seconds": 12075.02,
+          "clock": "03:21:15",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S00707",
+          "start_seconds": 12405.79,
+          "clock": "03:26:45",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S00711",
+          "start_seconds": 12432.43,
+          "clock": "03:27:12",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S00715",
+          "start_seconds": 12465.66,
+          "clock": "03:27:45",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S00718",
+          "start_seconds": 12481.01,
+          "clock": "03:28:01",
+          "speaker_name": "Atty. Justin Nicol B. Gular"
+        },
+        {
+          "segment_id": "S00719",
+          "start_seconds": 12499.59,
+          "clock": "03:28:19",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S00731",
+          "start_seconds": 12638.94,
+          "clock": "03:30:38",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S00733",
+          "start_seconds": 12669.48,
+          "clock": "03:31:09",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S00737",
+          "start_seconds": 12682.04,
+          "clock": "03:31:22",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S00746",
+          "start_seconds": 12730.66,
+          "clock": "03:32:10",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01118",
+          "start_seconds": 16222.32,
+          "clock": "04:30:22",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S00979",
+          "start_seconds": 14999.87,
+          "clock": "04:09:59",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S00989",
+          "start_seconds": 15038.14,
+          "clock": "04:10:38",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S00992",
+          "start_seconds": 15049.7,
+          "clock": "04:10:49",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01195",
+          "start_seconds": 16860.65,
+          "clock": "04:41:00",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01198",
+          "start_seconds": 16897.02,
+          "clock": "04:41:37",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01393",
+          "start_seconds": 18366.61,
+          "clock": "05:06:06",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01434",
+          "start_seconds": 18676.03,
+          "clock": "05:11:16",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01479",
+          "start_seconds": 19050.9,
+          "clock": "05:17:30",
+          "speaker_name": "Atty. Justin Nicol B. Gular"
+        },
+        {
+          "segment_id": "S01362",
+          "start_seconds": 18064.49,
+          "clock": "05:01:04",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01860",
+          "start_seconds": 22128.75,
+          "clock": "06:08:48",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01862",
+          "start_seconds": 22147.91,
+          "clock": "06:09:07",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01864",
+          "start_seconds": 22158.25,
+          "clock": "06:09:18",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01866",
+          "start_seconds": 22170.23,
+          "clock": "06:09:30",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01873",
+          "start_seconds": 22226.3,
+          "clock": "06:10:26",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01515",
+          "start_seconds": 19462.14,
+          "clock": "05:24:22",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01517",
+          "start_seconds": 19515.21,
+          "clock": "05:25:15",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01521",
+          "start_seconds": 19567.4,
+          "clock": "05:26:07",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01522",
+          "start_seconds": 19582.47,
+          "clock": "05:26:22",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S02652",
+          "start_seconds": 27885.58,
+          "clock": "07:44:45",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S02659",
+          "start_seconds": 27907.0,
+          "clock": "07:45:07",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01573",
+          "start_seconds": 20069.71,
+          "clock": "05:34:29",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01577",
+          "start_seconds": 20119.34,
+          "clock": "05:35:19",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01581",
+          "start_seconds": 20163.79,
+          "clock": "05:36:03",
+          "speaker_name": "Atty. Justin Nicol B. Gular"
+        },
+        {
+          "segment_id": "S01583",
+          "start_seconds": 20193.0,
+          "clock": "05:36:33",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01593",
+          "start_seconds": 20291.29,
+          "clock": "05:38:11",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01632",
+          "start_seconds": 20576.22,
+          "clock": "05:42:56",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01636",
+          "start_seconds": 20592.42,
+          "clock": "05:43:12",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        }
+      ],
+      "heading": "Sales, losses and working capital",
+      "id": "P004",
+      "kind": "finding",
+      "text": "Her account drew a sharp distinction between sales and profit. Tingson-Lebosada said production and operating costs left Cale88 losing money, and Carpio received no income from it in 2022 through 2025. Buyers paid half in advance, with balances and other buyers' advances helping finance production. She also used dental earnings and short supplier credit. She said the shortage of working capital drove her decision to sell. Challenged about reported payments of 11.35 million pesos from Carpio, she said she received ten million pesos through separate checks as factory capital."
+    },
+    {
+      "citations": [
+        {
+          "segment_id": "S02290",
+          "start_seconds": 25716.5,
+          "clock": "07:08:36",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S02300",
+          "start_seconds": 25784.05,
+          "clock": "07:09:44",
+          "speaker_name": "Atty. James Bryan Ibrahim A. Alih"
+        },
+        {
+          "segment_id": "S02301",
+          "start_seconds": 25795.85,
+          "clock": "07:09:55",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S02314",
+          "start_seconds": 25904.89,
+          "clock": "07:11:44",
+          "speaker_name": "Atty. James Bryan Ibrahim A. Alih"
+        },
+        {
+          "segment_id": "S02315",
+          "start_seconds": 25923.73,
+          "clock": "07:12:03",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S02323",
+          "start_seconds": 25981.75,
+          "clock": "07:13:01",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S02325",
+          "start_seconds": 26004.33,
+          "clock": "07:13:24",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S02333",
+          "start_seconds": 26049.38,
+          "clock": "07:14:09",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S02358",
+          "start_seconds": 26230.83,
+          "clock": "07:17:10",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S02366",
+          "start_seconds": 26324.09,
+          "clock": "07:18:44",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S02376",
+          "start_seconds": 26365.58,
+          "clock": "07:19:25",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S02444",
+          "start_seconds": 26726.09,
+          "clock": "07:25:26",
+          "speaker_name": "Atty. James Bryan Ibrahim A. Alih"
+        },
+        {
+          "segment_id": "S02447",
+          "start_seconds": 26748.16,
+          "clock": "07:25:48",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S02454",
+          "start_seconds": 26763.18,
+          "clock": "07:26:03",
+          "speaker_name": "Atty. James Bryan Ibrahim A. Alih"
+        },
+        {
+          "segment_id": "S02454_L2",
+          "start_seconds": 26781.24,
+          "clock": "07:26:21",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S02686",
+          "start_seconds": 27996.37,
+          "clock": "07:46:36",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S02688",
+          "start_seconds": 27999.83,
+          "clock": "07:46:39",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S02598",
+          "start_seconds": 27630.35,
+          "clock": "07:40:30",
+          "speaker_name": "Atty. James Bryan Ibrahim A. Alih"
+        },
+        {
+          "segment_id": "S02607",
+          "start_seconds": 27693.24,
+          "clock": "07:41:33",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S02711",
+          "start_seconds": 28086.79,
+          "clock": "07:48:06",
+          "speaker_name": "Atty. James Bryan Ibrahim A. Alih"
+        },
+        {
+          "segment_id": "S02712",
+          "start_seconds": 28098.71,
+          "clock": "07:48:18",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S02714",
+          "start_seconds": 28103.71,
+          "clock": "07:48:23",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S02732",
+          "start_seconds": 28274.31,
+          "clock": "07:51:14",
+          "speaker_name": "Atty. James Bryan Ibrahim A. Alih"
+        },
+        {
+          "segment_id": "S02733",
+          "start_seconds": 28286.02,
+          "clock": "07:51:26",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S02140_L2",
+          "start_seconds": 24579.81,
+          "clock": "06:49:39",
+          "speaker_name": "Atty. Justin Nicol B. Gular"
+        },
+        {
+          "segment_id": "S02143",
+          "start_seconds": 24593.13,
+          "clock": "06:49:53",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02279",
+          "start_seconds": 25564.52,
+          "clock": "07:06:04",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02286_L2",
+          "start_seconds": 25643.56,
+          "clock": "07:07:23",
+          "speaker_name": "Atty. James Bryan Ibrahim A. Alih"
+        },
+        {
+          "segment_id": "S02727",
+          "start_seconds": 28157.21,
+          "clock": "07:49:17",
+          "speaker_name": "Atty. James Bryan Ibrahim A. Alih"
+        }
+      ],
+      "heading": "The challenge to source records",
+      "id": "P005",
+      "kind": "finding",
+      "text": "Private prosecutor Atty. James Bryan Ibrahim A. Alih pressed the supporting paperwork. Tingson-Lebosada said customers negotiated through WeChat or WhatsApp, and Cale88 prepared pro forma invoices for buyers to seal and return. She acknowledged supplying no customer purchase orders, release or delivery orders, or messages confirming receipt of goods. She said contracts covered the half-and-half payment arrangement, but she had not brought them. Asked about financial statements, she acknowledged no trade receivables and said she did not know how accountants presented supplier credit, while identifying her signature on management's responsibility statement."
+    },
+    {
+      "citations": [
+        {
+          "segment_id": "S00234",
+          "start_seconds": 3243.13,
+          "clock": "00:54:03",
+          "speaker_name": "Atty. Agaton Teodoro O. Uvero"
+        },
+        {
+          "segment_id": "S00235",
+          "start_seconds": 3253.75,
+          "clock": "00:54:13",
+          "speaker_name": "Atty. Agaton Teodoro O. Uvero"
+        },
+        {
+          "segment_id": "S00327",
+          "start_seconds": 3905.69,
+          "clock": "01:05:05",
+          "speaker_name": "Atty. Agaton Teodoro O. Uvero"
+        },
+        {
+          "segment_id": "S00345",
+          "start_seconds": 3970.25,
+          "clock": "01:06:10",
+          "speaker_name": "Atty. Agaton Teodoro O. Uvero"
+        },
+        {
+          "segment_id": "S00498_E2",
+          "start_seconds": 5389.27,
+          "clock": "01:29:49",
+          "speaker_name": "Sen. Joel Villanueva"
+        },
+        {
+          "segment_id": "S00500",
+          "start_seconds": 5394.6900000000005,
+          "clock": "01:29:54",
+          "speaker_name": "Atty. Agaton Teodoro O. Uvero"
+        },
+        {
+          "segment_id": "S00352_E2",
+          "start_seconds": 4113.4400000000005,
+          "clock": "01:08:33",
+          "speaker_name": "Atty. Agaton Teodoro O. Uvero"
+        },
+        {
+          "segment_id": "S00381",
+          "start_seconds": 4342.38,
+          "clock": "01:12:22",
+          "speaker_name": "Atty. Benjamin Tolosa Jr."
+        },
+        {
+          "segment_id": "S00383",
+          "start_seconds": 4361.0,
+          "clock": "01:12:41",
+          "speaker_name": "Atty. Agaton Teodoro O. Uvero"
+        }
+      ],
+      "heading": "What Customs could verify",
+      "id": "P006",
+      "kind": "finding",
+      "text": "Earlier, defense witness Atty. Agaton Teodoro O. Uvero, Customs deputy commissioner for the Assessment and Operations Coordinating Group, described 82 transactions with proper export declarations and authority to load. Uvero said the documents and clearance process together strongly supported exportation. But Customs had not physically inspected the yellow-lane cargo, so he could not verify that the containers held banana chips. Uvero also said he had neither read nor watched the forensic report attributed to Atty. Alexander B. Cabrera, which the defense sought to rebut."
+    },
+    {
+      "citations": [
+        {
+          "segment_id": "S00397_E4",
+          "start_seconds": 4458.37,
+          "clock": "01:14:18",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S00415",
+          "start_seconds": 4617.42,
+          "clock": "01:16:57",
+          "speaker_name": "Atty. Agaton Teodoro O. Uvero"
+        },
+        {
+          "segment_id": "S00431_E3",
+          "start_seconds": 4690.7,
+          "clock": "01:18:10",
+          "speaker_name": "Atty. Agaton Teodoro O. Uvero"
+        },
+        {
+          "segment_id": "S00438",
+          "start_seconds": 4728.49,
+          "clock": "01:18:48",
+          "speaker_name": "Atty. Agaton Teodoro O. Uvero"
+        },
+        {
+          "segment_id": "S00444",
+          "start_seconds": 4749.0599999999995,
+          "clock": "01:19:09",
+          "speaker_name": "Atty. Agaton Teodoro O. Uvero"
+        },
+        {
+          "segment_id": "S00450",
+          "start_seconds": 4771.76,
+          "clock": "01:19:31",
+          "speaker_name": "Sen. Raffy T. Tulfo"
+        },
+        {
+          "segment_id": "S00460",
+          "start_seconds": 4870.99,
+          "clock": "01:21:10",
+          "speaker_name": "Atty. Agaton Teodoro O. Uvero"
+        },
+        {
+          "segment_id": "S00464",
+          "start_seconds": 4895.88,
+          "clock": "01:21:35",
+          "speaker_name": "Atty. Agaton Teodoro O. Uvero"
+        },
+        {
+          "segment_id": "S00467",
+          "start_seconds": 4937.08,
+          "clock": "01:22:17",
+          "speaker_name": "Sen. Raffy T. Tulfo"
+        },
+        {
+          "segment_id": "S00470",
+          "start_seconds": 5038.12,
+          "clock": "01:23:58",
+          "speaker_name": "Atty. Agaton Teodoro O. Uvero"
+        },
+        {
+          "segment_id": "S00477",
+          "start_seconds": 5057.92,
+          "clock": "01:24:17",
+          "speaker_name": "Atty. Agaton Teodoro O. Uvero"
+        },
+        {
+          "segment_id": "S00543",
+          "start_seconds": 5803.59,
+          "clock": "01:36:43",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S00551",
+          "start_seconds": 5863.1,
+          "clock": "01:37:43",
+          "speaker_name": "Atty. Agaton Teodoro O. Uvero"
+        },
+        {
+          "segment_id": "S00559",
+          "start_seconds": 5883.67,
+          "clock": "01:38:03",
+          "speaker_name": "Atty. Agaton Teodoro O. Uvero"
+        },
+        {
+          "segment_id": "S00527",
+          "start_seconds": 5667.54,
+          "clock": "01:34:27",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02100_L2",
+          "start_seconds": 24090.26,
+          "clock": "06:41:30",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02167",
+          "start_seconds": 24830.05,
+          "clock": "06:53:50",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02661",
+          "start_seconds": 27922.12,
+          "clock": "07:45:22",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02785",
+          "start_seconds": 28999.72,
+          "clock": "08:03:19",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02840",
+          "start_seconds": 29759.86,
+          "clock": "08:15:59",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S00528",
+          "start_seconds": 5673.64,
+          "clock": "01:34:33",
+          "speaker_name": "Sen. Erwin Tulfo"
+        },
+        {
+          "segment_id": "S00529",
+          "start_seconds": 5685.98,
+          "clock": "01:34:45",
+          "speaker_name": "Atty. Agaton Teodoro O. Uvero"
+        },
+        {
+          "segment_id": "S00533",
+          "start_seconds": 5697.32,
+          "clock": "01:34:57",
+          "speaker_name": "Atty. Agaton Teodoro O. Uvero"
+        },
+        {
+          "segment_id": "S00535",
+          "start_seconds": 5703.77,
+          "clock": "01:35:03",
+          "speaker_name": "Atty. Agaton Teodoro O. Uvero"
+        },
+        {
+          "segment_id": "S00537",
+          "start_seconds": 5727.0,
+          "clock": "01:35:27",
+          "speaker_name": "Atty. Agaton Teodoro O. Uvero"
+        },
+        {
+          "segment_id": "S00539",
+          "start_seconds": 5734.96,
+          "clock": "01:35:34",
+          "speaker_name": "Atty. Agaton Teodoro O. Uvero"
+        },
+        {
+          "segment_id": "S00540",
+          "start_seconds": 5735.84,
+          "clock": "01:35:35",
+          "speaker_name": "Sen. Erwin Tulfo"
+        },
+        {
+          "segment_id": "S02102",
+          "start_seconds": 24113.82,
+          "clock": "06:41:53",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S02103",
+          "start_seconds": 24138.34,
+          "clock": "06:42:18",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S02104",
+          "start_seconds": 24147.4,
+          "clock": "06:42:27",
+          "speaker_name": "Sen. Erwin Tulfo"
+        },
+        {
+          "segment_id": "S02105",
+          "start_seconds": 24217.65,
+          "clock": "06:43:37",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S02107",
+          "start_seconds": 24254.9,
+          "clock": "06:44:14",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S02169",
+          "start_seconds": 24844.71,
+          "clock": "06:54:04",
+          "speaker_name": "Sen. Erwin Tulfo"
+        },
+        {
+          "segment_id": "S02176",
+          "start_seconds": 24924.95,
+          "clock": "06:55:24",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S02191",
+          "start_seconds": 24982.7,
+          "clock": "06:56:22",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02200",
+          "start_seconds": 25028.8,
+          "clock": "06:57:08",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S02202",
+          "start_seconds": 25035.74,
+          "clock": "06:57:15",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S02663",
+          "start_seconds": 27939.09,
+          "clock": "07:45:39",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S02665",
+          "start_seconds": 27943.65,
+          "clock": "07:45:43",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S02675",
+          "start_seconds": 27967.56,
+          "clock": "07:46:07",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S02681",
+          "start_seconds": 27978.96,
+          "clock": "07:46:18",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S02786",
+          "start_seconds": 29002.74,
+          "clock": "08:03:22",
+          "speaker_name": "Sen. Erwin Tulfo"
+        },
+        {
+          "segment_id": "S02837",
+          "start_seconds": 29559.02,
+          "clock": "08:12:39",
+          "speaker_name": "Sen. Pia S. Cayetano"
+        },
+        {
+          "segment_id": "S02841",
+          "start_seconds": 29775.14,
+          "clock": "08:16:15",
+          "speaker_name": "Sen. Erwin Tulfo"
+        },
+        {
+          "segment_id": "S00218",
+          "start_seconds": 2990.74,
+          "clock": "00:49:50",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S00219_E2",
+          "start_seconds": 3123.49,
+          "clock": "00:52:03",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S00486",
+          "start_seconds": 5178.82,
+          "clock": "01:26:18",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S00488",
+          "start_seconds": 5224.47,
+          "clock": "01:27:04",
+          "speaker_name": "Sen. Joel Villanueva"
+        },
+        {
+          "segment_id": "S00492",
+          "start_seconds": 5299.98,
+          "clock": "01:28:19",
+          "speaker_name": "Atty. Agaton Teodoro O. Uvero"
+        },
+        {
+          "segment_id": "S00492_E3",
+          "start_seconds": 5356.88,
+          "clock": "01:29:16",
+          "speaker_name": "Atty. Agaton Teodoro O. Uvero"
+        },
+        {
+          "segment_id": "S00494",
+          "start_seconds": 5373.09,
+          "clock": "01:29:33",
+          "speaker_name": "Atty. Agaton Teodoro O. Uvero"
+        },
+        {
+          "segment_id": "S00498",
+          "start_seconds": 5388.57,
+          "clock": "01:29:48",
+          "speaker_name": "Atty. Agaton Teodoro O. Uvero"
+        },
+        {
+          "segment_id": "S00500",
+          "start_seconds": 5394.6900000000005,
+          "clock": "01:29:54",
+          "speaker_name": "Atty. Agaton Teodoro O. Uvero"
+        },
+        {
+          "segment_id": "S00506_E2",
+          "start_seconds": 5497.78,
+          "clock": "01:31:37",
+          "speaker_name": "Atty. Agaton Teodoro O. Uvero"
+        },
+        {
+          "segment_id": "S00511",
+          "start_seconds": 5512.81,
+          "clock": "01:31:52",
+          "speaker_name": "Atty. Agaton Teodoro O. Uvero"
+        },
+        {
+          "segment_id": "S00513",
+          "start_seconds": 5534.57,
+          "clock": "01:32:14",
+          "speaker_name": "Atty. Agaton Teodoro O. Uvero"
+        },
+        {
+          "segment_id": "S00515",
+          "start_seconds": 5557.01,
+          "clock": "01:32:37",
+          "speaker_name": "Atty. Agaton Teodoro O. Uvero"
+        },
+        {
+          "segment_id": "S00518",
+          "start_seconds": 5576.57,
+          "clock": "01:32:56",
+          "speaker_name": "Atty. Agaton Teodoro O. Uvero"
+        },
+        {
+          "segment_id": "S00520",
+          "start_seconds": 5608.74,
+          "clock": "01:33:28",
+          "speaker_name": "Atty. Agaton Teodoro O. Uvero"
+        },
+        {
+          "segment_id": "S00522",
+          "start_seconds": 5644.99,
+          "clock": "01:34:04",
+          "speaker_name": "Atty. Agaton Teodoro O. Uvero"
+        },
+        {
+          "segment_id": "S00524",
+          "start_seconds": 5655.71,
+          "clock": "01:34:15",
+          "speaker_name": "Atty. Agaton Teodoro O. Uvero"
+        },
+        {
+          "segment_id": "S01681",
+          "start_seconds": 20932.28,
+          "clock": "05:48:52",
+          "speaker_name": "Atty. Justin Nicol B. Gular"
+        },
+        {
+          "segment_id": "S01683",
+          "start_seconds": 20969.24,
+          "clock": "05:49:29",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01687",
+          "start_seconds": 21016.53,
+          "clock": "05:50:16",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S02245_LG1",
+          "start_seconds": 25268.42,
+          "clock": "07:01:08",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02246",
+          "start_seconds": 25283.93,
+          "clock": "07:01:23",
+          "speaker_name": "Sen. Joel Villanueva"
+        },
+        {
+          "segment_id": "S02247",
+          "start_seconds": 25354.38,
+          "clock": "07:02:34",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S02249",
+          "start_seconds": 25371.11,
+          "clock": "07:02:51",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S02255",
+          "start_seconds": 25394.37,
+          "clock": "07:03:14",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S02257",
+          "start_seconds": 25400.17,
+          "clock": "07:03:20",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S02259",
+          "start_seconds": 25409.93,
+          "clock": "07:03:29",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S02262",
+          "start_seconds": 25428.17,
+          "clock": "07:03:48",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S02266",
+          "start_seconds": 25446.51,
+          "clock": "07:04:06",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        }
+      ],
+      "heading": "Clearance and inspection",
+      "id": "P007",
+      "kind": "finding",
+      "text": "Senator-judges Sen. Raffy T. Tulfo and Sen. Erwin Tulfo tested the limits of that clearance. Raffy Tulfo raised possible ghost exports and containers with chips in front and other material behind. Uvero accepted that possibility and described Customs' limited access after yard entry. Erwin Tulfo questioned cargo verification and possible trade-based money laundering. Sen. Joel Villanueva pursued shipment verification and company records. Uvero described documentary examination rather than physical inspection, while identifying limits in the ownership and agent information available to Customs."
+    },
+    {
+      "citations": [
+        {
+          "segment_id": "S00386",
+          "start_seconds": 4385.47,
+          "clock": "01:13:05",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S00387_E3",
+          "start_seconds": 4410.13,
+          "clock": "01:13:30",
+          "speaker_name": "Sen. Panfilo “Ping” M. Lacson"
+        },
+        {
+          "segment_id": "S00387_E4",
+          "start_seconds": 4414.15,
+          "clock": "01:13:34",
+          "speaker_name": "Atty. Agaton Teodoro O. Uvero"
+        },
+        {
+          "segment_id": "S00390",
+          "start_seconds": 4421.2,
+          "clock": "01:13:41",
+          "speaker_name": "Atty. Agaton Teodoro O. Uvero"
+        },
+        {
+          "segment_id": "S00396",
+          "start_seconds": 4444.95,
+          "clock": "01:14:04",
+          "speaker_name": "Atty. Agaton Teodoro O. Uvero"
+        },
+        {
+          "segment_id": "S01978",
+          "start_seconds": 22915.68,
+          "clock": "06:21:55",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S01983",
+          "start_seconds": 22944.33,
+          "clock": "06:22:24",
+          "speaker_name": "Sen. Panfilo “Ping” M. Lacson"
+        },
+        {
+          "segment_id": "S01985",
+          "start_seconds": 22996.45,
+          "clock": "06:23:16",
+          "speaker_name": "Sen. Panfilo “Ping” M. Lacson"
+        },
+        {
+          "segment_id": "S01986",
+          "start_seconds": 23014.81,
+          "clock": "06:23:34",
+          "speaker_name": "Sen. Panfilo “Ping” M. Lacson"
+        },
+        {
+          "segment_id": "S01994",
+          "start_seconds": 23118.31,
+          "clock": "06:25:18",
+          "speaker_name": "Sen. Panfilo “Ping” M. Lacson"
+        },
+        {
+          "segment_id": "S01987",
+          "start_seconds": 23049.5,
+          "clock": "06:24:09",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01995",
+          "start_seconds": 23137.61,
+          "clock": "06:25:37",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01996",
+          "start_seconds": 23141.21,
+          "clock": "06:25:41",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01997",
+          "start_seconds": 23143.41,
+          "clock": "06:25:43",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01993",
+          "start_seconds": 23111.59,
+          "clock": "06:25:11",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S02015",
+          "start_seconds": 23296.46,
+          "clock": "06:28:16",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02016",
+          "start_seconds": 23299.62,
+          "clock": "06:28:19",
+          "speaker_name": "Sen. Panfilo “Ping” M. Lacson"
+        },
+        {
+          "segment_id": "S02017",
+          "start_seconds": 23326.91,
+          "clock": "06:28:46",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02238",
+          "start_seconds": 25195.87,
+          "clock": "06:59:55",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02239",
+          "start_seconds": 25200.0,
+          "clock": "07:00:00",
+          "speaker_name": "Sen. Panfilo “Ping” M. Lacson"
+        },
+        {
+          "segment_id": "S02240",
+          "start_seconds": 25232.27,
+          "clock": "07:00:32",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02243_L2",
+          "start_seconds": 25245.89,
+          "clock": "07:00:45",
+          "speaker_name": "Sen. Panfilo “Ping” M. Lacson"
+        },
+        {
+          "segment_id": "S02244",
+          "start_seconds": 25253.22,
+          "clock": "07:00:53",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02245",
+          "start_seconds": 25255.56,
+          "clock": "07:00:55",
+          "speaker_name": "Sen. Panfilo “Ping” M. Lacson"
+        },
+        {
+          "segment_id": "S02787",
+          "start_seconds": 29043.4,
+          "clock": "08:04:03",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02793",
+          "start_seconds": 29060.89,
+          "clock": "08:04:20",
+          "speaker_name": "Sen. Panfilo “Ping” M. Lacson"
+        },
+        {
+          "segment_id": "S02794",
+          "start_seconds": 29070.72,
+          "clock": "08:04:30",
+          "speaker_name": "Sen. Panfilo “Ping” M. Lacson"
+        },
+        {
+          "segment_id": "S02803",
+          "start_seconds": 29165.8,
+          "clock": "08:06:05",
+          "speaker_name": "Sen. Panfilo “Ping” M. Lacson"
+        },
+        {
+          "segment_id": "S02805",
+          "start_seconds": 29171.12,
+          "clock": "08:06:11",
+          "speaker_name": "Sen. Panfilo “Ping” M. Lacson"
+        },
+        {
+          "segment_id": "S02806",
+          "start_seconds": 29173.66,
+          "clock": "08:06:13",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02811",
+          "start_seconds": 29210.99,
+          "clock": "08:06:50",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S02812",
+          "start_seconds": 29217.85,
+          "clock": "08:06:57",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S00481",
+          "start_seconds": 5083.08,
+          "clock": "01:24:43",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S00483",
+          "start_seconds": 5092.5,
+          "clock": "01:24:52",
+          "speaker_name": "Sen. Juan Miguel “Migz” F. Zubiri"
+        },
+        {
+          "segment_id": "S00486",
+          "start_seconds": 5178.82,
+          "clock": "01:26:18",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S01225",
+          "start_seconds": 17148.08,
+          "clock": "04:45:48",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S01233",
+          "start_seconds": 17174.92,
+          "clock": "04:46:14",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01238",
+          "start_seconds": 17216.05,
+          "clock": "04:46:56",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01240",
+          "start_seconds": 17225.77,
+          "clock": "04:47:05",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01743",
+          "start_seconds": 21307.55,
+          "clock": "05:55:07",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S01745",
+          "start_seconds": 21311.27,
+          "clock": "05:55:11",
+          "speaker_name": "Sen. Juan Miguel “Migz” F. Zubiri"
+        },
+        {
+          "segment_id": "S01746",
+          "start_seconds": 21336.0,
+          "clock": "05:55:36",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S02018",
+          "start_seconds": 23329.45,
+          "clock": "06:28:49",
+          "speaker_name": "Sen. Juan Miguel “Migz” F. Zubiri"
+        },
+        {
+          "segment_id": "S02019",
+          "start_seconds": 23362.83,
+          "clock": "06:29:22",
+          "speaker_name": "Sen. Juan Miguel “Migz” F. Zubiri"
+        },
+        {
+          "segment_id": "S02020",
+          "start_seconds": 23457.19,
+          "clock": "06:30:57",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02037",
+          "start_seconds": 23643.28,
+          "clock": "06:34:03",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S02832",
+          "start_seconds": 29391.12,
+          "clock": "08:09:51",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02835",
+          "start_seconds": 29426.16,
+          "clock": "08:10:26",
+          "speaker_name": "Sen. Juan Miguel “Migz” F. Zubiri"
+        },
+        {
+          "segment_id": "S02836",
+          "start_seconds": 29554.97,
+          "clock": "08:12:34",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        }
+      ],
+      "heading": "Where the money came from",
+      "id": "P008",
+      "kind": "finding",
+      "text": "The financial questions then turned on differences between recorded sales, export values and incoming money. Sen. Panfilo “Ping” M. Lacson compared roughly 208.5 million pesos in tax-reported sales, 237.9 million in Customs value and 368.8 million in foreign remittances reported by the Anti-Money Laundering Council, or AMLC. Sen. Juan Miguel “Migz” F. Zubiri separately questioned a much larger overall-inflow figure against calculated sales, and sought checks on account opening and signatories. Tingson-Lebosada offered bank records to answer the discrepancies."
+    },
+    {
+      "citations": [
+        {
+          "segment_id": "S02215",
+          "start_seconds": 25103.88,
+          "clock": "06:58:23",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02216",
+          "start_seconds": 25106.96,
+          "clock": "06:58:26",
+          "speaker_name": "Sen. Sherwin T. Gatchalian"
+        },
+        {
+          "segment_id": "S02218",
+          "start_seconds": 25120.76,
+          "clock": "06:58:40",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S02221",
+          "start_seconds": 25142.48,
+          "clock": "06:59:02",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S02223",
+          "start_seconds": 25147.97,
+          "clock": "06:59:07",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S02228",
+          "start_seconds": 25152.71,
+          "clock": "06:59:12",
+          "speaker_name": "Sen. Sherwin T. Gatchalian"
+        },
+        {
+          "segment_id": "S02229",
+          "start_seconds": 25158.43,
+          "clock": "06:59:18",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S02230",
+          "start_seconds": 25160.09,
+          "clock": "06:59:20",
+          "speaker_name": "Sen. Sherwin T. Gatchalian"
+        },
+        {
+          "segment_id": "S02231",
+          "start_seconds": 25163.69,
+          "clock": "06:59:23",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S02232",
+          "start_seconds": 25165.01,
+          "clock": "06:59:25",
+          "speaker_name": "Sen. Sherwin T. Gatchalian"
+        },
+        {
+          "segment_id": "S02233",
+          "start_seconds": 25166.37,
+          "clock": "06:59:26",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S02234",
+          "start_seconds": 25170.01,
+          "clock": "06:59:30",
+          "speaker_name": "Sen. Sherwin T. Gatchalian"
+        },
+        {
+          "segment_id": "S02236",
+          "start_seconds": 25182.62,
+          "clock": "06:59:42",
+          "speaker_name": "Sen. Sherwin T. Gatchalian"
+        },
+        {
+          "segment_id": "S02237",
+          "start_seconds": 25193.01,
+          "clock": "06:59:53",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01768",
+          "start_seconds": 21513.94,
+          "clock": "05:58:33",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S01769_M5",
+          "start_seconds": 21530.37,
+          "clock": "05:58:50",
+          "speaker_name": "Sen. Risa Hontiveros"
+        },
+        {
+          "segment_id": "S01770",
+          "start_seconds": 21550.89,
+          "clock": "05:59:10",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01775",
+          "start_seconds": 21587.44,
+          "clock": "05:59:47",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01777",
+          "start_seconds": 21605.44,
+          "clock": "06:00:05",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S02143",
+          "start_seconds": 24593.13,
+          "clock": "06:49:53",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02144",
+          "start_seconds": 24603.37,
+          "clock": "06:50:03",
+          "speaker_name": "Sen. Risa Hontiveros"
+        },
+        {
+          "segment_id": "S02146",
+          "start_seconds": 24649.64,
+          "clock": "06:50:49",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S02148",
+          "start_seconds": 24682.04,
+          "clock": "06:51:22",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S02150",
+          "start_seconds": 24710.22,
+          "clock": "06:51:50",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02759",
+          "start_seconds": 28639.66,
+          "clock": "07:57:19",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02762",
+          "start_seconds": 28713.03,
+          "clock": "07:58:33",
+          "speaker_name": "Sen. Risa Hontiveros"
+        },
+        {
+          "segment_id": "S02763",
+          "start_seconds": 28747.29,
+          "clock": "07:59:07",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S02768",
+          "start_seconds": 28840.65,
+          "clock": "08:00:40",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S02772",
+          "start_seconds": 28883.73,
+          "clock": "08:01:23",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S02776",
+          "start_seconds": 28922.98,
+          "clock": "08:02:02",
+          "speaker_name": "Sen. Risa Hontiveros"
+        },
+        {
+          "segment_id": "S02779",
+          "start_seconds": 28963.04,
+          "clock": "08:02:43",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01799",
+          "start_seconds": 21758.46,
+          "clock": "06:02:38",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S01801",
+          "start_seconds": 21772.51,
+          "clock": "06:02:52",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01808",
+          "start_seconds": 21791.93,
+          "clock": "06:03:11",
+          "speaker_name": "Sen. Francis “Kiko” Pangilinan"
+        },
+        {
+          "segment_id": "S01811",
+          "start_seconds": 21815.93,
+          "clock": "06:03:35",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01814",
+          "start_seconds": 21830.49,
+          "clock": "06:03:50",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01818",
+          "start_seconds": 21847.88,
+          "clock": "06:04:07",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01822",
+          "start_seconds": 21858.56,
+          "clock": "06:04:18",
+          "speaker_name": "Sen. Francis “Kiko” Pangilinan"
+        },
+        {
+          "segment_id": "S01824",
+          "start_seconds": 21888.29,
+          "clock": "06:04:48",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S02038",
+          "start_seconds": 23645.62,
+          "clock": "06:34:05",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02044",
+          "start_seconds": 23668.04,
+          "clock": "06:34:28",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S02068_LG1_LC3",
+          "start_seconds": 23830.22,
+          "clock": "06:37:10",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S02270",
+          "start_seconds": 25479.5,
+          "clock": "07:04:39",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02272",
+          "start_seconds": 25506.71,
+          "clock": "07:05:06",
+          "speaker_name": "Sen. Francis “Kiko” Pangilinan"
+        },
+        {
+          "segment_id": "S02273",
+          "start_seconds": 25545.2,
+          "clock": "07:05:45",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S02275",
+          "start_seconds": 25556.7,
+          "clock": "07:05:56",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S02277",
+          "start_seconds": 25561.4,
+          "clock": "07:06:01",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S02816",
+          "start_seconds": 29225.91,
+          "clock": "08:07:05",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02818",
+          "start_seconds": 29234.08,
+          "clock": "08:07:14",
+          "speaker_name": "Sen. Francis “Kiko” Pangilinan"
+        },
+        {
+          "segment_id": "S02819",
+          "start_seconds": 29271.09,
+          "clock": "08:07:51",
+          "speaker_name": "Sen. Francis “Kiko” Pangilinan"
+        },
+        {
+          "segment_id": "S02823",
+          "start_seconds": 29315.77,
+          "clock": "08:08:35",
+          "speaker_name": "Sen. Francis “Kiko” Pangilinan"
+        },
+        {
+          "segment_id": "S02824",
+          "start_seconds": 29328.38,
+          "clock": "08:08:48",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02825",
+          "start_seconds": 29377.18,
+          "clock": "08:09:37",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S02830",
+          "start_seconds": 29380.18,
+          "clock": "08:09:40",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02831",
+          "start_seconds": 29388.84,
+          "clock": "08:09:48",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S02105",
+          "start_seconds": 24217.65,
+          "clock": "06:43:37",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S02107",
+          "start_seconds": 24254.9,
+          "clock": "06:44:14",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        }
+      ],
+      "heading": "An evolving explanation",
+      "id": "P009",
+      "kind": "finding",
+      "text": "Senate President Sen. Sherwin T. Gatchalian compared remittances from Kazakhstan, Tajikistan, the United Arab Emirates and the United States with the absence of corresponding shipment destinations. Tingson-Lebosada initially denied those remittances. Later, under questioning by Sen. Risa Hontiveros, Tingson-Lebosada said she accepted down payments without checking the originating banks and recalled a buyer paying from a United States account. Sen. Francis “Kiko” Pangilinan challenged the changing answers. Presiding Officer Sen. Francis \"Chiz\" G. Escudero clarified that her table tracked shipment destinations. Tingson-Lebosada agreed buyers could have used banks in other countries."
+    },
+    {
+      "citations": [
+        {
+          "segment_id": "S01779",
+          "start_seconds": 21614.42,
+          "clock": "06:00:14",
+          "speaker_name": "Sen. Paolo Benigno “Bam” Aquino"
+        },
+        {
+          "segment_id": "S01785",
+          "start_seconds": 21650.29,
+          "clock": "06:00:50",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01789",
+          "start_seconds": 21698.45,
+          "clock": "06:01:38",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01791",
+          "start_seconds": 21713.95,
+          "clock": "06:01:53",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01793",
+          "start_seconds": 21724.34,
+          "clock": "06:02:04",
+          "speaker_name": "Sen. Paolo Benigno “Bam” Aquino"
+        },
+        {
+          "segment_id": "S01798",
+          "start_seconds": 21756.82,
+          "clock": "06:02:36",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S02009",
+          "start_seconds": 23175.65,
+          "clock": "06:26:15",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02012",
+          "start_seconds": 23187.22,
+          "clock": "06:26:27",
+          "speaker_name": "Sen. Paolo Benigno “Bam” Aquino"
+        },
+        {
+          "segment_id": "S02014_L2",
+          "start_seconds": 23214.6,
+          "clock": "06:26:54",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02205",
+          "start_seconds": 25053.44,
+          "clock": "06:57:33",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02207",
+          "start_seconds": 25074.4,
+          "clock": "06:57:54",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S02209",
+          "start_seconds": 25081.4,
+          "clock": "06:58:01",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S02211",
+          "start_seconds": 25086.5,
+          "clock": "06:58:06",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S02213",
+          "start_seconds": 25092.18,
+          "clock": "06:58:12",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01768",
+          "start_seconds": 21513.94,
+          "clock": "05:58:33",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S01769_M5",
+          "start_seconds": 21530.37,
+          "clock": "05:58:50",
+          "speaker_name": "Sen. Risa Hontiveros"
+        },
+        {
+          "segment_id": "S01770",
+          "start_seconds": 21550.89,
+          "clock": "05:59:10",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01775",
+          "start_seconds": 21587.44,
+          "clock": "05:59:47",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01777",
+          "start_seconds": 21605.44,
+          "clock": "06:00:05",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S02143",
+          "start_seconds": 24593.13,
+          "clock": "06:49:53",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02144",
+          "start_seconds": 24603.37,
+          "clock": "06:50:03",
+          "speaker_name": "Sen. Risa Hontiveros"
+        },
+        {
+          "segment_id": "S02146",
+          "start_seconds": 24649.64,
+          "clock": "06:50:49",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S02148",
+          "start_seconds": 24682.04,
+          "clock": "06:51:22",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S02150",
+          "start_seconds": 24710.22,
+          "clock": "06:51:50",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02759",
+          "start_seconds": 28639.66,
+          "clock": "07:57:19",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02762",
+          "start_seconds": 28713.03,
+          "clock": "07:58:33",
+          "speaker_name": "Sen. Risa Hontiveros"
+        },
+        {
+          "segment_id": "S02763",
+          "start_seconds": 28747.29,
+          "clock": "07:59:07",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S02768",
+          "start_seconds": 28840.65,
+          "clock": "08:00:40",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S02772",
+          "start_seconds": 28883.73,
+          "clock": "08:01:23",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S02776",
+          "start_seconds": 28922.98,
+          "clock": "08:02:02",
+          "speaker_name": "Sen. Risa Hontiveros"
+        },
+        {
+          "segment_id": "S02779",
+          "start_seconds": 28963.04,
+          "clock": "08:02:43",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01799",
+          "start_seconds": 21758.46,
+          "clock": "06:02:38",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S01801",
+          "start_seconds": 21772.51,
+          "clock": "06:02:52",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01808",
+          "start_seconds": 21791.93,
+          "clock": "06:03:11",
+          "speaker_name": "Sen. Francis “Kiko” Pangilinan"
+        },
+        {
+          "segment_id": "S01811",
+          "start_seconds": 21815.93,
+          "clock": "06:03:35",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01814",
+          "start_seconds": 21830.49,
+          "clock": "06:03:50",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01818",
+          "start_seconds": 21847.88,
+          "clock": "06:04:07",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01822",
+          "start_seconds": 21858.56,
+          "clock": "06:04:18",
+          "speaker_name": "Sen. Francis “Kiko” Pangilinan"
+        },
+        {
+          "segment_id": "S01824",
+          "start_seconds": 21888.29,
+          "clock": "06:04:48",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S02038",
+          "start_seconds": 23645.62,
+          "clock": "06:34:05",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02044",
+          "start_seconds": 23668.04,
+          "clock": "06:34:28",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S02068_LG1_LC3",
+          "start_seconds": 23830.22,
+          "clock": "06:37:10",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S02270",
+          "start_seconds": 25479.5,
+          "clock": "07:04:39",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02272",
+          "start_seconds": 25506.71,
+          "clock": "07:05:06",
+          "speaker_name": "Sen. Francis “Kiko” Pangilinan"
+        },
+        {
+          "segment_id": "S02273",
+          "start_seconds": 25545.2,
+          "clock": "07:05:45",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S02275",
+          "start_seconds": 25556.7,
+          "clock": "07:05:56",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S02277",
+          "start_seconds": 25561.4,
+          "clock": "07:06:01",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S02816",
+          "start_seconds": 29225.91,
+          "clock": "08:07:05",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02818",
+          "start_seconds": 29234.08,
+          "clock": "08:07:14",
+          "speaker_name": "Sen. Francis “Kiko” Pangilinan"
+        },
+        {
+          "segment_id": "S02819",
+          "start_seconds": 29271.09,
+          "clock": "08:07:51",
+          "speaker_name": "Sen. Francis “Kiko” Pangilinan"
+        },
+        {
+          "segment_id": "S02823",
+          "start_seconds": 29315.77,
+          "clock": "08:08:35",
+          "speaker_name": "Sen. Francis “Kiko” Pangilinan"
+        },
+        {
+          "segment_id": "S02824",
+          "start_seconds": 29328.38,
+          "clock": "08:08:48",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02825",
+          "start_seconds": 29377.18,
+          "clock": "08:09:37",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S02830",
+          "start_seconds": 29380.18,
+          "clock": "08:09:40",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02831",
+          "start_seconds": 29388.84,
+          "clock": "08:09:48",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S02742",
+          "start_seconds": 28328.65,
+          "clock": "07:52:08",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02743",
+          "start_seconds": 28339.38,
+          "clock": "07:52:19",
+          "speaker_name": "Sen. Camille Villar"
+        },
+        {
+          "segment_id": "S02744",
+          "start_seconds": 28441.29,
+          "clock": "07:54:01",
+          "speaker_name": "Sen. Camille Villar"
+        },
+        {
+          "segment_id": "S02745",
+          "start_seconds": 28487.92,
+          "clock": "07:54:47",
+          "speaker_name": "Sen. Camille Villar"
+        },
+        {
+          "segment_id": "S02745_L2",
+          "start_seconds": 28498.84,
+          "clock": "07:54:58",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S02745_L3",
+          "start_seconds": 28500.82,
+          "clock": "07:55:00",
+          "speaker_name": "Sen. Camille Villar"
+        },
+        {
+          "segment_id": "S02746",
+          "start_seconds": 28554.12,
+          "clock": "07:55:54",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S02749",
+          "start_seconds": 28563.8,
+          "clock": "07:56:03",
+          "speaker_name": "Sen. Camille Villar"
+        }
+      ],
+      "heading": "Packaging, accounts and cash flow",
+      "id": "P010",
+      "kind": "finding",
+      "text": "Other questions tested the mechanics of the business. Sen. Paolo Benigno “Bam” Aquino requested country-matched packaging photographs and samples, and clarified that the records covered two dollar and four peso accounts. Tingson-Lebosada said she opened the accounts and was the sole authorized signatory. Hontiveros and Pangilinan questioned buyer-designed packaging. Sen. Camille Villar explored whether an investor could leave operations to someone else, and whether advances covered production. Tingson-Lebosada said she ran the business and that a fifty-percent advance was insufficient to cover a container."
+    },
+    {
+      "citations": [
+        {
+          "segment_id": "S00139",
+          "start_seconds": 2141.01,
+          "clock": "00:35:41",
+          "speaker_name": "Atty. Agaton Teodoro O. Uvero"
+        },
+        {
+          "segment_id": "S00140",
+          "start_seconds": 2148.21,
+          "clock": "00:35:48",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S00156_E3",
+          "start_seconds": 2273.48,
+          "clock": "00:37:53",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S00159_E2",
+          "start_seconds": 2312.27,
+          "clock": "00:38:32",
+          "speaker_name": "Atty. Justin Nicol B. Gular"
+        },
+        {
+          "segment_id": "S00161",
+          "start_seconds": 2321.73,
+          "clock": "00:38:41",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S00192",
+          "start_seconds": 2763.46,
+          "clock": "00:46:03",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S00218",
+          "start_seconds": 2990.74,
+          "clock": "00:49:50",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S00225_E2",
+          "start_seconds": 3143.2,
+          "clock": "00:52:23",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S00775",
+          "start_seconds": 12954.2,
+          "clock": "03:35:54",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S00784",
+          "start_seconds": 13046.05,
+          "clock": "03:37:26",
+          "speaker_name": "Atty. James Bryan Ibrahim A. Alih"
+        },
+        {
+          "segment_id": "S00785",
+          "start_seconds": 13059.07,
+          "clock": "03:37:39",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S00795",
+          "start_seconds": 13138.42,
+          "clock": "03:38:58",
+          "speaker_name": "Atty. James Bryan Ibrahim A. Alih"
+        },
+        {
+          "segment_id": "S00796",
+          "start_seconds": 13158.1,
+          "clock": "03:39:18",
+          "speaker_name": "Atty. James Bryan Ibrahim A. Alih"
+        },
+        {
+          "segment_id": "S00804",
+          "start_seconds": 13183.22,
+          "clock": "03:39:43",
+          "speaker_name": "Atty. James Bryan Ibrahim A. Alih"
+        },
+        {
+          "segment_id": "S00812_E2",
+          "start_seconds": 13262.17,
+          "clock": "03:41:02",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S00904",
+          "start_seconds": 14152.78,
+          "clock": "03:55:52",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S00196",
+          "start_seconds": 2801.5,
+          "clock": "00:46:41",
+          "speaker_name": "Atty. Benjamin Tolosa Jr."
+        },
+        {
+          "segment_id": "S00197_E2",
+          "start_seconds": 2836.12,
+          "clock": "00:47:16",
+          "speaker_name": "Atty. Benjamin Tolosa Jr."
+        },
+        {
+          "segment_id": "S00199",
+          "start_seconds": 2848.62,
+          "clock": "00:47:28",
+          "speaker_name": "Atty. Benjamin Tolosa Jr."
+        },
+        {
+          "segment_id": "S00229",
+          "start_seconds": 3155.1,
+          "clock": "00:52:35",
+          "speaker_name": "Atty. Benjamin Tolosa Jr."
+        },
+        {
+          "segment_id": "S00099_E3",
+          "start_seconds": 1802.56,
+          "clock": "00:30:02",
+          "speaker_name": "Atty. Justin Nicol B. Gular"
+        },
+        {
+          "segment_id": "S00177_E2",
+          "start_seconds": 2534.96,
+          "clock": "00:42:14",
+          "speaker_name": "Atty. Justin Nicol B. Gular"
+        },
+        {
+          "segment_id": "S00319",
+          "start_seconds": 3837.59,
+          "clock": "01:03:57",
+          "speaker_name": "Atty. Justin Nicol B. Gular"
+        },
+        {
+          "segment_id": "S02404",
+          "start_seconds": 26504.01,
+          "clock": "07:21:44",
+          "speaker_name": "Atty. Justin Nicol B. Gular"
+        },
+        {
+          "segment_id": "S02406",
+          "start_seconds": 26519.98,
+          "clock": "07:21:59",
+          "speaker_name": "Atty. Justin Nicol B. Gular"
+        }
+      ],
+      "heading": "The court and the documents",
+      "id": "P011",
+      "kind": "finding",
+      "text": "Escudero allowed public certifications and licenses to be discussed under a stipulation covering authenticity and due execution, while reserving the truth of company-supplied facts. Sales invoices remained subject to cross-examination. Earlier, Escudero sustained an objection to a question outside Uvero's competence and directed private prosecutor Atty. Benjamin Tolosa Jr. to move on from comparisons the senator-judges could make themselves. Tolosa argued that discrepancies could show remittances lacked a legitimate commercial basis; Gular urged consideration of export documents together."
+    },
+    {
+      "citations": [
+        {
+          "segment_id": "S02034",
+          "start_seconds": 23609.93,
+          "clock": "06:33:29",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02073",
+          "start_seconds": 23843.43,
+          "clock": "06:37:23",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02149_LG4",
+          "start_seconds": 24708.12,
+          "clock": "06:51:48",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02150",
+          "start_seconds": 24710.22,
+          "clock": "06:51:50",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02155",
+          "start_seconds": 24750.61,
+          "clock": "06:52:30",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02157",
+          "start_seconds": 24769.63,
+          "clock": "06:52:49",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02159",
+          "start_seconds": 24799.57,
+          "clock": "06:53:19",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02163",
+          "start_seconds": 24818.71,
+          "clock": "06:53:38",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02165",
+          "start_seconds": 24827.35,
+          "clock": "06:53:47",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02750",
+          "start_seconds": 28587.1,
+          "clock": "07:56:27",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02755",
+          "start_seconds": 28625.35,
+          "clock": "07:57:05",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02806",
+          "start_seconds": 29173.66,
+          "clock": "08:06:13",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02832",
+          "start_seconds": 29391.12,
+          "clock": "08:09:51",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02840",
+          "start_seconds": 29759.86,
+          "clock": "08:15:59",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02239",
+          "start_seconds": 25200.0,
+          "clock": "07:00:00",
+          "speaker_name": "Sen. Panfilo “Ping” M. Lacson"
+        },
+        {
+          "segment_id": "S02240",
+          "start_seconds": 25232.27,
+          "clock": "07:00:32",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        }
+      ],
+      "heading": "Bank records and the next examination",
+      "id": "P012",
+      "kind": "finding",
+      "text": "After examining a secretary's certificate recording a board resolution, Escudero allowed Cale88's bank records under a corporate confidentiality waiver authorized by the new ownership. Escudero directed copying for counsel, allowed time for review and ordered scheduled marking of identified documents. Escudero also furnished the AMLC summary to both sides and Tingson-Lebosada for overnight comparison with shipment dates. Lacson's proposal to recall the AMLC director remained under advisement."
+    },
+    {
+      "citations": [
+        {
+          "segment_id": "S02836",
+          "start_seconds": 29554.97,
+          "clock": "08:12:34",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02837",
+          "start_seconds": 29559.02,
+          "clock": "08:12:39",
+          "speaker_name": "Sen. Pia S. Cayetano"
+        },
+        {
+          "segment_id": "S02838",
+          "start_seconds": 29635.21,
+          "clock": "08:13:55",
+          "speaker_name": "Sen. Pia S. Cayetano"
+        },
+        {
+          "segment_id": "S02839",
+          "start_seconds": 29726.95,
+          "clock": "08:15:26",
+          "speaker_name": "Sen. Pia S. Cayetano"
+        },
+        {
+          "segment_id": "S02841",
+          "start_seconds": 29775.14,
+          "clock": "08:16:15",
+          "speaker_name": "Sen. Erwin Tulfo"
+        },
+        {
+          "segment_id": "S02856",
+          "start_seconds": 30000.69,
+          "clock": "08:20:00",
+          "speaker_name": "Atty. Sheila C. Sison"
+        },
+        {
+          "segment_id": "S02857",
+          "start_seconds": 30030.11,
+          "clock": "08:20:30",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02118_L2",
+          "start_seconds": 24362.19,
+          "clock": "06:46:02",
+          "speaker_name": "Atty. Justin Nicol B. Gular"
+        },
+        {
+          "segment_id": "S02120",
+          "start_seconds": 24373.83,
+          "clock": "06:46:13",
+          "speaker_name": "Atty. Justin Nicol B. Gular"
+        },
+        {
+          "segment_id": "S02121",
+          "start_seconds": 24378.79,
+          "clock": "06:46:18",
+          "speaker_name": "Atty. Justin Nicol B. Gular"
+        },
+        {
+          "segment_id": "S02853",
+          "start_seconds": 29858.97,
+          "clock": "08:17:38",
+          "speaker_name": "Atty. Sheila C. Sison"
+        },
+        {
+          "segment_id": "S02854",
+          "start_seconds": 29886.25,
+          "clock": "08:18:06",
+          "speaker_name": "Atty. Sheila C. Sison"
+        },
+        {
+          "segment_id": "S02855",
+          "start_seconds": 29943.39,
+          "clock": "08:19:03",
+          "speaker_name": "Atty. Sheila C. Sison"
+        },
+        {
+          "segment_id": "S02846",
+          "start_seconds": 29831.48,
+          "clock": "08:17:11",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02847",
+          "start_seconds": 29840.83,
+          "clock": "08:17:20",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S02859_L3",
+          "start_seconds": 30043.55,
+          "clock": "08:20:43",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        }
+      ],
+      "heading": "Witness treatment and continuation",
+      "id": "P013",
+      "kind": "finding",
+      "text": "Sen. Pia S. Cayetano urged patience and truthful testimony while objecting to threats, insults and badgering. Erwin Tulfo described his remarks as a warning about testimony under oath. Lead defense counsel Atty. Sheila C. Sison sought renewed protection against threatening remarks, and Escudero said he would give cautions the next day. Cross-examination remained unfinished. Tingson-Lebosada stayed under subpoena and was directed to return at ten in the morning on December 3, 2026."
+    },
+    {
+      "citations": [],
+      "heading": "Closing",
+      "id": "P014",
+      "kind": "outro",
+      "text": "Each substantive point in this overview links to the reviewed transcript and the official Senate video. This has been the December 2, 2026 audio overview."
+    }
+  ],
+  "title": "December 2, 2026: Cale88 testimony and the financial records"
+}
