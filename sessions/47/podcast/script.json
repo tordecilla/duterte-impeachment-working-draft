@@ -1,0 +1,1203 @@
+{
+  "description": "Passbook comparisons, disputed export receipts, business operations and sale, court directions and the scheduled testimony of the Vice President.",
+  "language": "en",
+  "segments": [
+    {
+      "citations": [],
+      "heading": "Opening",
+      "id": "P001",
+      "kind": "intro",
+      "text": "This is Working Draft's audio overview of the Impeachment Trial of Vice President Sara Duterte for December 3, 2026. This is a working reference, not an official Senate record."
+    },
+    {
+      "citations": [
+        {
+          "segment_id": "S00002_E2",
+          "start_seconds": 288.5,
+          "clock": "00:04:48",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S00005",
+          "start_seconds": 350.32,
+          "clock": "00:05:50",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S00006",
+          "start_seconds": 362.83,
+          "clock": "00:06:02",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S00007",
+          "start_seconds": 364.21,
+          "clock": "00:06:04",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S00898",
+          "start_seconds": 6917.05,
+          "clock": "01:55:17",
+          "speaker_name": "Atty. James Bryan Ibrahim A. Alih"
+        },
+        {
+          "segment_id": "S00907_MREC3",
+          "start_seconds": 11263.5,
+          "clock": "03:07:43",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S01311",
+          "start_seconds": 15318.18,
+          "clock": "04:15:18",
+          "speaker_name": "Atty. Justin Nicol B. Gular"
+        },
+        {
+          "segment_id": "S01318",
+          "start_seconds": 15352.23,
+          "clock": "04:15:52",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S01342",
+          "start_seconds": 15573.09,
+          "clock": "04:19:33",
+          "speaker_name": "Atty. James Bryan Ibrahim A. Alih"
+        },
+        {
+          "segment_id": "S01343",
+          "start_seconds": 15584.45,
+          "clock": "04:19:44",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S01213",
+          "start_seconds": 14219.66,
+          "clock": "03:56:59",
+          "speaker_name": "Atty. Justin Nicol B. Gular"
+        },
+        {
+          "segment_id": "S01214",
+          "start_seconds": 14253.130000000001,
+          "clock": "03:57:33",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01294",
+          "start_seconds": 15092.8,
+          "clock": "04:11:32",
+          "speaker_name": "Sen. Sherwin T. Gatchalian"
+        },
+        {
+          "segment_id": "S01772",
+          "start_seconds": 19603.28,
+          "clock": "05:26:43",
+          "speaker_name": "Sen. Sherwin T. Gatchalian"
+        }
+      ],
+      "heading": "The completed examination",
+      "id": "P002",
+      "kind": "finding",
+      "text": "Defense witness Dr. Lourdes Tingson-Lebosada, a dentist who ran Cale88 Foods Corporation, completed questioning about the banana-chip business, its export receipts and its reported sale. The trial resumed with her still under the previous day's oath. Prosecution counsel Atty. James Bryan Ibrahim A. Alih continued cross-examination before lunch. Defense counsel Atty. Justin Nicol B. Gular conducted redirect after the break, followed by Alih's recross and further senator-judge questions. The central documentary development came from comparing her passbooks with a court-prepared summary of Anti-Money Laundering Council records, or AMLC records. Those comparisons raised a double-counting issue, alongside continuing questions about the company's exports and finances."
+    },
+    {
+      "citations": [
+        {
+          "segment_id": "S01119",
+          "start_seconds": 13365.47,
+          "clock": "03:42:45",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01123",
+          "start_seconds": 13390.38,
+          "clock": "03:43:10",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01213",
+          "start_seconds": 14219.66,
+          "clock": "03:56:59",
+          "speaker_name": "Atty. Justin Nicol B. Gular"
+        },
+        {
+          "segment_id": "S01214",
+          "start_seconds": 14253.130000000001,
+          "clock": "03:57:33",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01222",
+          "start_seconds": 14359.97,
+          "clock": "03:59:19",
+          "speaker_name": "Atty. Justin Nicol B. Gular"
+        },
+        {
+          "segment_id": "S01223",
+          "start_seconds": 14385.31,
+          "clock": "03:59:45",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01228",
+          "start_seconds": 14426.11,
+          "clock": "04:00:26",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01229",
+          "start_seconds": 14429.93,
+          "clock": "04:00:29",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01235",
+          "start_seconds": 14483.62,
+          "clock": "04:01:23",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S01236",
+          "start_seconds": 14496.96,
+          "clock": "04:01:36",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01239",
+          "start_seconds": 14502.44,
+          "clock": "04:01:42",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S01240",
+          "start_seconds": 14505.92,
+          "clock": "04:01:45",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01241",
+          "start_seconds": 14507.42,
+          "clock": "04:01:47",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S01242",
+          "start_seconds": 14551.46,
+          "clock": "04:02:31",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01244",
+          "start_seconds": 14560.0,
+          "clock": "04:02:40",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01248",
+          "start_seconds": 14593.8,
+          "clock": "04:03:13",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01249",
+          "start_seconds": 14618.87,
+          "clock": "04:03:38",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        }
+      ],
+      "heading": "A receipt and a withdrawal",
+      "id": "P003",
+      "kind": "finding",
+      "text": "Gular placed the BPI passbook beside the Clerk of Court's summary. Tingson-Lebosada identified an incoming payment of fourteen thousand nine hundred ninety-two dollars and seventy-eight cents. She said a later fifteen-thousand-dollar debit was money she moved to a peso account. The summary described both amounts as received. She explained that she converted dollar receipts into pesos to buy raw materials, and that a small balance already in the account could cover the difference between the payment and the withdrawal. Asked about other small differences between receipts and withdrawals, she described maintaining balances, the plant's immediate needs and waiting for a better exchange rate."
+    },
+    {
+      "citations": [
+        {
+          "segment_id": "S01286",
+          "start_seconds": 14963.78,
+          "clock": "04:09:23",
+          "speaker_name": "Sen. Sherwin T. Gatchalian"
+        },
+        {
+          "segment_id": "S01287",
+          "start_seconds": 14996.52,
+          "clock": "04:09:56",
+          "speaker_name": "Sen. Sherwin T. Gatchalian"
+        },
+        {
+          "segment_id": "S01294",
+          "start_seconds": 15092.8,
+          "clock": "04:11:32",
+          "speaker_name": "Sen. Sherwin T. Gatchalian"
+        },
+        {
+          "segment_id": "S01767",
+          "start_seconds": 19556.59,
+          "clock": "05:25:56",
+          "speaker_name": "Sen. Sherwin T. Gatchalian"
+        },
+        {
+          "segment_id": "S01769",
+          "start_seconds": 19573.3,
+          "clock": "05:26:13",
+          "speaker_name": "Sen. Sherwin T. Gatchalian"
+        },
+        {
+          "segment_id": "S01770",
+          "start_seconds": 19586.67,
+          "clock": "05:26:26",
+          "speaker_name": "Sen. Sherwin T. Gatchalian"
+        },
+        {
+          "segment_id": "S01772",
+          "start_seconds": 19603.28,
+          "clock": "05:26:43",
+          "speaker_name": "Sen. Sherwin T. Gatchalian"
+        },
+        {
+          "segment_id": "S01779",
+          "start_seconds": 19635.62,
+          "clock": "05:27:15",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01783",
+          "start_seconds": 19662.2,
+          "clock": "05:27:42",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01784",
+          "start_seconds": 19680.71,
+          "clock": "05:28:00",
+          "speaker_name": "Sen. Sherwin T. Gatchalian"
+        }
+      ],
+      "heading": "The comparison still to be resolved",
+      "id": "P004",
+      "kind": "finding",
+      "text": "Senate President Sen. Sherwin T. Gatchalian reported that his staff found seventy-three duplicate items associated with BPI in the AMLC report, but none associated with Security Bank. He said the bank-record and AMLC totals he compared matched after duplicates were removed, but he did not know why the duplication had occurred. Later, he pressed a separate comparison involving G1 Supply Chain. After removing double counts, he put its remittances at eight hundred ninety-eight thousand dollars, against three hundred twenty-six thousand dollars in exports shown by Customs. Tingson-Lebosada could not explain that difference. She maintained that her sales matched her own records and stood by the money recorded in her passbooks and bank statements."
+    },
+    {
+      "citations": [
+        {
+          "segment_id": "S00162",
+          "start_seconds": 1500.1,
+          "clock": "00:25:00",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S00183",
+          "start_seconds": 1657.74,
+          "clock": "00:27:37",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S00184",
+          "start_seconds": 1680.86,
+          "clock": "00:28:00",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S00231",
+          "start_seconds": 2025.35,
+          "clock": "00:33:45",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S00233",
+          "start_seconds": 2043.37,
+          "clock": "00:34:03",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S00235",
+          "start_seconds": 2048.98,
+          "clock": "00:34:08",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01385",
+          "start_seconds": 15827.25,
+          "clock": "04:23:47",
+          "speaker_name": "Sen. Joel Villanueva"
+        },
+        {
+          "segment_id": "S01388",
+          "start_seconds": 15897.79,
+          "clock": "04:24:57",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01391",
+          "start_seconds": 15939.59,
+          "clock": "04:25:39",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01393",
+          "start_seconds": 15946.9,
+          "clock": "04:25:46",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01395",
+          "start_seconds": 15968.28,
+          "clock": "04:26:08",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01857",
+          "start_seconds": 20494.74,
+          "clock": "05:41:34",
+          "speaker_name": "Sen. Risa Hontiveros"
+        },
+        {
+          "segment_id": "S01858",
+          "start_seconds": 20566.9,
+          "clock": "05:42:46",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01860",
+          "start_seconds": 20628.87,
+          "clock": "05:43:48",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01861",
+          "start_seconds": 20645.1,
+          "clock": "05:44:05",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        }
+      ],
+      "heading": "Buyers and the route of payment",
+      "id": "P005",
+      "kind": "finding",
+      "text": "The questions also examined who sent the money and where the goods went. Tingson-Lebosada said she dealt with company representatives and did not investigate the individual remitters once the expected payments arrived. She linked a payment from Kazakhstan to Triton UAB and a shipment destined for Klaipeda, Lithuania. Sen. Joel Villanueva pressed why payments came from the United Arab Emirates without shipments to that country. She said the shipment went to Ukraine and the buyer used a bank in the Emirates. Sen. Risa Hontiveros later asked about money-laundering risk when payment origins and export destinations differed. The witness said she recorded down payments and destinations, had received no warning, and had only then seen where the remittances originated."
+    },
+    {
+      "citations": [
+        {
+          "segment_id": "S00945",
+          "start_seconds": 11806.25,
+          "clock": "03:16:46",
+          "speaker_name": "Atty. Justin Nicol B. Gular"
+        },
+        {
+          "segment_id": "S00946",
+          "start_seconds": 11823.48,
+          "clock": "03:17:03",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S00948",
+          "start_seconds": 11831.24,
+          "clock": "03:17:11",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S00955",
+          "start_seconds": 11876.36,
+          "clock": "03:17:56",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S00967",
+          "start_seconds": 11942.45,
+          "clock": "03:19:02",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S00986_M2",
+          "start_seconds": 12122.96,
+          "clock": "03:22:02",
+          "speaker_name": "Atty. Justin Nicol B. Gular"
+        },
+        {
+          "segment_id": "S00990",
+          "start_seconds": 12169.19,
+          "clock": "03:22:49",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S00994",
+          "start_seconds": 12199.46,
+          "clock": "03:23:19",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S00998",
+          "start_seconds": 12225.9,
+          "clock": "03:23:45",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S00880",
+          "start_seconds": 6827.73,
+          "clock": "01:53:47",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S00881",
+          "start_seconds": 6832.57,
+          "clock": "01:53:52",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S00893",
+          "start_seconds": 6896.6900000000005,
+          "clock": "01:54:56",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S00894",
+          "start_seconds": 6906.78,
+          "clock": "01:55:06",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S00895",
+          "start_seconds": 6908.04,
+          "clock": "01:55:08",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S00896",
+          "start_seconds": 6913.45,
+          "clock": "01:55:13",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01304_L2",
+          "start_seconds": 15229.98,
+          "clock": "04:13:49",
+          "speaker_name": "Atty. James Bryan Ibrahim A. Alih"
+        },
+        {
+          "segment_id": "S00991",
+          "start_seconds": 12175.35,
+          "clock": "03:22:55",
+          "speaker_name": "Atty. Justin Nicol B. Gular"
+        },
+        {
+          "segment_id": "S00992",
+          "start_seconds": 12192.76,
+          "clock": "03:23:12",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        }
+      ],
+      "heading": "Messages and the forensic report",
+      "id": "P006",
+      "kind": "finding",
+      "text": "On redirect, Tingson-Lebosada identified screenshots she had taken from her WeChat account. They included an advance-payment discussion with G1 Supply Chain and a price negotiation she said reflected rising oil costs. She identified her signature and the company's logo on a buyer contract, explaining the terms of half paid in advance and the balance against the bill of lading, and the use of buyer-designed cartons. Another issue was the scope of her challenge to the forensic report of prosecution witness Atty. Alexander B. Cabrera. She said she had seen only portions displayed in court and disputed the undeclared-income portion. Alih said AMLC material was one of the report's sources, alongside bank and Bureau of Internal Revenue documents."
+    },
+    {
+      "citations": [
+        {
+          "segment_id": "S00393",
+          "start_seconds": 3288.3599999999997,
+          "clock": "00:54:48",
+          "speaker_name": "Atty. James Bryan Ibrahim A. Alih"
+        },
+        {
+          "segment_id": "S00394",
+          "start_seconds": 3316.1099999999997,
+          "clock": "00:55:16",
+          "speaker_name": "Atty. James Bryan Ibrahim A. Alih"
+        },
+        {
+          "segment_id": "S01081",
+          "start_seconds": 13038.29,
+          "clock": "03:37:18",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01083",
+          "start_seconds": 13045.69,
+          "clock": "03:37:25",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01085",
+          "start_seconds": 13076.25,
+          "clock": "03:37:56",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01090",
+          "start_seconds": 13125.23,
+          "clock": "03:38:45",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01096",
+          "start_seconds": 13193.45,
+          "clock": "03:39:53",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01102",
+          "start_seconds": 13226.61,
+          "clock": "03:40:26",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01103",
+          "start_seconds": 13235.57,
+          "clock": "03:40:35",
+          "speaker_name": "Atty. Justin Nicol B. Gular"
+        },
+        {
+          "segment_id": "S01106",
+          "start_seconds": 13252.06,
+          "clock": "03:40:52",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S00501_E10",
+          "start_seconds": 4481.32,
+          "clock": "01:14:41",
+          "speaker_name": "Sen. Panfilo “Ping” M. Lacson"
+        },
+        {
+          "segment_id": "S00501_E11",
+          "start_seconds": 4488.75,
+          "clock": "01:14:48",
+          "speaker_name": "Atty. James Bryan Ibrahim A. Alih"
+        }
+      ],
+      "heading": "Production and the figures",
+      "id": "P007",
+      "kind": "finding",
+      "text": "Alih challenged how export volumes could grow so much while equipment changed little. On redirect, Tingson-Lebosada gave the periods of operation: about three months in 2023, twelve months in 2024, and four or five months in 2025. She described cooking with firewood and a labor-intensive plant with roughly two hundred people at the 2024 peak. One prosecution comparison was corrected during questioning. Sen. Panfilo \"Ping\" M. Lacson pointed out that the figure of forty-eight thousand kilograms belonged to 2026, rather than 2025. Alih accepted the correction. Lacson put the 2025 export volume at three hundred forty-six thousand six hundred forty-nine kilograms."
+    },
+    {
+      "citations": [
+        {
+          "segment_id": "S00462",
+          "start_seconds": 3962.9700000000003,
+          "clock": "01:06:02",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S00469",
+          "start_seconds": 3997.94,
+          "clock": "01:06:37",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S00470",
+          "start_seconds": 4018.88,
+          "clock": "01:06:58",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S00471",
+          "start_seconds": 4026.1,
+          "clock": "01:07:06",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S00472",
+          "start_seconds": 4064.84,
+          "clock": "01:07:44",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S00561",
+          "start_seconds": 4775.87,
+          "clock": "01:19:35",
+          "speaker_name": "Atty. James Bryan Ibrahim A. Alih"
+        },
+        {
+          "segment_id": "S00562",
+          "start_seconds": 4843.49,
+          "clock": "01:20:43",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S00564",
+          "start_seconds": 4849.33,
+          "clock": "01:20:49",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S00567",
+          "start_seconds": 4853.49,
+          "clock": "01:20:53",
+          "speaker_name": "Atty. James Bryan Ibrahim A. Alih"
+        },
+        {
+          "segment_id": "S01594",
+          "start_seconds": 17759.2,
+          "clock": "04:55:59",
+          "speaker_name": "Sen. Camille Villar"
+        },
+        {
+          "segment_id": "S01596",
+          "start_seconds": 17798.55,
+          "clock": "04:56:38",
+          "speaker_name": "Sen. Camille Villar"
+        },
+        {
+          "segment_id": "S01597",
+          "start_seconds": 17846.04,
+          "clock": "04:57:26",
+          "speaker_name": "Atty. James Bryan Ibrahim A. Alih"
+        },
+        {
+          "segment_id": "S01598",
+          "start_seconds": 17910.54,
+          "clock": "04:58:30",
+          "speaker_name": "Sen. Camille Villar"
+        },
+        {
+          "segment_id": "S01599",
+          "start_seconds": 18011.28,
+          "clock": "05:00:11",
+          "speaker_name": "Atty. James Bryan Ibrahim A. Alih"
+        }
+      ],
+      "heading": "Costs and employee records",
+      "id": "P008",
+      "kind": "finding",
+      "text": "Asked why higher sales still left losses, Tingson-Lebosada described rising raw-banana and coconut-oil prices after orders were priced. She said she lacked capital to stockpile supplies and bought sugar locally. Alih also confronted her with certifications reporting no PhilHealth employee contributions, no Pag-IBIG employer registration and no Bureau of Internal Revenue employee alphalist for 2021 through 2025. She said the company had Social Security System records but had brought none that day. Sen. Camille Villar questioned the relevance of asset turnover to the claimed losses. Villar observed that income depends on sales less goods costs and operating expenses, so an efficient use of assets can coexist with a loss. Alih agreed, while saying his questions tested the operation's capacity and efficiency."
+    },
+    {
+      "citations": [
+        {
+          "segment_id": "S00579",
+          "start_seconds": 4958.39,
+          "clock": "01:22:38",
+          "speaker_name": "Atty. James Bryan Ibrahim A. Alih"
+        },
+        {
+          "segment_id": "S00584",
+          "start_seconds": 5053.46,
+          "clock": "01:24:13",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S00591",
+          "start_seconds": 5088.85,
+          "clock": "01:24:48",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S00616",
+          "start_seconds": 5244.03,
+          "clock": "01:27:24",
+          "speaker_name": "Atty. James Bryan Ibrahim A. Alih"
+        },
+        {
+          "segment_id": "S00621",
+          "start_seconds": 5314.93,
+          "clock": "01:28:34",
+          "speaker_name": "Atty. James Bryan Ibrahim A. Alih"
+        },
+        {
+          "segment_id": "S00622",
+          "start_seconds": 5318.99,
+          "clock": "01:28:38",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S00909",
+          "start_seconds": 11339.97,
+          "clock": "03:08:59",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S00911",
+          "start_seconds": 11383.27,
+          "clock": "03:09:43",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S00913",
+          "start_seconds": 11397.73,
+          "clock": "03:09:57",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01581",
+          "start_seconds": 17552.38,
+          "clock": "04:52:32",
+          "speaker_name": "Sen. Sherwin T. Gatchalian"
+        },
+        {
+          "segment_id": "S01584",
+          "start_seconds": 17623.93,
+          "clock": "04:53:43",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01587",
+          "start_seconds": 17659.94,
+          "clock": "04:54:19",
+          "speaker_name": "Sen. Sherwin T. Gatchalian"
+        },
+        {
+          "segment_id": "S01588",
+          "start_seconds": 17679.36,
+          "clock": "04:54:39",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01589",
+          "start_seconds": 17683.42,
+          "clock": "04:54:43",
+          "speaker_name": "Sen. Sherwin T. Gatchalian"
+        }
+      ],
+      "heading": "The reported sale",
+      "id": "P009",
+      "kind": "finding",
+      "text": "The reported twelve-million-peso sale to Pikimong-Pikimong drew questions about its paperwork and completion. Tingson-Lebosada acknowledged that the submitted contract was not notarized and said the buyer's lawyers handled the transfer documents. Alih challenged her designation as treasurer after the reported sale. On redirect, she explained that the buyer had asked to keep the Security Bank dollar account open temporarily to accommodate a shipment while arranging its own banking. Gatchalian questioned the buyer's ability to pay and cited earlier tax testimony in doubting whether the sale had occurred. She maintained that documents were being processed and could be submitted, and said she understood some taxes had been paid."
+    },
+    {
+      "citations": [
+        {
+          "segment_id": "S01453",
+          "start_seconds": 16754.7,
+          "clock": "04:39:14",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01461",
+          "start_seconds": 16785.47,
+          "clock": "04:39:45",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01549",
+          "start_seconds": 17399.01,
+          "clock": "04:49:59",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01551",
+          "start_seconds": 17402.77,
+          "clock": "04:50:02",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01554",
+          "start_seconds": 17415.32,
+          "clock": "04:50:15",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01556",
+          "start_seconds": 17420.17,
+          "clock": "04:50:20",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01564",
+          "start_seconds": 17445.69,
+          "clock": "04:50:45",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01568",
+          "start_seconds": 17455.27,
+          "clock": "04:50:55",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01570",
+          "start_seconds": 17465.3,
+          "clock": "04:51:05",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01680",
+          "start_seconds": 18937.67,
+          "clock": "05:15:37",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01689",
+          "start_seconds": 18983.64,
+          "clock": "05:16:23",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01693",
+          "start_seconds": 18991.04,
+          "clock": "05:16:31",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01696",
+          "start_seconds": 18998.47,
+          "clock": "05:16:38",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01702",
+          "start_seconds": 19006.75,
+          "clock": "05:16:46",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01714",
+          "start_seconds": 19038.64,
+          "clock": "05:17:18",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01716",
+          "start_seconds": 19044.3,
+          "clock": "05:17:24",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01720",
+          "start_seconds": 19057.39,
+          "clock": "05:17:37",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01722",
+          "start_seconds": 19066.83,
+          "clock": "05:17:46",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01729",
+          "start_seconds": 19138.16,
+          "clock": "05:18:58",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        },
+        {
+          "segment_id": "S01429",
+          "start_seconds": 16455.41,
+          "clock": "04:34:15",
+          "speaker_name": "Sen. Erwin Tulfo"
+        },
+        {
+          "segment_id": "S01438",
+          "start_seconds": 16529.49,
+          "clock": "04:35:29",
+          "speaker_name": "Sen. Erwin Tulfo"
+        },
+        {
+          "segment_id": "S01439",
+          "start_seconds": 16571.65,
+          "clock": "04:36:11",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        }
+      ],
+      "heading": "Financing and the decision to leave",
+      "id": "P010",
+      "kind": "finding",
+      "text": "Tingson-Lebosada said she and her business partner, Atty. Manases R. Carpio, alternated financing contributions over three years. Asked about the sale proceeds, she said the buyer had paid, but debts still needed to be settled before she and Carpio divided what remained. Their final shares had not been calculated. Sen. Francis \"Kiko\" Pangilinan questioned how she managed the business alongside dentistry. She said she personally recorded remittances and handled buyer conversations. Others handled payroll and production, while she and her sister-in-law dealt with the third-party logistics provider. Explaining why she wanted to leave, she described severe stress and health concerns as a cancer survivor. Sen. Erwin Tulfo apologized for his previous contempt threat and requested sale, payment, tax and registration documents. She said those could be submitted."
+    },
+    {
+      "citations": [
+        {
+          "segment_id": "S00163",
+          "start_seconds": 1513.06,
+          "clock": "00:25:13",
+          "speaker_name": "Atty. James Bryan Ibrahim A. Alih"
+        },
+        {
+          "segment_id": "S00163_E5",
+          "start_seconds": 1551.59,
+          "clock": "00:25:51",
+          "speaker_name": "Atty. Justin Nicol B. Gular"
+        },
+        {
+          "segment_id": "S00166",
+          "start_seconds": 1572.09,
+          "clock": "00:26:12",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S00166_E3",
+          "start_seconds": 1593.65,
+          "clock": "00:26:33",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S00171_E6",
+          "start_seconds": 1616.98,
+          "clock": "00:26:56",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S01655",
+          "start_seconds": 18599.17,
+          "clock": "05:09:59",
+          "speaker_name": "Sen. Robinhood “Robin” Padilla"
+        },
+        {
+          "segment_id": "S01802",
+          "start_seconds": 19957.86,
+          "clock": "05:32:37",
+          "speaker_name": "Atty. James Bryan Ibrahim A. Alih"
+        },
+        {
+          "segment_id": "S01803",
+          "start_seconds": 19988.64,
+          "clock": "05:33:08",
+          "speaker_name": "Sen. Robinhood “Robin” Padilla"
+        },
+        {
+          "segment_id": "S01804",
+          "start_seconds": 20052.02,
+          "clock": "05:34:12",
+          "speaker_name": "Atty. James Bryan Ibrahim A. Alih"
+        },
+        {
+          "segment_id": "S01806",
+          "start_seconds": 20106.14,
+          "clock": "05:35:06",
+          "speaker_name": "Sen. Robinhood “Robin” Padilla"
+        },
+        {
+          "segment_id": "S01808",
+          "start_seconds": 20117.82,
+          "clock": "05:35:17",
+          "speaker_name": "Atty. James Bryan Ibrahim A. Alih"
+        },
+        {
+          "segment_id": "S01808_L2",
+          "start_seconds": 20121.08,
+          "clock": "05:35:21",
+          "speaker_name": "Sen. Robinhood “Robin” Padilla"
+        },
+        {
+          "segment_id": "S01808_L3",
+          "start_seconds": 20125.19,
+          "clock": "05:35:25",
+          "speaker_name": "Atty. James Bryan Ibrahim A. Alih"
+        },
+        {
+          "segment_id": "S01815",
+          "start_seconds": 20158.07,
+          "clock": "05:35:58",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S01816",
+          "start_seconds": 20162.97,
+          "clock": "05:36:02",
+          "speaker_name": "Sen. Pia S. Cayetano"
+        },
+        {
+          "segment_id": "S01816_L2",
+          "start_seconds": 20181.65,
+          "clock": "05:36:21",
+          "speaker_name": "Atty. James Bryan Ibrahim A. Alih"
+        },
+        {
+          "segment_id": "S01818",
+          "start_seconds": 20182.79,
+          "clock": "05:36:22",
+          "speaker_name": "Sen. Pia S. Cayetano"
+        }
+      ],
+      "heading": "A disputed identity link",
+      "id": "P011",
+      "kind": "finding",
+      "text": "A report about a purported ISIL member sharing a remitter's name prompted an objection from the defense. Presiding Officer Sen. Francis \"Chiz\" G. Escudero said no evidence established that the remitter and the report's subject were the same person, and ordered the display taken down. Sen. Robinhood \"Robin\" Padilla urged religious sensitivity and challenged the unverified connection. Alih said he was asking whether the witness verified clients, denied linking Cale88 or Islam to terrorism, and undertook to look for and provide verification. Asked to declare there was no ISIS connection, he said he was not competent to do so. Sen. Pia S. Cayetano also clarified who displayed the report; Alih confirmed the prosecution had shown it."
+    },
+    {
+      "citations": [
+        {
+          "segment_id": "S01184",
+          "start_seconds": 13929.89,
+          "clock": "03:52:09",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S01288",
+          "start_seconds": 15029.8,
+          "clock": "04:10:29",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S01293",
+          "start_seconds": 15080.16,
+          "clock": "04:11:20",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S01891",
+          "start_seconds": 20836.76,
+          "clock": "05:47:16",
+          "speaker_name": "Atty. Sheila C. Sison"
+        },
+        {
+          "segment_id": "S01893",
+          "start_seconds": 20903.45,
+          "clock": "05:48:23",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S01894",
+          "start_seconds": 20943.63,
+          "clock": "05:49:03",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S01896",
+          "start_seconds": 20974.6,
+          "clock": "05:49:34",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S01885",
+          "start_seconds": 20809.58,
+          "clock": "05:46:49",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S01887",
+          "start_seconds": 20815.14,
+          "clock": "05:46:55",
+          "speaker_name": "Atty. Sheila C. Sison"
+        },
+        {
+          "segment_id": "S01887_L2",
+          "start_seconds": 20816.1,
+          "clock": "05:46:56",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S01888",
+          "start_seconds": 20817.24,
+          "clock": "05:46:57",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S01890",
+          "start_seconds": 20820.14,
+          "clock": "05:47:00",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        }
+      ],
+      "heading": "The court and the summary",
+      "id": "P012",
+      "kind": "finding",
+      "text": "Escudero allowed the belated bank records to be examined during redirect as an exception to its ordinary scope. He directed review of Gatchalian's staff analysis and circulation to the senator-judges and both sides. Lead defense counsel Atty. Sheila C. Sison put on record the defense's reservation and objection to use of the clerk's summary, saying the defense had not tested its provenance, basis or assumptions. Escudero said the chart remained for guidance, would be revised and compared with the passbooks, and could not support a decision without proper identification, authentication and offer. He also directed comparison of photocopied passbook exhibits with the originals during marking, followed by return of the passbooks to the witness."
+    },
+    {
+      "citations": [
+        {
+          "segment_id": "S01902",
+          "start_seconds": 20995.64,
+          "clock": "05:49:55",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S01911",
+          "start_seconds": 21043.68,
+          "clock": "05:50:43",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S01869",
+          "start_seconds": 20709.87,
+          "clock": "05:45:09",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S01874",
+          "start_seconds": 20755.28,
+          "clock": "05:45:55",
+          "speaker_name": "Atty. Sheila C. Sison"
+        },
+        {
+          "segment_id": "S01876_L2",
+          "start_seconds": 20772.74,
+          "clock": "05:46:12",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S01879",
+          "start_seconds": 20781.05,
+          "clock": "05:46:21",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S01880",
+          "start_seconds": 20782.05,
+          "clock": "05:46:22",
+          "speaker_name": "Atty. Sheila C. Sison"
+        },
+        {
+          "segment_id": "S01881",
+          "start_seconds": 20785.67,
+          "clock": "05:46:25",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S01916",
+          "start_seconds": 21056.01,
+          "clock": "05:50:56",
+          "speaker_name": "Atty. Sheila C. Sison"
+        },
+        {
+          "segment_id": "S01917",
+          "start_seconds": 21059.77,
+          "clock": "05:50:59",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S01924_L2",
+          "start_seconds": 21160.4,
+          "clock": "05:52:40",
+          "speaker_name": "Rep. Terry L. Ridon"
+        },
+        {
+          "segment_id": "S01925",
+          "start_seconds": 21170.96,
+          "clock": "05:52:50",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S01926",
+          "start_seconds": 21176.58,
+          "clock": "05:52:56",
+          "speaker_name": "Atty. Sheila C. Sison"
+        },
+        {
+          "segment_id": "S01928",
+          "start_seconds": 21191.14,
+          "clock": "05:53:11",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S01896",
+          "start_seconds": 20974.6,
+          "clock": "05:49:34",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S01439",
+          "start_seconds": 16571.65,
+          "clock": "04:36:11",
+          "speaker_name": "Dr. Lourdes Tingson-Lebosada"
+        }
+      ],
+      "heading": "The next sitting",
+      "id": "P013",
+      "kind": "finding",
+      "text": "At the close, Escudero excused Tingson-Lebosada. One unopened box of banana chips, including its packaging and contents, was to remain untouched as object evidence. Sison confirmed that Vice President Sara Zimmerman Duterte would testify the following day. Escudero planned preliminary remarks on maintaining order and an effort to finish her testimony under the one-day witness rule. Public prosecutor Rep. Terry L. Ridon renewed a question about the Monday witness list; the answer was deferred until the next day. The sitting adjourned until December 4 at ten in the morning, with the summary comparison and further sale documentation still outstanding."
+    },
+    {
+      "citations": [],
+      "heading": "Closing",
+      "id": "P014",
+      "kind": "outro",
+      "text": "Each substantive point in this overview links to the reviewed transcript and the official Senate video. This has been the December 3, 2026 audio overview."
+    }
+  ],
+  "title": "December 3, 2026: Cale88 bank records and the completed testimony"
+}
