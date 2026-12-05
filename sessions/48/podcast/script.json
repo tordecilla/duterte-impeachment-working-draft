@@ -1,0 +1,2377 @@
+{
+  "description": "The Vice President defends her SALNs as prosecutors and senator-judges test bank, property and business explanations; the court sets evidence deadlines and tentative closing dates.",
+  "language": "en",
+  "segments": [
+    {
+      "citations": [],
+      "heading": "Opening",
+      "id": "P001",
+      "kind": "intro",
+      "text": "This is Working Draft's audio overview of the Impeachment Trial of Vice President Sara Duterte for December 4, 2026. This is a working reference, not an official Senate record."
+    },
+    {
+      "citations": [
+        {
+          "segment_id": "S00043",
+          "start_seconds": 1315.5,
+          "clock": "00:21:55",
+          "speaker_name": "Atty. Michael Wesley Poa"
+        },
+        {
+          "segment_id": "S00073",
+          "start_seconds": 1739.7,
+          "clock": "00:28:59",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S00108",
+          "start_seconds": 2000.57,
+          "clock": "00:33:20",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S00164",
+          "start_seconds": 2440.62,
+          "clock": "00:40:40",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02843",
+          "start_seconds": 39492.0,
+          "clock": "10:58:12",
+          "speaker_name": "Atty. Sheila C. Sison"
+        },
+        {
+          "segment_id": "S00076",
+          "start_seconds": 1752.88,
+          "clock": "00:29:12",
+          "speaker_name": "Atty. Michael Wesley Poa"
+        },
+        {
+          "segment_id": "S00077",
+          "start_seconds": 1762.98,
+          "clock": "00:29:22",
+          "speaker_name": "Atty. Michael Wesley Poa"
+        },
+        {
+          "segment_id": "S01065",
+          "start_seconds": 17220.01,
+          "clock": "04:47:00",
+          "speaker_name": "Atty. Michael Wesley Poa"
+        },
+        {
+          "segment_id": "S01066",
+          "start_seconds": 17252.25,
+          "clock": "04:47:32",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S01080",
+          "start_seconds": 17557.07,
+          "clock": "04:52:37",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S01082",
+          "start_seconds": 17617.02,
+          "clock": "04:53:37",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S01084",
+          "start_seconds": 17657.51,
+          "clock": "04:54:17",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S01089",
+          "start_seconds": 17781.38,
+          "clock": "04:56:21",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S01095",
+          "start_seconds": 17925.3,
+          "clock": "04:58:45",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S01099",
+          "start_seconds": 18000.0,
+          "clock": "05:00:00",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S01111",
+          "start_seconds": 18214.17,
+          "clock": "05:03:34",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S01122",
+          "start_seconds": 18366.73,
+          "clock": "05:06:06",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S01550",
+          "start_seconds": 23361.13,
+          "clock": "06:29:21",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S01552",
+          "start_seconds": 23379.36,
+          "clock": "06:29:39",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S01555",
+          "start_seconds": 23409.46,
+          "clock": "06:30:09",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S01557",
+          "start_seconds": 23420.42,
+          "clock": "06:30:20",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S01920L1",
+          "start_seconds": 29144.75,
+          "clock": "08:05:44",
+          "speaker_name": "Atty. Michael Wesley Poa"
+        },
+        {
+          "segment_id": "S01940",
+          "start_seconds": 29315.74,
+          "clock": "08:08:35",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S01949",
+          "start_seconds": 29347.11,
+          "clock": "08:09:07",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S01951",
+          "start_seconds": 29361.57,
+          "clock": "08:09:21",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S02332",
+          "start_seconds": 32755.5,
+          "clock": "09:05:55",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S01939",
+          "start_seconds": 29311.82,
+          "clock": "08:08:31",
+          "speaker_name": "Rep. Jose Manuel “Chel” I. Diokno"
+        },
+        {
+          "segment_id": "S01948",
+          "start_seconds": 29340.16,
+          "clock": "08:09:00",
+          "speaker_name": "Rep. Jose Manuel “Chel” I. Diokno"
+        },
+        {
+          "segment_id": "S02866",
+          "start_seconds": 39756.8,
+          "clock": "11:02:36",
+          "speaker_name": "Rep. Gerville “Jinky Bitrics” R. Luistro"
+        },
+        {
+          "segment_id": "S02873",
+          "start_seconds": 39826.89,
+          "clock": "11:03:46",
+          "speaker_name": "Atty. Sheila C. Sison"
+        },
+        {
+          "segment_id": "S02880",
+          "start_seconds": 41266.88,
+          "clock": "11:27:46",
+          "speaker_name": "Atty. Sheila C. Sison"
+        },
+        {
+          "segment_id": "S02911",
+          "start_seconds": 41904.88,
+          "clock": "11:38:24",
+          "speaker_name": "Rep. Gerville “Jinky Bitrics” R. Luistro"
+        },
+        {
+          "segment_id": "S02917",
+          "start_seconds": 41928.51,
+          "clock": "11:38:48",
+          "speaker_name": "Atty. Sheila C. Sison"
+        },
+        {
+          "segment_id": "S02877",
+          "start_seconds": 41235.98,
+          "clock": "11:27:15",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02882",
+          "start_seconds": 41430.35,
+          "clock": "11:30:30",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02912",
+          "start_seconds": 41913.0,
+          "clock": "11:38:33",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02886",
+          "start_seconds": 41664.71,
+          "clock": "11:34:24",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02887",
+          "start_seconds": 41700.24,
+          "clock": "11:35:00",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02889",
+          "start_seconds": 41722.34,
+          "clock": "11:35:22",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02891",
+          "start_seconds": 41739.18,
+          "clock": "11:35:39",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02895",
+          "start_seconds": 41787.57,
+          "clock": "11:36:27",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        }
+      ],
+      "heading": "The respondent testifies",
+      "id": "P002",
+      "kind": "finding",
+      "text": "Vice President Sara Zimmerman Duterte took the stand as the final defense witness on Article 2. She defended her Statements of Assets, Liabilities and Net Worth, or SALNs, denied unexplained wealth, and disputed the assumptions behind the prosecution's forensic report. After her examination, the defense rested. The court then turned to the formal offer of evidence and a tentative timetable for closing arguments and voting."
+    },
+    {
+      "citations": [
+        {
+          "segment_id": "S00043",
+          "start_seconds": 1315.5,
+          "clock": "00:21:55",
+          "speaker_name": "Atty. Michael Wesley Poa"
+        },
+        {
+          "segment_id": "S00073",
+          "start_seconds": 1739.7,
+          "clock": "00:28:59",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S00108",
+          "start_seconds": 2000.57,
+          "clock": "00:33:20",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S00164",
+          "start_seconds": 2440.62,
+          "clock": "00:40:40",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02843",
+          "start_seconds": 39492.0,
+          "clock": "10:58:12",
+          "speaker_name": "Atty. Sheila C. Sison"
+        },
+        {
+          "segment_id": "S00076",
+          "start_seconds": 1752.88,
+          "clock": "00:29:12",
+          "speaker_name": "Atty. Michael Wesley Poa"
+        },
+        {
+          "segment_id": "S00077",
+          "start_seconds": 1762.98,
+          "clock": "00:29:22",
+          "speaker_name": "Atty. Michael Wesley Poa"
+        },
+        {
+          "segment_id": "S00313",
+          "start_seconds": 4045.19,
+          "clock": "01:07:25",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S00314",
+          "start_seconds": 4078.38,
+          "clock": "01:07:58",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S00329_E3",
+          "start_seconds": 4202.73,
+          "clock": "01:10:02",
+          "speaker_name": "Atty. Michael Wesley Poa"
+        },
+        {
+          "segment_id": "S00334",
+          "start_seconds": 4227.45,
+          "clock": "01:10:27",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S00347",
+          "start_seconds": 4362.2,
+          "clock": "01:12:42",
+          "speaker_name": "Atty. Michael Wesley Poa"
+        },
+        {
+          "segment_id": "S00348",
+          "start_seconds": 4388.1900000000005,
+          "clock": "01:13:08",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S00476",
+          "start_seconds": 9513.78,
+          "clock": "02:38:33",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        }
+      ],
+      "heading": "The income account",
+      "id": "P003",
+      "kind": "finding",
+      "text": "Defense counsel Atty. Michael Wesley Poa led Duterte through her declarations and financial explanations. She identified her 2022 through 2025 SALNs, including an amended 2025 filing sworn in June 2026. She presented income summaries which she said came from Bureau of Internal Revenue records. The combined net income she gave for herself and her husband, Atty. Manases Reyes Carpio, was about 86.67 million pesos: about 33.7 million for her and 52.9 million for him. She described legal practice, investments, broadcasting and endorsements among the income sources."
+    },
+    {
+      "citations": [
+        {
+          "segment_id": "S00351",
+          "start_seconds": 4429.62,
+          "clock": "01:13:49",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S00353",
+          "start_seconds": 4489.16,
+          "clock": "01:14:49",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S00369",
+          "start_seconds": 4654.15,
+          "clock": "01:17:34",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S01389",
+          "start_seconds": 21319.44,
+          "clock": "05:55:19",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S01391",
+          "start_seconds": 21325.44,
+          "clock": "05:55:25",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S01393",
+          "start_seconds": 21333.45,
+          "clock": "05:55:33",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S01418",
+          "start_seconds": 21516.36,
+          "clock": "05:58:36",
+          "speaker_name": "Rep. Jose Manuel “Chel” I. Diokno"
+        },
+        {
+          "segment_id": "S01428",
+          "start_seconds": 21733.79,
+          "clock": "06:02:13",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S01444",
+          "start_seconds": 21949.16,
+          "clock": "06:05:49",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S01449",
+          "start_seconds": 22007.0,
+          "clock": "06:06:47",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S01390",
+          "start_seconds": 21320.36,
+          "clock": "05:55:20",
+          "speaker_name": "Rep. Jose Manuel “Chel” I. Diokno"
+        },
+        {
+          "segment_id": "S01427",
+          "start_seconds": 21698.6,
+          "clock": "06:01:38",
+          "speaker_name": "Rep. Jose Manuel “Chel” I. Diokno"
+        },
+        {
+          "segment_id": "S01443",
+          "start_seconds": 21935.83,
+          "clock": "06:05:35",
+          "speaker_name": "Rep. Jose Manuel “Chel” I. Diokno"
+        },
+        {
+          "segment_id": "S01388",
+          "start_seconds": 21316.16,
+          "clock": "05:55:16",
+          "speaker_name": "Rep. Jose Manuel “Chel” I. Diokno"
+        },
+        {
+          "segment_id": "S01392",
+          "start_seconds": 21326.7,
+          "clock": "05:55:26",
+          "speaker_name": "Rep. Jose Manuel “Chel” I. Diokno"
+        }
+      ],
+      "heading": "Separate finances and shared declarations",
+      "id": "P004",
+      "kind": "finding",
+      "text": "Public prosecutor Rep. Jose Manuel 'Chel' I. Diokno tested that account against their joint tax filings and consolidated financial statements. Duterte described finances managed separately in practice, with Carpio paying household expenses. She also acknowledged absolute community of property, no prenuptial agreement and no judicial separation. She identified her signature and their shared auditor, while maintaining that access to her husband's accounts depended on asking him."
+    },
+    {
+      "citations": [
+        {
+          "segment_id": "S00478",
+          "start_seconds": 9558.97,
+          "clock": "02:39:18",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S00480",
+          "start_seconds": 9598.68,
+          "clock": "02:39:58",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S00620",
+          "start_seconds": 11226.02,
+          "clock": "03:07:06",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S00622",
+          "start_seconds": 11272.32,
+          "clock": "03:07:52",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S00629",
+          "start_seconds": 11358.72,
+          "clock": "03:09:18",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S00635",
+          "start_seconds": 11478.07,
+          "clock": "03:11:18",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S01487",
+          "start_seconds": 22477.26,
+          "clock": "06:14:37",
+          "speaker_name": "Rep. Jose Manuel “Chel” I. Diokno"
+        },
+        {
+          "segment_id": "S01495",
+          "start_seconds": 22623.0,
+          "clock": "06:17:03",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S01497",
+          "start_seconds": 22628.88,
+          "clock": "06:17:08",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S02566",
+          "start_seconds": 35627.8,
+          "clock": "09:53:47",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S02568",
+          "start_seconds": 35680.99,
+          "clock": "09:54:40",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S00479",
+          "start_seconds": 9569.39,
+          "clock": "02:39:29",
+          "speaker_name": "Atty. Michael Wesley Poa"
+        }
+      ],
+      "heading": "The cash comparison",
+      "id": "P005",
+      "kind": "finding",
+      "text": "The numbers became a central dispute. For 2022, Diokno compared combined SALN entries for other personal properties of about 13.33 million pesos with financial-statement cash of about 21.23 million. For 2023, he compared about 14.73 million with about 28.97 million. Duterte said cash had been included in other personal properties, that errors were corrected in succeeding filings as information arrived, and that the spouses' computations should be separated. Later, she said the financial statements concerned business money."
+    },
+    {
+      "citations": [
+        {
+          "segment_id": "S02657",
+          "start_seconds": 36516.66,
+          "clock": "10:08:36",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S01645",
+          "start_seconds": 24361.62,
+          "clock": "06:46:01",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S01672",
+          "start_seconds": 24561.58,
+          "clock": "06:49:21",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S02457",
+          "start_seconds": 34454.71,
+          "clock": "09:34:14",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S02465",
+          "start_seconds": 34577.42,
+          "clock": "09:36:17",
+          "speaker_name": "Rep. Jose Manuel “Chel” I. Diokno"
+        },
+        {
+          "segment_id": "S02468",
+          "start_seconds": 34619.92,
+          "clock": "09:36:59",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S02469",
+          "start_seconds": 34640.34,
+          "clock": "09:37:20",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        }
+      ],
+      "heading": "Properties described as sales",
+      "id": "P006",
+      "kind": "finding",
+      "text": "Property entries brought a different question: how to describe a transfer when the recipient says she paid nothing. Duterte attributed five properties to her parents' separation and two to gifts from her father. She said the sale descriptions and acquisition costs followed deeds of absolute sale. Diokno challenged the accuracy of those entries. On recross, she maintained the documentary basis and proposed a remarks column to explain the history."
+    },
+    {
+      "citations": [
+        {
+          "segment_id": "S02653",
+          "start_seconds": 36456.83,
+          "clock": "10:07:36",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02654",
+          "start_seconds": 36465.85,
+          "clock": "10:07:45",
+          "speaker_name": "Sen. Erwin Tulfo"
+        },
+        {
+          "segment_id": "S02657",
+          "start_seconds": 36516.66,
+          "clock": "10:08:36",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S02658",
+          "start_seconds": 36544.59,
+          "clock": "10:09:04",
+          "speaker_name": "Sen. Erwin Tulfo"
+        },
+        {
+          "segment_id": "S02659",
+          "start_seconds": 36582.84,
+          "clock": "10:09:42",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S02660",
+          "start_seconds": 36628.69,
+          "clock": "10:10:28",
+          "speaker_name": "Sen. Erwin Tulfo"
+        },
+        {
+          "segment_id": "S02661",
+          "start_seconds": 36661.47,
+          "clock": "10:11:01",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S02662",
+          "start_seconds": 36671.65,
+          "clock": "10:11:11",
+          "speaker_name": "Sen. Erwin Tulfo"
+        },
+        {
+          "segment_id": "S02663",
+          "start_seconds": 36692.52,
+          "clock": "10:11:32",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S02665",
+          "start_seconds": 36735.18,
+          "clock": "10:12:15",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S02666",
+          "start_seconds": 36746.89,
+          "clock": "10:12:26",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S02667",
+          "start_seconds": 36771.98,
+          "clock": "10:12:51",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S02668",
+          "start_seconds": 36792.86,
+          "clock": "10:13:12",
+          "speaker_name": "Sen. Erwin Tulfo"
+        },
+        {
+          "segment_id": "S02669",
+          "start_seconds": 36825.87,
+          "clock": "10:13:45",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S01196",
+          "start_seconds": 19644.52,
+          "clock": "05:27:24",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S01197",
+          "start_seconds": 19694.69,
+          "clock": "05:28:14",
+          "speaker_name": "Sen. Risa Hontiveros"
+        },
+        {
+          "segment_id": "S02475",
+          "start_seconds": 34692.09,
+          "clock": "09:38:12",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02481",
+          "start_seconds": 34725.16,
+          "clock": "09:38:45",
+          "speaker_name": "Sen. Risa Hontiveros"
+        },
+        {
+          "segment_id": "S02482",
+          "start_seconds": 34743.49,
+          "clock": "09:39:03",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S02487",
+          "start_seconds": 34774.1,
+          "clock": "09:39:34",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S02488",
+          "start_seconds": 34778.82,
+          "clock": "09:39:38",
+          "speaker_name": "Sen. Risa Hontiveros"
+        },
+        {
+          "segment_id": "S02490L1",
+          "start_seconds": 34820.22,
+          "clock": "09:40:20",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S02492",
+          "start_seconds": 34838.56,
+          "clock": "09:40:38",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S02495",
+          "start_seconds": 34872.42,
+          "clock": "09:41:12",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S02499",
+          "start_seconds": 34898.01,
+          "clock": "09:41:38",
+          "speaker_name": "Sen. Risa Hontiveros"
+        },
+        {
+          "segment_id": "S02500",
+          "start_seconds": 34916.09,
+          "clock": "09:41:56",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S02503",
+          "start_seconds": 34942.35,
+          "clock": "09:42:22",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S02758",
+          "start_seconds": 38433.01,
+          "clock": "10:40:33",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02761",
+          "start_seconds": 38449.85,
+          "clock": "10:40:49",
+          "speaker_name": "Sen. Risa Hontiveros"
+        },
+        {
+          "segment_id": "S02762",
+          "start_seconds": 38474.49,
+          "clock": "10:41:14",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S02766",
+          "start_seconds": 38479.73,
+          "clock": "10:41:19",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S02769",
+          "start_seconds": 38486.78,
+          "clock": "10:41:26",
+          "speaker_name": "Sen. Risa Hontiveros"
+        },
+        {
+          "segment_id": "S02771",
+          "start_seconds": 38506.7,
+          "clock": "10:41:46",
+          "speaker_name": "Sen. Risa Hontiveros"
+        },
+        {
+          "segment_id": "S02772",
+          "start_seconds": 38507.76,
+          "clock": "10:41:47",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S02773",
+          "start_seconds": 38509.12,
+          "clock": "10:41:49",
+          "speaker_name": "Sen. Risa Hontiveros"
+        },
+        {
+          "segment_id": "S02774",
+          "start_seconds": 38562.98,
+          "clock": "10:42:42",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S02774L1",
+          "start_seconds": 38568.59,
+          "clock": "10:42:48",
+          "speaker_name": "Sen. Risa Hontiveros"
+        },
+        {
+          "segment_id": "S02776",
+          "start_seconds": 38596.99,
+          "clock": "10:43:16",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S02777",
+          "start_seconds": 38610.85,
+          "clock": "10:43:30",
+          "speaker_name": "Sen. Risa Hontiveros"
+        },
+        {
+          "segment_id": "S02779",
+          "start_seconds": 38662.0,
+          "clock": "10:44:22",
+          "speaker_name": "Sen. Risa Hontiveros"
+        },
+        {
+          "segment_id": "S02783",
+          "start_seconds": 38713.09,
+          "clock": "10:45:13",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S02788",
+          "start_seconds": 38733.86,
+          "clock": "10:45:33",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S02790",
+          "start_seconds": 38739.26,
+          "clock": "10:45:39",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02794",
+          "start_seconds": 38748.88,
+          "clock": "10:45:48",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02799",
+          "start_seconds": 38769.74,
+          "clock": "10:46:09",
+          "speaker_name": "Sen. Risa Hontiveros"
+        },
+        {
+          "segment_id": "S02800",
+          "start_seconds": 38782.3,
+          "clock": "10:46:22",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S02801",
+          "start_seconds": 38794.91,
+          "clock": "10:46:34",
+          "speaker_name": "Sen. Risa Hontiveros"
+        },
+        {
+          "segment_id": "S02802L1",
+          "start_seconds": 38804.53,
+          "clock": "10:46:44",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        }
+      ],
+      "heading": "Questions about the transfers",
+      "id": "P007",
+      "kind": "finding",
+      "text": "Sen. Erwin Tulfo pressed the distinction between sales and donations, citing Civil Code Article 726. Duterte said lawyers had used deeds of absolute sale and that she learned of the transfers while preparing her 2007 SALN. Sen. Risa Hontiveros also challenged the sale designation and whether informal financial arrangements changed the spouses' SALN duties. Duterte maintained that her declarations were accurate when filed and said the form lacked a way to explain the effect of her parents' separation."
+    },
+    {
+      "citations": [
+        {
+          "segment_id": "S00528",
+          "start_seconds": 9981.91,
+          "clock": "02:46:21",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S00535",
+          "start_seconds": 10056.35,
+          "clock": "02:47:36",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S00559",
+          "start_seconds": 10363.56,
+          "clock": "02:52:43",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S00567",
+          "start_seconds": 10473.95,
+          "clock": "02:54:33",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S00972",
+          "start_seconds": 16271.15,
+          "clock": "04:31:11",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S00974",
+          "start_seconds": 16341.48,
+          "clock": "04:32:21",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S00976",
+          "start_seconds": 16367.28,
+          "clock": "04:32:47",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S00980",
+          "start_seconds": 16387.58,
+          "clock": "04:33:07",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S01894",
+          "start_seconds": 28914.37,
+          "clock": "08:01:54",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S01898",
+          "start_seconds": 28937.66,
+          "clock": "08:02:17",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S01906",
+          "start_seconds": 29021.23,
+          "clock": "08:03:41",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S01909",
+          "start_seconds": 29035.22,
+          "clock": "08:03:55",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S02445",
+          "start_seconds": 34355.65,
+          "clock": "09:32:35",
+          "speaker_name": "Atty. Michael Wesley Poa"
+        },
+        {
+          "segment_id": "S02448",
+          "start_seconds": 34382.38,
+          "clock": "09:33:02",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S01888",
+          "start_seconds": 28886.94,
+          "clock": "08:01:26",
+          "speaker_name": "Rep. Jose Manuel “Chel” I. Diokno"
+        },
+        {
+          "segment_id": "S01903",
+          "start_seconds": 28999.75,
+          "clock": "08:03:19",
+          "speaker_name": "Rep. Jose Manuel “Chel” I. Diokno"
+        },
+        {
+          "segment_id": "S01905",
+          "start_seconds": 29014.67,
+          "clock": "08:03:34",
+          "speaker_name": "Rep. Jose Manuel “Chel” I. Diokno"
+        },
+        {
+          "segment_id": "S02447",
+          "start_seconds": 34374.96,
+          "clock": "09:32:54",
+          "speaker_name": "Atty. Michael Wesley Poa"
+        }
+      ],
+      "heading": "Account names and ownership",
+      "id": "P008",
+      "kind": "finding",
+      "text": "The bank examination repeatedly returned to whose money an account held. Duterte denied knowing or transacting in BPI accounts associated with her father, Rodrigo Duterte, despite acknowledging signatures on specimen cards. She said her parents brought many documents for signature. On redirect, she identified no signature of hers on a June 2015 updating form for one disputed account. She also identified a bank response invoking secrecy without disclosing whether the listed accounts existed."
+    },
+    {
+      "citations": [
+        {
+          "segment_id": "S00577",
+          "start_seconds": 10581.44,
+          "clock": "02:56:21",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S00578",
+          "start_seconds": 10611.04,
+          "clock": "02:56:51",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S00583_E2",
+          "start_seconds": 10670.14,
+          "clock": "02:57:50",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S00586",
+          "start_seconds": 10707.34,
+          "clock": "02:58:27",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S00587",
+          "start_seconds": 10801.71,
+          "clock": "03:00:01",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S00740",
+          "start_seconds": 12719.21,
+          "clock": "03:31:59",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S00746",
+          "start_seconds": 12784.91,
+          "clock": "03:33:04",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S00778",
+          "start_seconds": 12961.97,
+          "clock": "03:36:01",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S00802",
+          "start_seconds": 13177.12,
+          "clock": "03:39:37",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S02016",
+          "start_seconds": 30042.14,
+          "clock": "08:20:42",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S02020",
+          "start_seconds": 30092.55,
+          "clock": "08:21:32",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S02032",
+          "start_seconds": 30201.61,
+          "clock": "08:23:21",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S02036",
+          "start_seconds": 30274.31,
+          "clock": "08:24:34",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S02152",
+          "start_seconds": 31121.07,
+          "clock": "08:38:41",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S00747",
+          "start_seconds": 12795.7,
+          "clock": "03:33:15",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S00753",
+          "start_seconds": 12818.43,
+          "clock": "03:33:38",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        }
+      ],
+      "heading": "Explanations and supporting records",
+      "id": "P009",
+      "kind": "finding",
+      "text": "For other balances, Duterte described money belonging to a child or reserved for her mother's medical expenses. For Carpio's accounts, she relayed explanations involving law-office funds, loans, children and pooled money. Asked for documentary proof of the law-office explanation, she said she had none beyond Carpio's account and offered to obtain bank records. Presiding Officer Sen. Francis 'Chiz' G. Escudero separately verified in-trust labels on three children's PNB accounts and said additional documents were unnecessary for those three."
+    },
+    {
+      "citations": [
+        {
+          "segment_id": "S00662",
+          "start_seconds": 11721.78,
+          "clock": "03:15:21",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S00665_E3",
+          "start_seconds": 11786.84,
+          "clock": "03:16:26",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S00672_E2",
+          "start_seconds": 11869.71,
+          "clock": "03:17:49",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S00682",
+          "start_seconds": 11969.01,
+          "clock": "03:19:29",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S00684",
+          "start_seconds": 12008.93,
+          "clock": "03:20:08",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S00989",
+          "start_seconds": 16561.43,
+          "clock": "04:36:01",
+          "speaker_name": "Atty. Michael Wesley Poa"
+        },
+        {
+          "segment_id": "S00991",
+          "start_seconds": 16606.51,
+          "clock": "04:36:46",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S00995",
+          "start_seconds": 16668.17,
+          "clock": "04:37:48",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S00996",
+          "start_seconds": 16705.35,
+          "clock": "04:38:25",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S01007",
+          "start_seconds": 16801.87,
+          "clock": "04:40:01",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S01034",
+          "start_seconds": 16978.24,
+          "clock": "04:42:58",
+          "speaker_name": "Atty. Michael Wesley Poa"
+        },
+        {
+          "segment_id": "S01057",
+          "start_seconds": 17141.39,
+          "clock": "04:45:41",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S01058",
+          "start_seconds": 17154.32,
+          "clock": "04:45:54",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S02168",
+          "start_seconds": 31317.6,
+          "clock": "08:41:57",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S02169",
+          "start_seconds": 31331.06,
+          "clock": "08:42:11",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S02175",
+          "start_seconds": 31398.01,
+          "clock": "08:43:18",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        }
+      ],
+      "heading": "Dollar disclosures",
+      "id": "P010",
+      "kind": "finding",
+      "text": "Duterte disclosed PSBank dollar time deposits of about 8,082 dollars in her name and 6,543 dollars jointly with Carpio, describing childhood savings and wedding gifts. Poa read a 2025 BPI balance of about 5,166 dollars for an account jointly named with her father. She described it as dormant. Escudero allowed joint foreign-currency disclosures on fair-trial grounds, preserving possible co-owner remedies. Duterte offered waivers for her accounts and her share of joint accounts and said she would ask Carpio for his waiver."
+    },
+    {
+      "citations": [
+        {
+          "segment_id": "S01065",
+          "start_seconds": 17220.01,
+          "clock": "04:47:00",
+          "speaker_name": "Atty. Michael Wesley Poa"
+        },
+        {
+          "segment_id": "S01066",
+          "start_seconds": 17252.25,
+          "clock": "04:47:32",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S01080",
+          "start_seconds": 17557.07,
+          "clock": "04:52:37",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S01082",
+          "start_seconds": 17617.02,
+          "clock": "04:53:37",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S01084",
+          "start_seconds": 17657.51,
+          "clock": "04:54:17",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S01089",
+          "start_seconds": 17781.38,
+          "clock": "04:56:21",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S01095",
+          "start_seconds": 17925.3,
+          "clock": "04:58:45",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S01099",
+          "start_seconds": 18000.0,
+          "clock": "05:00:00",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S01111",
+          "start_seconds": 18214.17,
+          "clock": "05:03:34",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S01122",
+          "start_seconds": 18366.73,
+          "clock": "05:06:06",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S01550",
+          "start_seconds": 23361.13,
+          "clock": "06:29:21",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S01552",
+          "start_seconds": 23379.36,
+          "clock": "06:29:39",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S01555",
+          "start_seconds": 23409.46,
+          "clock": "06:30:09",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S01557",
+          "start_seconds": 23420.42,
+          "clock": "06:30:20",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S01920L1",
+          "start_seconds": 29144.75,
+          "clock": "08:05:44",
+          "speaker_name": "Atty. Michael Wesley Poa"
+        },
+        {
+          "segment_id": "S01940",
+          "start_seconds": 29315.74,
+          "clock": "08:08:35",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S01949",
+          "start_seconds": 29347.11,
+          "clock": "08:09:07",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S01951",
+          "start_seconds": 29361.57,
+          "clock": "08:09:21",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S02332",
+          "start_seconds": 32755.5,
+          "clock": "09:05:55",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S01939",
+          "start_seconds": 29311.82,
+          "clock": "08:08:31",
+          "speaker_name": "Rep. Jose Manuel “Chel” I. Diokno"
+        },
+        {
+          "segment_id": "S01948",
+          "start_seconds": 29340.16,
+          "clock": "08:09:00",
+          "speaker_name": "Rep. Jose Manuel “Chel” I. Diokno"
+        },
+        {
+          "segment_id": "S02186",
+          "start_seconds": 31525.8,
+          "clock": "08:45:25",
+          "speaker_name": "Rep. Jose Manuel “Chel” I. Diokno"
+        },
+        {
+          "segment_id": "S02187",
+          "start_seconds": 31576.78,
+          "clock": "08:46:16",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S02188",
+          "start_seconds": 31581.65,
+          "clock": "08:46:21",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S02221",
+          "start_seconds": 31948.23,
+          "clock": "08:52:28",
+          "speaker_name": "Rep. Jose Manuel “Chel” I. Diokno"
+        },
+        {
+          "segment_id": "S02224",
+          "start_seconds": 31981.03,
+          "clock": "08:53:01",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S02228",
+          "start_seconds": 32016.24,
+          "clock": "08:53:36",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S02253",
+          "start_seconds": 32220.39,
+          "clock": "08:57:00",
+          "speaker_name": "Rep. Jose Manuel “Chel” I. Diokno"
+        },
+        {
+          "segment_id": "S02254",
+          "start_seconds": 32244.21,
+          "clock": "08:57:24",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S02259",
+          "start_seconds": 32300.64,
+          "clock": "08:58:20",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S02260",
+          "start_seconds": 32300.88,
+          "clock": "08:58:20",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S02266",
+          "start_seconds": 32315.91,
+          "clock": "08:58:35",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S02268",
+          "start_seconds": 32319.95,
+          "clock": "08:58:39",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        }
+      ],
+      "heading": "The forensic report challenged",
+      "id": "P011",
+      "kind": "finding",
+      "text": "Duterte disputed the roughly 817.87-million-peso total in the forensic report of prosecution witness Atty. Alexander B. Cabrera. Her challenges included treating deposits as income, assigning ownership from account names, and valuing properties and corporate interests. She said she disputed the assumptions drawn from agency submissions. Diokno read passages to test her criticism; she accepted his correction that the report mentioned her husband's income, while maintaining that other income was omitted. On one property, she favored the deed's acquisition cost over a loan application's 16.2-million-peso figure."
+    },
+    {
+      "citations": [
+        {
+          "segment_id": "S00840",
+          "start_seconds": 13714.71,
+          "clock": "03:48:34",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S00861",
+          "start_seconds": 14088.4,
+          "clock": "03:54:48",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S00864",
+          "start_seconds": 14166.29,
+          "clock": "03:56:06",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S00874",
+          "start_seconds": 14263.06,
+          "clock": "03:57:43",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S00878",
+          "start_seconds": 14320.869999999999,
+          "clock": "03:58:40",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S00902_M2",
+          "start_seconds": 14703.61,
+          "clock": "04:05:03",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S01577",
+          "start_seconds": 23634.41,
+          "clock": "06:33:54",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S01579",
+          "start_seconds": 23698.88,
+          "clock": "06:34:58",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S02540",
+          "start_seconds": 35297.47,
+          "clock": "09:48:17",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S02618",
+          "start_seconds": 36073.16,
+          "clock": "10:01:13",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S02620",
+          "start_seconds": 36097.75,
+          "clock": "10:01:37",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S02622",
+          "start_seconds": 36127.64,
+          "clock": "10:02:07",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S02623",
+          "start_seconds": 36140.09,
+          "clock": "10:02:20",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S02625",
+          "start_seconds": 36147.61,
+          "clock": "10:02:27",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S02505",
+          "start_seconds": 34959.74,
+          "clock": "09:42:39",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02513",
+          "start_seconds": 34996.64,
+          "clock": "09:43:16",
+          "speaker_name": "Sen. Raffy T. Tulfo"
+        },
+        {
+          "segment_id": "S02514",
+          "start_seconds": 35009.85,
+          "clock": "09:43:29",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S02516",
+          "start_seconds": 35014.11,
+          "clock": "09:43:34",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S02521",
+          "start_seconds": 35033.04,
+          "clock": "09:43:53",
+          "speaker_name": "Sen. Raffy T. Tulfo"
+        },
+        {
+          "segment_id": "S02522",
+          "start_seconds": 35046.94,
+          "clock": "09:44:06",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S02523L1",
+          "start_seconds": 35057.14,
+          "clock": "09:44:17",
+          "speaker_name": "Sen. Raffy T. Tulfo"
+        },
+        {
+          "segment_id": "S02524",
+          "start_seconds": 35066.77,
+          "clock": "09:44:26",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S02525",
+          "start_seconds": 35069.07,
+          "clock": "09:44:29",
+          "speaker_name": "Sen. Raffy T. Tulfo"
+        },
+        {
+          "segment_id": "S02526",
+          "start_seconds": 35087.83,
+          "clock": "09:44:47",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S02527",
+          "start_seconds": 35095.35,
+          "clock": "09:44:55",
+          "speaker_name": "Sen. Raffy T. Tulfo"
+        },
+        {
+          "segment_id": "S02528",
+          "start_seconds": 35132.19,
+          "clock": "09:45:32",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S02532",
+          "start_seconds": 35196.19,
+          "clock": "09:46:36",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S02534",
+          "start_seconds": 35228.34,
+          "clock": "09:47:08",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S02536",
+          "start_seconds": 35241.6,
+          "clock": "09:47:21",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S02538",
+          "start_seconds": 35260.16,
+          "clock": "09:47:40",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S02539",
+          "start_seconds": 35270.92,
+          "clock": "09:47:50",
+          "speaker_name": "Sen. Raffy T. Tulfo"
+        },
+        {
+          "segment_id": "S02546",
+          "start_seconds": 35338.08,
+          "clock": "09:48:58",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S02547",
+          "start_seconds": 35339.46,
+          "clock": "09:48:59",
+          "speaker_name": "Sen. Raffy T. Tulfo"
+        }
+      ],
+      "heading": "Which business interest",
+      "id": "P012",
+      "kind": "finding",
+      "text": "Business holdings produced another sustained exchange. Duterte described her GenCorp interest as 15 percent of its Jollibee Times Square Plaza branch, rather than an interest across all five stores. She said she learned during trial that the entities were separate. Her proposed SALN correction would keep GenCorp and add the branch name. Sen. Raffy T. Tulfo challenged that explanation and cited fifteen Davao City contracts totaling about 34.22 million pesos, arguing that the family relationship created a conflict. Duterte said she neither decided nor participated in city government."
+    },
+    {
+      "citations": [
+        {
+          "segment_id": "S02653",
+          "start_seconds": 36456.83,
+          "clock": "10:07:36",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02654",
+          "start_seconds": 36465.85,
+          "clock": "10:07:45",
+          "speaker_name": "Sen. Erwin Tulfo"
+        },
+        {
+          "segment_id": "S02657",
+          "start_seconds": 36516.66,
+          "clock": "10:08:36",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S02658",
+          "start_seconds": 36544.59,
+          "clock": "10:09:04",
+          "speaker_name": "Sen. Erwin Tulfo"
+        },
+        {
+          "segment_id": "S02659",
+          "start_seconds": 36582.84,
+          "clock": "10:09:42",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S02660",
+          "start_seconds": 36628.69,
+          "clock": "10:10:28",
+          "speaker_name": "Sen. Erwin Tulfo"
+        },
+        {
+          "segment_id": "S02661",
+          "start_seconds": 36661.47,
+          "clock": "10:11:01",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S02662",
+          "start_seconds": 36671.65,
+          "clock": "10:11:11",
+          "speaker_name": "Sen. Erwin Tulfo"
+        },
+        {
+          "segment_id": "S02663",
+          "start_seconds": 36692.52,
+          "clock": "10:11:32",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S02665",
+          "start_seconds": 36735.18,
+          "clock": "10:12:15",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S02666",
+          "start_seconds": 36746.89,
+          "clock": "10:12:26",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S02667",
+          "start_seconds": 36771.98,
+          "clock": "10:12:51",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S02668",
+          "start_seconds": 36792.86,
+          "clock": "10:13:12",
+          "speaker_name": "Sen. Erwin Tulfo"
+        },
+        {
+          "segment_id": "S02669",
+          "start_seconds": 36825.87,
+          "clock": "10:13:45",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S02672",
+          "start_seconds": 36854.03,
+          "clock": "10:14:14",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02674",
+          "start_seconds": 36861.73,
+          "clock": "10:14:21",
+          "speaker_name": "Sen. Panfilo “Ping” M. Lacson"
+        },
+        {
+          "segment_id": "S02676",
+          "start_seconds": 36935.45,
+          "clock": "10:15:35",
+          "speaker_name": "Sen. Panfilo “Ping” M. Lacson"
+        },
+        {
+          "segment_id": "S02680",
+          "start_seconds": 37017.55,
+          "clock": "10:16:57",
+          "speaker_name": "Sen. Panfilo “Ping” M. Lacson"
+        },
+        {
+          "segment_id": "S02681",
+          "start_seconds": 37052.28,
+          "clock": "10:17:32",
+          "speaker_name": "Sen. Panfilo “Ping” M. Lacson"
+        },
+        {
+          "segment_id": "S02683",
+          "start_seconds": 37166.26,
+          "clock": "10:19:26",
+          "speaker_name": "Sen. Panfilo “Ping” M. Lacson"
+        },
+        {
+          "segment_id": "S02688",
+          "start_seconds": 37220.41,
+          "clock": "10:20:20",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S02689",
+          "start_seconds": 37245.53,
+          "clock": "10:20:45",
+          "speaker_name": "Sen. Panfilo “Ping” M. Lacson"
+        },
+        {
+          "segment_id": "S02745",
+          "start_seconds": 38258.37,
+          "clock": "10:37:38",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02746",
+          "start_seconds": 38262.0,
+          "clock": "10:37:42",
+          "speaker_name": "Sen. Panfilo “Ping” M. Lacson"
+        },
+        {
+          "segment_id": "S02754",
+          "start_seconds": 38379.62,
+          "clock": "10:39:39",
+          "speaker_name": "Sen. Robinhood “Robin” Padilla"
+        },
+        {
+          "segment_id": "S02755",
+          "start_seconds": 38418.05,
+          "clock": "10:40:18",
+          "speaker_name": "Sen. Robinhood “Robin” Padilla"
+        },
+        {
+          "segment_id": "S02756",
+          "start_seconds": 38423.99,
+          "clock": "10:40:23",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02757",
+          "start_seconds": 38426.33,
+          "clock": "10:40:26",
+          "speaker_name": "Sen. Panfilo “Ping” M. Lacson"
+        }
+      ],
+      "heading": "Payments and constitutional readings",
+      "id": "P013",
+      "kind": "finding",
+      "text": "Erwin Tulfo also questioned a 2.14-million-peso receipt and invoked Article Seven, Section Thirteen of the Constitution. Duterte argued that the restriction concerned business participation and conflicts of interest, saying she performed no work at the branch. Sen. Panfilo 'Ping' M. Lacson offered a broader reading from constitutional deliberations: senior executive officials should devote their full attention to public duties. These competing readings formed part of the senators' questioning of her continuing business interests."
+    },
+    {
+      "citations": [
+        {
+          "segment_id": "S02585",
+          "start_seconds": 35840.66,
+          "clock": "09:57:20",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02588",
+          "start_seconds": 35853.42,
+          "clock": "09:57:33",
+          "speaker_name": "Sen. Paolo Benigno “Bam” Aquino"
+        },
+        {
+          "segment_id": "S02597L1",
+          "start_seconds": 35971.86,
+          "clock": "09:59:31",
+          "speaker_name": "Atty. Michael Wesley Poa"
+        },
+        {
+          "segment_id": "S02602",
+          "start_seconds": 35979.96,
+          "clock": "09:59:39",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S02614",
+          "start_seconds": 36042.98,
+          "clock": "10:00:42",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S02616",
+          "start_seconds": 36050.82,
+          "clock": "10:00:50",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S02617",
+          "start_seconds": 36057.91,
+          "clock": "10:00:57",
+          "speaker_name": "Sen. Paolo Benigno “Bam” Aquino"
+        },
+        {
+          "segment_id": "S02618",
+          "start_seconds": 36073.16,
+          "clock": "10:01:13",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S02620",
+          "start_seconds": 36097.75,
+          "clock": "10:01:37",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S02621",
+          "start_seconds": 36099.47,
+          "clock": "10:01:39",
+          "speaker_name": "Sen. Paolo Benigno “Bam” Aquino"
+        },
+        {
+          "segment_id": "S02622",
+          "start_seconds": 36127.64,
+          "clock": "10:02:07",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S02623",
+          "start_seconds": 36140.09,
+          "clock": "10:02:20",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S02625",
+          "start_seconds": 36147.61,
+          "clock": "10:02:27",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S02628",
+          "start_seconds": 36160.97,
+          "clock": "10:02:40",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02631",
+          "start_seconds": 36171.43,
+          "clock": "10:02:51",
+          "speaker_name": "Sen. Sherwin T. Gatchalian"
+        },
+        {
+          "segment_id": "S02635",
+          "start_seconds": 36227.14,
+          "clock": "10:03:47",
+          "speaker_name": "Sen. Sherwin T. Gatchalian"
+        },
+        {
+          "segment_id": "S02639",
+          "start_seconds": 36280.79,
+          "clock": "10:04:40",
+          "speaker_name": "Sen. Sherwin T. Gatchalian"
+        },
+        {
+          "segment_id": "S02643",
+          "start_seconds": 36322.56,
+          "clock": "10:05:22",
+          "speaker_name": "Sen. Sherwin T. Gatchalian"
+        },
+        {
+          "segment_id": "S02644",
+          "start_seconds": 36347.78,
+          "clock": "10:05:47",
+          "speaker_name": "Sen. Sherwin T. Gatchalian"
+        },
+        {
+          "segment_id": "S02645",
+          "start_seconds": 36373.99,
+          "clock": "10:06:13",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S02647",
+          "start_seconds": 36399.93,
+          "clock": "10:06:39",
+          "speaker_name": "Sen. Sherwin T. Gatchalian"
+        },
+        {
+          "segment_id": "S02650",
+          "start_seconds": 36434.22,
+          "clock": "10:07:14",
+          "speaker_name": "Sen. Sherwin T. Gatchalian"
+        },
+        {
+          "segment_id": "S02651",
+          "start_seconds": 36449.87,
+          "clock": "10:07:29",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S02672",
+          "start_seconds": 36854.03,
+          "clock": "10:14:14",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02674",
+          "start_seconds": 36861.73,
+          "clock": "10:14:21",
+          "speaker_name": "Sen. Panfilo “Ping” M. Lacson"
+        },
+        {
+          "segment_id": "S02676",
+          "start_seconds": 36935.45,
+          "clock": "10:15:35",
+          "speaker_name": "Sen. Panfilo “Ping” M. Lacson"
+        },
+        {
+          "segment_id": "S02680",
+          "start_seconds": 37017.55,
+          "clock": "10:16:57",
+          "speaker_name": "Sen. Panfilo “Ping” M. Lacson"
+        },
+        {
+          "segment_id": "S02681",
+          "start_seconds": 37052.28,
+          "clock": "10:17:32",
+          "speaker_name": "Sen. Panfilo “Ping” M. Lacson"
+        },
+        {
+          "segment_id": "S02683",
+          "start_seconds": 37166.26,
+          "clock": "10:19:26",
+          "speaker_name": "Sen. Panfilo “Ping” M. Lacson"
+        },
+        {
+          "segment_id": "S02688",
+          "start_seconds": 37220.41,
+          "clock": "10:20:20",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S02689",
+          "start_seconds": 37245.53,
+          "clock": "10:20:45",
+          "speaker_name": "Sen. Panfilo “Ping” M. Lacson"
+        },
+        {
+          "segment_id": "S02745",
+          "start_seconds": 38258.37,
+          "clock": "10:37:38",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02746",
+          "start_seconds": 38262.0,
+          "clock": "10:37:42",
+          "speaker_name": "Sen. Panfilo “Ping” M. Lacson"
+        },
+        {
+          "segment_id": "S02754",
+          "start_seconds": 38379.62,
+          "clock": "10:39:39",
+          "speaker_name": "Sen. Robinhood “Robin” Padilla"
+        },
+        {
+          "segment_id": "S02755",
+          "start_seconds": 38418.05,
+          "clock": "10:40:18",
+          "speaker_name": "Sen. Robinhood “Robin” Padilla"
+        },
+        {
+          "segment_id": "S02756",
+          "start_seconds": 38423.99,
+          "clock": "10:40:23",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02757",
+          "start_seconds": 38426.33,
+          "clock": "10:40:26",
+          "speaker_name": "Sen. Panfilo “Ping” M. Lacson"
+        }
+      ],
+      "heading": "Investments without a breakdown",
+      "id": "P014",
+      "kind": "finding",
+      "text": "Sen. Paolo Benigno 'Bam' Aquino distinguished four investment holdings from bank accounts. Duterte said Carpio confirmed them and described pooled investments involving other people. Sen. Sherwin T. Gatchalian then compared securities investments and insurance with the SALN's lumped personal-property figures, putting the investments and insurance at almost 46 million pesos. Duterte said she had no breakdown and did not reconcile the totals. Lacson also asked where 41 million pesos withdrawn from BDO and PNB in August 2024 went. She relayed Carpio's law-office explanation and said she did not know the later movements."
+    },
+    {
+      "citations": [
+        {
+          "segment_id": "S01154_M3",
+          "start_seconds": 18813.81,
+          "clock": "05:13:33",
+          "speaker_name": "Rep. Jose Manuel “Chel” I. Diokno"
+        },
+        {
+          "segment_id": "S01157",
+          "start_seconds": 18860.37,
+          "clock": "05:14:20",
+          "speaker_name": "Atty. Michael Wesley Poa"
+        },
+        {
+          "segment_id": "S01158_G01",
+          "start_seconds": 18879.82,
+          "clock": "05:14:39",
+          "speaker_name": "Atty. Michael Wesley Poa"
+        },
+        {
+          "segment_id": "S01183",
+          "start_seconds": 19273.5,
+          "clock": "05:21:13",
+          "speaker_name": "Rep. Jose Manuel “Chel” I. Diokno"
+        },
+        {
+          "segment_id": "S01188",
+          "start_seconds": 19376.74,
+          "clock": "05:22:56",
+          "speaker_name": "Atty. Michael Wesley Poa"
+        },
+        {
+          "segment_id": "S01175",
+          "start_seconds": 19069.851,
+          "clock": "05:17:49",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S01177",
+          "start_seconds": 19159.27,
+          "clock": "05:19:19",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S01183_M2",
+          "start_seconds": 19333.48,
+          "clock": "05:22:13",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        }
+      ],
+      "heading": "The alleged persecution defense",
+      "id": "P015",
+      "kind": "finding",
+      "text": "Alongside the financial evidence, Duterte alleged political persecution. Poa defended that testimony as part of her affirmative defenses. Diokno moved to strike conclusions and hearsay, disputing a connection between senators' arrests or absences and alleged persecution. Escudero allowed limited testimony on the defense and took the motion to strike under advisement, pending consultation with senator-judges. That motion remained unresolved at the close of the sitting."
+    },
+    {
+      "citations": [
+        {
+          "segment_id": "S01193_G02",
+          "start_seconds": 19464.87,
+          "clock": "05:24:24",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S01194",
+          "start_seconds": 19490.03,
+          "clock": "05:24:50",
+          "speaker_name": "Sen. Alan Peter Cayetano"
+        },
+        {
+          "segment_id": "S01196",
+          "start_seconds": 19644.52,
+          "clock": "05:27:24",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S01197",
+          "start_seconds": 19694.69,
+          "clock": "05:28:14",
+          "speaker_name": "Sen. Risa Hontiveros"
+        },
+        {
+          "segment_id": "S02691",
+          "start_seconds": 37259.31,
+          "clock": "10:20:59",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02693",
+          "start_seconds": 37379.42,
+          "clock": "10:22:59",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S02695",
+          "start_seconds": 37389.62,
+          "clock": "10:23:09",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S02697",
+          "start_seconds": 37396.08,
+          "clock": "10:23:16",
+          "speaker_name": "Sen. Alan Peter Cayetano"
+        },
+        {
+          "segment_id": "S02700",
+          "start_seconds": 37426.27,
+          "clock": "10:23:46",
+          "speaker_name": "Sen. Alan Peter Cayetano"
+        },
+        {
+          "segment_id": "S02702",
+          "start_seconds": 37454.03,
+          "clock": "10:24:14",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S02703",
+          "start_seconds": 37496.37,
+          "clock": "10:24:56",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S02705",
+          "start_seconds": 37533.12,
+          "clock": "10:25:33",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S02706",
+          "start_seconds": 37581.3,
+          "clock": "10:26:21",
+          "speaker_name": "Vice President Sara Zimmerman Duterte"
+        },
+        {
+          "segment_id": "S02707",
+          "start_seconds": 37608.88,
+          "clock": "10:26:48",
+          "speaker_name": "Sen. Alan Peter Cayetano"
+        },
+        {
+          "segment_id": "S02708",
+          "start_seconds": 37675.23,
+          "clock": "10:27:55",
+          "speaker_name": "Sen. Alan Peter Cayetano"
+        },
+        {
+          "segment_id": "S02710",
+          "start_seconds": 37742.89,
+          "clock": "10:29:02",
+          "speaker_name": "Sen. Alan Peter Cayetano"
+        },
+        {
+          "segment_id": "S02711",
+          "start_seconds": 37777.19,
+          "clock": "10:29:37",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S01198",
+          "start_seconds": 19724.0,
+          "clock": "05:28:44",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S01200",
+          "start_seconds": 19756.18,
+          "clock": "05:29:16",
+          "speaker_name": "Sen. Pia S. Cayetano"
+        },
+        {
+          "segment_id": "S01203_G01",
+          "start_seconds": 19799.84,
+          "clock": "05:29:59",
+          "speaker_name": "Sen. Pia S. Cayetano"
+        },
+        {
+          "segment_id": "S01204",
+          "start_seconds": 19835.84,
+          "clock": "05:30:35",
+          "speaker_name": "Sen. Pia S. Cayetano"
+        },
+        {
+          "segment_id": "S01205",
+          "start_seconds": 19841.9,
+          "clock": "05:30:41",
+          "speaker_name": "Sen. Pia S. Cayetano"
+        },
+        {
+          "segment_id": "S01207",
+          "start_seconds": 19887.85,
+          "clock": "05:31:27",
+          "speaker_name": "Sen. Pia S. Cayetano"
+        },
+        {
+          "segment_id": "S01208",
+          "start_seconds": 19944.03,
+          "clock": "05:32:24",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        }
+      ],
+      "heading": "Senators on the political dispute",
+      "id": "P016",
+      "kind": "finding",
+      "text": "Sen. Alan Peter Cayetano urged the court to leave competing views open about absent senators' circumstances and their connection to impeachment. He later asked for simple, convincing final arguments addressed to the public. Sen. Pia S. Cayetano read spokesperson statements on behalf of Sen. Loren Legarda and Rep. Leandro Leviste, saying related allegations had been rejected for insufficient factual and evidentiary basis and raising concerns about political motivation. Pia Cayetano also reiterated that she had felt threatened."
+    },
+    {
+      "citations": [
+        {
+          "segment_id": "S02843",
+          "start_seconds": 39492.0,
+          "clock": "10:58:12",
+          "speaker_name": "Atty. Sheila C. Sison"
+        },
+        {
+          "segment_id": "S02866",
+          "start_seconds": 39756.8,
+          "clock": "11:02:36",
+          "speaker_name": "Rep. Gerville “Jinky Bitrics” R. Luistro"
+        },
+        {
+          "segment_id": "S02873",
+          "start_seconds": 39826.89,
+          "clock": "11:03:46",
+          "speaker_name": "Atty. Sheila C. Sison"
+        },
+        {
+          "segment_id": "S02880",
+          "start_seconds": 41266.88,
+          "clock": "11:27:46",
+          "speaker_name": "Atty. Sheila C. Sison"
+        },
+        {
+          "segment_id": "S02911",
+          "start_seconds": 41904.88,
+          "clock": "11:38:24",
+          "speaker_name": "Rep. Gerville “Jinky Bitrics” R. Luistro"
+        },
+        {
+          "segment_id": "S02917",
+          "start_seconds": 41928.51,
+          "clock": "11:38:48",
+          "speaker_name": "Atty. Sheila C. Sison"
+        },
+        {
+          "segment_id": "S02877",
+          "start_seconds": 41235.98,
+          "clock": "11:27:15",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02882",
+          "start_seconds": 41430.35,
+          "clock": "11:30:30",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02912",
+          "start_seconds": 41913.0,
+          "clock": "11:38:33",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02848",
+          "start_seconds": 39636.97,
+          "clock": "11:00:36",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        }
+      ],
+      "heading": "The defense rests",
+      "id": "P017",
+      "kind": "finding",
+      "text": "After Escudero excused Duterte, lead defense counsel Atty. Sheila C. Sison announced that the defense rested. She sought ten days for the formal offer measured from completion of exhibit markings. Lead public prosecutor Rep. Gerville 'Jinky Bitrics' R. Luistro sought a December 14 deadline measured from resting. The court ordered filing on or before December 14 and preserved the prosecution's five days from receipt to comment. Additional exhibit marking was scheduled for Monday at ten in the morning."
+    },
+    {
+      "citations": [
+        {
+          "segment_id": "S02886",
+          "start_seconds": 41664.71,
+          "clock": "11:34:24",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02887",
+          "start_seconds": 41700.24,
+          "clock": "11:35:00",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02889",
+          "start_seconds": 41722.34,
+          "clock": "11:35:22",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02891",
+          "start_seconds": 41739.18,
+          "clock": "11:35:39",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02895",
+          "start_seconds": 41787.57,
+          "clock": "11:36:27",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02885",
+          "start_seconds": 41566.83,
+          "clock": "11:32:46",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02893",
+          "start_seconds": 41769.35,
+          "clock": "11:36:09",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02910",
+          "start_seconds": 41877.57,
+          "clock": "11:37:57",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02912",
+          "start_seconds": 41913.0,
+          "clock": "11:38:33",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S02918",
+          "start_seconds": 41986.88,
+          "clock": "11:39:46",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        }
+      ],
+      "heading": "The tentative next sittings",
+      "id": "P018",
+      "kind": "finding",
+      "text": "Closing arguments were tentatively set for December 16 at three in the afternoon, revising the earlier ten-in-the-morning announcement. Voting was set for the following day at ten in the morning. Each side would have one hour for closing arguments, with the prosecution dividing its hour between the opening and final turns. Senator-judges would have up to fifteen minutes each to explain their votes, with longer written explanations allowed. Escudero said the schedule could be reset to preserve the prosecution's comment period or accommodate other circumstances, and promised notice of changes."
+    },
+    {
+      "citations": [],
+      "heading": "Closing",
+      "id": "P019",
+      "kind": "outro",
+      "text": "Each substantive point in this overview links to the reviewed transcript and the official Senate video. This has been the December 4, 2026 audio overview."
+    }
+  ],
+  "title": "December 4, 2026: Duterte testifies and the defense rests"
+}
