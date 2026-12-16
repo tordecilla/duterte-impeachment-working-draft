@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-05T09:14:05+08:00",
+  "generated_at": "2026-12-16T22:18:30+08:00",
   "complete_artifacts_only": true,
   "partner": null,
-  "through_date": "20261204",
+  "through_date": "20261216",
   "articles_of_impeachment": {
     "source_pdf": "https://docs.congress.hrep.online/legisdocs/first_20/CR00261.pdf",
     "pages": [
@@ -25,8 +25,8 @@
   },
   "document_library": null,
   "related_document_library": {
-    "records": 433,
-    "date_references": 498,
+    "records": 452,
+    "date_references": 518,
     "source": "related_document_artifacts",
     "approved_only": true
   },
@@ -43,6 +43,15 @@
     "source": "verified Senate archive and GitHub Release assets"
   },
   "sessions": [
+    {
+      "id": 49,
+      "youtube_id": "GIA4UTOKGjA",
+      "revision": 2,
+      "segments": 298,
+      "status": "Reviewed working draft",
+      "digest": true,
+      "podcast": true
+    },
     {
       "id": 48,
       "youtube_id": "koaR0DlxWQM",

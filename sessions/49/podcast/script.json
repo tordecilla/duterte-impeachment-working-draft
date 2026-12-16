@@ -1,0 +1,563 @@
+{
+  "description": "The December 16 closing arguments turned on how the prosecution calculated unexplained wealth and how the defense challenged that estimate.",
+  "language": "en",
+  "segments": [
+    {
+      "citations": [],
+      "heading": "Opening",
+      "id": "P001",
+      "kind": "intro",
+      "text": "This is Working Draft's audio overview of the Impeachment Trial of Vice President Sara Duterte for December 16, 2026. This is a working reference, not an official Senate record."
+    },
+    {
+      "citations": [
+        {
+          "segment_id": "S00025",
+          "start_seconds": 1085.28,
+          "clock": "00:18:05",
+          "speaker_name": "Rep. Gerville “Jinky Bitrics” R. Luistro"
+        },
+        {
+          "segment_id": "S00029",
+          "start_seconds": 1113.17,
+          "clock": "00:18:33",
+          "speaker_name": "Atty. Sheila C. Sison"
+        },
+        {
+          "segment_id": "S00033",
+          "start_seconds": 1130.16,
+          "clock": "00:18:50",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S00055",
+          "start_seconds": 1528.54,
+          "clock": "00:25:28",
+          "speaker_name": "Rep. Gerville “Jinky Bitrics” R. Luistro"
+        },
+        {
+          "segment_id": "S49_REC_03193",
+          "start_seconds": 3193.26,
+          "clock": "00:53:13",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S00135",
+          "start_seconds": 3231.38,
+          "clock": "00:53:51",
+          "speaker_name": "Atty. Sheila C. Sison"
+        },
+        {
+          "segment_id": "S00180",
+          "start_seconds": 6789.13,
+          "clock": "01:53:09",
+          "speaker_name": "Atty. Sheila C. Sison"
+        },
+        {
+          "segment_id": "S00180_P2",
+          "start_seconds": 6827.74,
+          "clock": "01:53:47",
+          "speaker_name": "Atty. Sheila C. Sison"
+        },
+        {
+          "segment_id": "S49L6856A",
+          "start_seconds": 6862.8,
+          "clock": "01:54:22",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S00181",
+          "start_seconds": 6887.18,
+          "clock": "01:54:47",
+          "speaker_name": "Rep. Jose Manuel “Chel” I. Diokno"
+        },
+        {
+          "segment_id": "S00220_P2",
+          "start_seconds": 7940.09,
+          "clock": "02:12:20",
+          "speaker_name": "Rep. Jose Manuel “Chel” I. Diokno"
+        },
+        {
+          "segment_id": "S49L7995",
+          "start_seconds": 7998.38,
+          "clock": "02:13:18",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S00221",
+          "start_seconds": 8030.78,
+          "clock": "02:13:50",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        }
+      ],
+      "heading": "Final arguments",
+      "id": "P002",
+      "kind": "finding",
+      "text": "The impeachment court heard final arguments on Article Two against Vice President Sara Zimmerman Duterte and set the case for a vote the following day. Representative Gerville “Jinky Bitrics” R. Luistro opened for the House prosecution, attorney Sheila C. Sison answered for the defense, and Representative Jose Manuel “Chel” I. Diokno closed for the House. The prosecution sought conviction. The defense sought acquittal."
+    },
+    {
+      "citations": [
+        {
+          "segment_id": "S00024",
+          "start_seconds": 844.2,
+          "clock": "00:14:04",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S00024_P2",
+          "start_seconds": 876.0,
+          "clock": "00:14:36",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S00024_P3",
+          "start_seconds": 914.77,
+          "clock": "00:15:14",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S00024_P4",
+          "start_seconds": 943.6,
+          "clock": "00:15:43",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S00024_P5",
+          "start_seconds": 984.84,
+          "clock": "00:16:24",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S00024_P6",
+          "start_seconds": 1029.0,
+          "clock": "00:17:09",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        }
+      ],
+      "heading": "Evidence and ground rules",
+      "id": "P003",
+      "kind": "finding",
+      "text": "Before the arguments, Presiding Officer Senator Francis “Chiz” G. Escudero reported that the defense had formally rested following the December fifteenth order admitting its exhibits subject to stated limitations. He also reported admission of the PSBank certification concerning dollar accounts. The court admitted Duterte's foreign-currency confidentiality waiver and directed its distribution. Each side had an hour and up to two speakers. The House would open and close, without senator-judge interjections or questions between the parties."
+    },
+    {
+      "citations": [
+        {
+          "segment_id": "S00079_P2",
+          "start_seconds": 1935.9,
+          "clock": "00:32:15",
+          "speaker_name": "Rep. Gerville “Jinky Bitrics” R. Luistro"
+        },
+        {
+          "segment_id": "S00080",
+          "start_seconds": 2003.21,
+          "clock": "00:33:23",
+          "speaker_name": "Rep. Gerville “Jinky Bitrics” R. Luistro"
+        },
+        {
+          "segment_id": "S00082",
+          "start_seconds": 2044.28,
+          "clock": "00:34:04",
+          "speaker_name": "Rep. Gerville “Jinky Bitrics” R. Luistro"
+        },
+        {
+          "segment_id": "S00181",
+          "start_seconds": 6887.18,
+          "clock": "01:54:47",
+          "speaker_name": "Rep. Jose Manuel “Chel” I. Diokno"
+        },
+        {
+          "segment_id": "S00188",
+          "start_seconds": 7166.49,
+          "clock": "01:59:26",
+          "speaker_name": "Rep. Jose Manuel “Chel” I. Diokno"
+        }
+      ],
+      "heading": "How the prosecution arrived at its figures",
+      "id": "P004",
+      "kind": "finding",
+      "text": "Luistro put the combined after-tax income of Duterte and her husband, attorney Manases Carpio, at eighty-five point three four million pesos from 2007 through 2025. She contrasted that with attorney Alexander B. Cabrera's forensic estimate of eight hundred seventeen point eight seven million pesos in undeclared or unexplained wealth from 2022 through 2025. Luistro acknowledged that gifts, loans and inheritances could add to wealth, and asked where those sources had been documented."
+    },
+    {
+      "citations": [
+        {
+          "segment_id": "S00155_P4",
+          "start_seconds": 4899.24,
+          "clock": "01:21:39",
+          "speaker_name": "Atty. Sheila C. Sison"
+        },
+        {
+          "segment_id": "S00155_P5",
+          "start_seconds": 4934.89,
+          "clock": "01:22:14",
+          "speaker_name": "Atty. Sheila C. Sison"
+        },
+        {
+          "segment_id": "S00155_P6",
+          "start_seconds": 4973.99,
+          "clock": "01:22:53",
+          "speaker_name": "Atty. Sheila C. Sison"
+        },
+        {
+          "segment_id": "S00156",
+          "start_seconds": 5024.22,
+          "clock": "01:23:44",
+          "speaker_name": "Atty. Sheila C. Sison"
+        },
+        {
+          "segment_id": "S00157",
+          "start_seconds": 5078.5599999999995,
+          "clock": "01:24:38",
+          "speaker_name": "Atty. Sheila C. Sison"
+        },
+        {
+          "segment_id": "S00142_P3",
+          "start_seconds": 3701.01,
+          "clock": "01:01:41",
+          "speaker_name": "Atty. Sheila C. Sison"
+        },
+        {
+          "segment_id": "S00142_P4",
+          "start_seconds": 3732.0,
+          "clock": "01:02:12",
+          "speaker_name": "Atty. Sheila C. Sison"
+        },
+        {
+          "segment_id": "S00152_P4",
+          "start_seconds": 4339.72,
+          "clock": "01:12:19",
+          "speaker_name": "Atty. Sheila C. Sison"
+        }
+      ],
+      "heading": "The defense challenge",
+      "id": "P005",
+      "kind": "finding",
+      "text": "Sison challenged how Cabrera calculated that figure. She said Cabrera relied on prosecution-supplied records without verifying them with Duterte, her spouse or the companies. In particular, she said he assumed Duterte held a twenty percent stake in GenCorp and used it to calculate her wealth. Her broader argument was that the prosecution retained the burden of proof and had to prevail on its own evidence. She called for sufficiently clear and convincing evidence."
+    },
+    {
+      "citations": [
+        {
+          "segment_id": "S00088",
+          "start_seconds": 2229.04,
+          "clock": "00:37:09",
+          "speaker_name": "Rep. Gerville “Jinky Bitrics” R. Luistro"
+        },
+        {
+          "segment_id": "S00090",
+          "start_seconds": 2292.68,
+          "clock": "00:38:12",
+          "speaker_name": "Rep. Gerville “Jinky Bitrics” R. Luistro"
+        },
+        {
+          "segment_id": "S00091",
+          "start_seconds": 2347.44,
+          "clock": "00:39:07",
+          "speaker_name": "Rep. Gerville “Jinky Bitrics” R. Luistro"
+        },
+        {
+          "segment_id": "S00104",
+          "start_seconds": 2572.02,
+          "clock": "00:42:52",
+          "speaker_name": "Rep. Gerville “Jinky Bitrics” R. Luistro"
+        },
+        {
+          "segment_id": "S00105",
+          "start_seconds": 2587.35,
+          "clock": "00:43:07",
+          "speaker_name": "Rep. Gerville “Jinky Bitrics” R. Luistro"
+        }
+      ],
+      "heading": "Declarations and bank balances",
+      "id": "P006",
+      "kind": "finding",
+      "text": "Luistro also challenged the asset declarations. She contrasted thirteen point three million pesos under the heading “others” in the 2022 statement of assets, liabilities and net worth with year-end bank balances exceeding fifty-nine million pesos. She questioned a forty-one million peso withdrawal said to involve law-office or client funds, asking for receipts or a ledger, and argued that amendments left recurring discrepancies unexplained."
+    },
+    {
+      "citations": [
+        {
+          "segment_id": "S00097",
+          "start_seconds": 2433.36,
+          "clock": "00:40:33",
+          "speaker_name": "Rep. Gerville “Jinky Bitrics” R. Luistro"
+        },
+        {
+          "segment_id": "S00098",
+          "start_seconds": 2464.93,
+          "clock": "00:41:04",
+          "speaker_name": "Rep. Gerville “Jinky Bitrics” R. Luistro"
+        },
+        {
+          "segment_id": "S00159_P2",
+          "start_seconds": 5193.35,
+          "clock": "01:26:33",
+          "speaker_name": "Atty. Sheila C. Sison"
+        },
+        {
+          "segment_id": "S00160",
+          "start_seconds": 5231.76,
+          "clock": "01:27:11",
+          "speaker_name": "Atty. Sheila C. Sison"
+        },
+        {
+          "segment_id": "S00161_P2",
+          "start_seconds": 5312.11,
+          "clock": "01:28:32",
+          "speaker_name": "Atty. Sheila C. Sison"
+        },
+        {
+          "segment_id": "S00162",
+          "start_seconds": 5398.08,
+          "clock": "01:29:58",
+          "speaker_name": "Atty. Sheila C. Sison"
+        },
+        {
+          "segment_id": "S00164",
+          "start_seconds": 5486.89,
+          "clock": "01:31:26",
+          "speaker_name": "Atty. Sheila C. Sison"
+        },
+        {
+          "segment_id": "S00164_P4",
+          "start_seconds": 5615.36,
+          "clock": "01:33:35",
+          "speaker_name": "Atty. Sheila C. Sison"
+        },
+        {
+          "segment_id": "S00164_P5",
+          "start_seconds": 5645.13,
+          "clock": "01:34:05",
+          "speaker_name": "Atty. Sheila C. Sison"
+        }
+      ],
+      "heading": "Corporate money",
+      "id": "P007",
+      "kind": "finding",
+      "text": "Luistro compared Cale Eighty-Eight's declared sales of two hundred eight million pesos with inward remittances of three hundred sixty-eight point eight million pesos. Sison said Duterte was neither a shareholder, director nor officer of that company. She described a loss-making export business, invoked duplicate entries in the Anti-Money Laundering Council report, and argued that corporate receipts could not become shareholders' personal income without grounds to pierce the corporate veil."
+    },
+    {
+      "citations": [
+        {
+          "segment_id": "S00099",
+          "start_seconds": 2479.82,
+          "clock": "00:41:19",
+          "speaker_name": "Rep. Gerville “Jinky Bitrics” R. Luistro"
+        },
+        {
+          "segment_id": "S00100",
+          "start_seconds": 2496.65,
+          "clock": "00:41:36",
+          "speaker_name": "Rep. Gerville “Jinky Bitrics” R. Luistro"
+        },
+        {
+          "segment_id": "S00101",
+          "start_seconds": 2502.12,
+          "clock": "00:41:42",
+          "speaker_name": "Rep. Gerville “Jinky Bitrics” R. Luistro"
+        },
+        {
+          "segment_id": "S00171_P2",
+          "start_seconds": 6120.45,
+          "clock": "01:42:00",
+          "speaker_name": "Atty. Sheila C. Sison"
+        },
+        {
+          "segment_id": "S00171_P3",
+          "start_seconds": 6154.33,
+          "clock": "01:42:34",
+          "speaker_name": "Atty. Sheila C. Sison"
+        },
+        {
+          "segment_id": "S00176",
+          "start_seconds": 6394.21,
+          "clock": "01:46:34",
+          "speaker_name": "Atty. Sheila C. Sison"
+        },
+        {
+          "segment_id": "S00167_P2",
+          "start_seconds": 5878.01,
+          "clock": "01:37:58",
+          "speaker_name": "Atty. Sheila C. Sison"
+        },
+        {
+          "segment_id": "S00168_P2",
+          "start_seconds": 5960.75,
+          "clock": "01:39:20",
+          "speaker_name": "Atty. Sheila C. Sison"
+        }
+      ],
+      "heading": "Conflicts and explanations",
+      "id": "P008",
+      "kind": "finding",
+      "text": "Luistro argued that Duterte's GenCorp shareholding conflicted with constitutional restrictions, citing forty-nine government contracts worth thirty-five point eight eight million pesos. Sison argued that ownership or association alone did not establish a conflict and that actual intervention had not been proved. On the property allegations, Sison said the Samal and Matina properties matched properties already declared."
+    },
+    {
+      "citations": [
+        {
+          "segment_id": "S00181",
+          "start_seconds": 6887.18,
+          "clock": "01:54:47",
+          "speaker_name": "Rep. Jose Manuel “Chel” I. Diokno"
+        },
+        {
+          "segment_id": "S00181_P2",
+          "start_seconds": 6925.78,
+          "clock": "01:55:25",
+          "speaker_name": "Rep. Jose Manuel “Chel” I. Diokno"
+        },
+        {
+          "segment_id": "S00181_P3",
+          "start_seconds": 6954.18,
+          "clock": "01:55:54",
+          "speaker_name": "Rep. Jose Manuel “Chel” I. Diokno"
+        },
+        {
+          "segment_id": "S00181_P4",
+          "start_seconds": 6990.0,
+          "clock": "01:56:30",
+          "speaker_name": "Rep. Jose Manuel “Chel” I. Diokno"
+        },
+        {
+          "segment_id": "S00188",
+          "start_seconds": 7166.49,
+          "clock": "01:59:26",
+          "speaker_name": "Rep. Jose Manuel “Chel” I. Diokno"
+        },
+        {
+          "segment_id": "S00201",
+          "start_seconds": 7343.74,
+          "clock": "02:02:23",
+          "speaker_name": "Rep. Jose Manuel “Chel” I. Diokno"
+        },
+        {
+          "segment_id": "S00201_P6",
+          "start_seconds": 7522.96,
+          "clock": "02:05:22",
+          "speaker_name": "Rep. Jose Manuel “Chel” I. Diokno"
+        },
+        {
+          "segment_id": "S00220_P2",
+          "start_seconds": 7940.09,
+          "clock": "02:12:20",
+          "speaker_name": "Rep. Jose Manuel “Chel” I. Diokno"
+        }
+      ],
+      "heading": "The closing reply",
+      "id": "P009",
+      "kind": "finding",
+      "text": "In reply, Diokno said Duterte had accepted the underlying bank, insurance and tax records. He said she declined to meet Cabrera or supply additional documents. Diokno argued that Duterte had to explain how the couple lawfully acquired their wealth, and urged conviction, removal and perpetual disqualification from public office."
+    },
+    {
+      "citations": [
+        {
+          "segment_id": "S00197",
+          "start_seconds": 7250.23,
+          "clock": "02:00:50",
+          "speaker_name": "Rep. Jose Manuel “Chel” I. Diokno"
+        },
+        {
+          "segment_id": "S49L7284A",
+          "start_seconds": 7288.83,
+          "clock": "02:01:28",
+          "speaker_name": "Sen. Sherwin T. Gatchalian"
+        },
+        {
+          "segment_id": "S00198",
+          "start_seconds": 7301.05,
+          "clock": "02:01:41",
+          "speaker_name": "Sen. Sherwin T. Gatchalian"
+        },
+        {
+          "segment_id": "S00199",
+          "start_seconds": 7302.19,
+          "clock": "02:01:42",
+          "speaker_name": "Justice Amparo M. Cabotaje-Tang"
+        },
+        {
+          "segment_id": "S00200",
+          "start_seconds": 7321.7,
+          "clock": "02:02:01",
+          "speaker_name": "Sen. Sherwin T. Gatchalian"
+        },
+        {
+          "segment_id": "S49L7323A",
+          "start_seconds": 7327.72,
+          "clock": "02:02:07",
+          "speaker_name": "Sen. Sherwin T. Gatchalian"
+        },
+        {
+          "segment_id": "S49L7323B",
+          "start_seconds": 7335.56,
+          "clock": "02:02:15",
+          "speaker_name": "Justice Amparo M. Cabotaje-Tang"
+        }
+      ],
+      "heading": "Recorded testimony",
+      "id": "P010",
+      "kind": "finding",
+      "text": "The prosecution also used recordings of earlier exchanges. In one replay, Senator Sherwin T. Gatchalian asked who must prove the lawful source of unexplained wealth and how an official could justify assets omitted from an asset declaration. Justice Amparo M. Cabotaje-Tang answered that the prima facie presumption shifts the burden to the official, who can present evidence of lawful acquisition."
+    },
+    {
+      "citations": [
+        {
+          "segment_id": "S49L7995",
+          "start_seconds": 7998.38,
+          "clock": "02:13:18",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S00221",
+          "start_seconds": 8030.78,
+          "clock": "02:13:50",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S00223",
+          "start_seconds": 8057.84,
+          "clock": "02:14:17",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S00223_P4",
+          "start_seconds": 8153.48,
+          "clock": "02:15:53",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S00224",
+          "start_seconds": 8208.16,
+          "clock": "02:16:48",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S00224_P2",
+          "start_seconds": 8241.93,
+          "clock": "02:17:21",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S00224_P3",
+          "start_seconds": 8278.03,
+          "clock": "02:17:58",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S00224_P4",
+          "start_seconds": 8315.7,
+          "clock": "02:18:35",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        }
+      ],
+      "heading": "The next vote",
+      "id": "P011",
+      "kind": "finding",
+      "text": "Escudero submitted the case for the following day's vote. He cited fifty-one trial days, twenty-seven prosecution witnesses, twelve defense witnesses and three thousand four hundred sixty-six admitted exhibits and sub-markings to describe the court's responsibility. The next sitting was set for December seventeenth, 2026, at one in the afternoon. Escudero said he would explain the voting procedure and threshold after receiving the Senate President's report on the senators' status. The clerk would then call the roll, with each senator allowed up to fifteen minutes to explain a vote."
+    },
+    {
+      "citations": [],
+      "heading": "Closing",
+      "id": "P012",
+      "kind": "outro",
+      "text": "Each substantive point in this overview links to the reviewed transcript and the official Senate video. This has been the December 16, 2026 audio overview."
+    }
+  ],
+  "title": "Final arguments before the vote on December 17"
+}
