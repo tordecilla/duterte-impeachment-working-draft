@@ -1,0 +1,1841 @@
+{
+  "description": "Two hosts explain the December 17, 2026 verdict, the competing readings of the financial evidence, and the closure of the impeachment trial.",
+  "language": "en",
+  "segments": [
+    {
+      "citations": [],
+      "heading": "Opening",
+      "id": "P001",
+      "kind": "intro",
+      "text": "This is Working Draft's audio overview of the Impeachment Trial of Vice President Sara Duterte for December 17, 2026. This is a working reference, not an official Senate record."
+    },
+    {
+      "citations": [
+        {
+          "segment_id": "S00362",
+          "start_seconds": 15983.41,
+          "clock": "04:26:23",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S00363",
+          "start_seconds": 15994.5,
+          "clock": "04:26:34",
+          "speaker_name": "Atty. Renato N. Bantug Jr."
+        },
+        {
+          "segment_id": "S00364",
+          "start_seconds": 16008.66,
+          "clock": "04:26:48",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S00365",
+          "start_seconds": 16034.68,
+          "clock": "04:27:14",
+          "speaker_name": "Atty. Renato N. Bantug Jr."
+        },
+        {
+          "segment_id": "S00365_P2",
+          "start_seconds": 16074.26,
+          "clock": "04:27:54",
+          "speaker_name": "Atty. Renato N. Bantug Jr."
+        }
+      ],
+      "heading": "The verdict",
+      "id": "P002",
+      "kind": "finding",
+      "text": "The Senate impeachment court convicted Vice President Sara Zimmerman Duterte on Article Two. The count was fifteen guilty, four not guilty and one abstention. The judgment ordered her removal from office and disqualified her from holding any office under the Republic of the Philippines."
+    },
+    {
+      "citations": [
+        {
+          "segment_id": "S50_G031_1",
+          "start_seconds": 1926.05,
+          "clock": "00:32:06",
+          "speaker_name": "Atty. Renato N. Bantug Jr."
+        },
+        {
+          "segment_id": "S00039",
+          "start_seconds": 1943.03,
+          "clock": "00:32:23",
+          "speaker_name": "Atty. Renato N. Bantug Jr."
+        },
+        {
+          "segment_id": "S00040",
+          "start_seconds": 1974.44,
+          "clock": "00:32:54",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S00363",
+          "start_seconds": 15994.5,
+          "clock": "04:26:34",
+          "speaker_name": "Atty. Renato N. Bantug Jr."
+        },
+        {
+          "segment_id": "S00035_P2",
+          "start_seconds": 1760.81,
+          "clock": "00:29:20",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S00037",
+          "start_seconds": 1845.67,
+          "clock": "00:30:45",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S00044",
+          "start_seconds": 2035.56,
+          "clock": "00:33:55",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        }
+      ],
+      "heading": "What was being decided?",
+      "id": "P003",
+      "kind": "finding",
+      "text": "Article Two was the remaining charge. It covered unexplained wealth, omissions from statements of assets, liabilities and net worth, or SALNs, and failure to divest business interests. Senators explained how they assessed those allegations before announcing their votes."
+    },
+    {
+      "citations": [
+        {
+          "segment_id": "S00025_P2",
+          "start_seconds": 1375.26,
+          "clock": "00:22:55",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S00026",
+          "start_seconds": 1398.19,
+          "clock": "00:23:18",
+          "speaker_name": "Atty. Renato N. Bantug Jr."
+        },
+        {
+          "segment_id": "S00026_P2",
+          "start_seconds": 1437.31,
+          "clock": "00:23:57",
+          "speaker_name": "Atty. Renato N. Bantug Jr."
+        },
+        {
+          "segment_id": "S00026_P3",
+          "start_seconds": 1491.24,
+          "clock": "00:24:51",
+          "speaker_name": "Atty. Renato N. Bantug Jr."
+        },
+        {
+          "segment_id": "S00026_P4",
+          "start_seconds": 1522.54,
+          "clock": "00:25:22",
+          "speaker_name": "Atty. Renato N. Bantug Jr."
+        },
+        {
+          "segment_id": "S00026_P5",
+          "start_seconds": 1557.02,
+          "clock": "00:25:57",
+          "speaker_name": "Atty. Renato N. Bantug Jr."
+        },
+        {
+          "segment_id": "S00027",
+          "start_seconds": 1589.08,
+          "clock": "00:26:29",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S00027_P2",
+          "start_seconds": 1620.51,
+          "clock": "00:27:00",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S00027_P3",
+          "start_seconds": 1651.85,
+          "clock": "00:27:31",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S00034",
+          "start_seconds": 1698.76,
+          "clock": "00:28:18",
+          "speaker_name": "Sen. Alan Peter Cayetano"
+        },
+        {
+          "segment_id": "S00035",
+          "start_seconds": 1715.39,
+          "clock": "00:28:35",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S00086",
+          "start_seconds": 3593.3199999999997,
+          "clock": "00:59:53",
+          "speaker_name": "Sen. Pia S. Cayetano"
+        },
+        {
+          "segment_id": "S00362",
+          "start_seconds": 15983.41,
+          "clock": "04:26:23",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S00363",
+          "start_seconds": 15994.5,
+          "clock": "04:26:34",
+          "speaker_name": "Atty. Renato N. Bantug Jr."
+        }
+      ],
+      "heading": "Why the threshold mattered",
+      "id": "P004",
+      "kind": "finding",
+      "text": "There was a consequential dispute about how many votes conviction required. As chair, Presiding Officer Senator Francis Chiz G. Escudero announced that fourteen would suffice, applying the court's September twenty-third ruling and the Senate President's findings on four members. The base was twenty. Escudero had dissented from the earlier ruling. Senator Alan Peter Cayetano maintained that sixteen votes were required. The fifteen guilty votes exceeded the threshold the court applied, while falling one short of the threshold Alan Peter Cayetano sought."
+    },
+    {
+      "citations": [
+        {
+          "segment_id": "S00042",
+          "start_seconds": 2019.8899999999999,
+          "clock": "00:33:39",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S00043",
+          "start_seconds": 2024.93,
+          "clock": "00:33:44",
+          "speaker_name": "Sen. Paolo Benigno “Bam” Aquino"
+        },
+        {
+          "segment_id": "S00044",
+          "start_seconds": 2035.56,
+          "clock": "00:33:55",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S00047",
+          "start_seconds": 2068.68,
+          "clock": "00:34:28",
+          "speaker_name": "Atty. Renato N. Bantug Jr."
+        },
+        {
+          "segment_id": "S00053_P2",
+          "start_seconds": 2243.26,
+          "clock": "00:37:23",
+          "speaker_name": "Sen. Paolo Benigno “Bam” Aquino"
+        },
+        {
+          "segment_id": "S00053_P3",
+          "start_seconds": 2285.42,
+          "clock": "00:38:05",
+          "speaker_name": "Sen. Paolo Benigno “Bam” Aquino"
+        },
+        {
+          "segment_id": "S00053_P5",
+          "start_seconds": 2355.84,
+          "clock": "00:39:15",
+          "speaker_name": "Sen. Paolo Benigno “Bam” Aquino"
+        },
+        {
+          "segment_id": "S00053_P6",
+          "start_seconds": 2399.1,
+          "clock": "00:39:59",
+          "speaker_name": "Sen. Paolo Benigno “Bam” Aquino"
+        },
+        {
+          "segment_id": "S00053_P7",
+          "start_seconds": 2434.94,
+          "clock": "00:40:34",
+          "speaker_name": "Sen. Paolo Benigno “Bam” Aquino"
+        },
+        {
+          "segment_id": "S00053_P8",
+          "start_seconds": 2480.63,
+          "clock": "00:41:20",
+          "speaker_name": "Sen. Paolo Benigno “Bam” Aquino"
+        },
+        {
+          "segment_id": "S00053_P9",
+          "start_seconds": 2516.52,
+          "clock": "00:41:56",
+          "speaker_name": "Sen. Paolo Benigno “Bam” Aquino"
+        }
+      ],
+      "heading": "Vote 1",
+      "id": "P005",
+      "kind": "finding",
+      "text": "Let us take the senators in voting order. Senator Paolo Benigno “Bam” Aquino asked to explain his vote before giving his verdict, and the chair confirmed he could. He voted guilty, citing gaps of nearly ninety-two million pesos in twenty twenty-three, sixty million pesos in twenty twenty-four and sixty-four million pesos in twenty twenty-five between declared assets and the couple’s bank, insurance and investment holdings. He set aside disputed property and company interests."
+    },
+    {
+      "citations": [
+        {
+          "segment_id": "S00028",
+          "start_seconds": 1671.14,
+          "clock": "00:27:51",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S00031",
+          "start_seconds": 1680.76,
+          "clock": "00:28:00",
+          "speaker_name": "Sen. Alan Peter Cayetano"
+        },
+        {
+          "segment_id": "S00032",
+          "start_seconds": 1688.94,
+          "clock": "00:28:08",
+          "speaker_name": "Sen. Alan Peter Cayetano"
+        },
+        {
+          "segment_id": "S00033",
+          "start_seconds": 1691.66,
+          "clock": "00:28:11",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S00034",
+          "start_seconds": 1698.76,
+          "clock": "00:28:18",
+          "speaker_name": "Sen. Alan Peter Cayetano"
+        },
+        {
+          "segment_id": "S00035",
+          "start_seconds": 1715.39,
+          "clock": "00:28:35",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S00037_P2",
+          "start_seconds": 1884.18,
+          "clock": "00:31:24",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S00054",
+          "start_seconds": 2548.35,
+          "clock": "00:42:28",
+          "speaker_name": "Atty. Renato N. Bantug Jr."
+        },
+        {
+          "segment_id": "S00062_P2",
+          "start_seconds": 2980.83,
+          "clock": "00:49:40",
+          "speaker_name": "Sen. Alan Peter Cayetano"
+        },
+        {
+          "segment_id": "S00063",
+          "start_seconds": 3023.02,
+          "clock": "00:50:23",
+          "speaker_name": "Sen. Alan Peter Cayetano"
+        },
+        {
+          "segment_id": "S00063_P2",
+          "start_seconds": 3059.6800000000003,
+          "clock": "00:50:59",
+          "speaker_name": "Sen. Alan Peter Cayetano"
+        },
+        {
+          "segment_id": "S00066",
+          "start_seconds": 3093.6,
+          "clock": "00:51:33",
+          "speaker_name": "Sen. Alan Peter Cayetano"
+        },
+        {
+          "segment_id": "S00078",
+          "start_seconds": 3411.1800000000003,
+          "clock": "00:56:51",
+          "speaker_name": "Sen. Alan Peter Cayetano"
+        },
+        {
+          "segment_id": "S00079",
+          "start_seconds": 3452.1099999999997,
+          "clock": "00:57:32",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S00080",
+          "start_seconds": 3489.62,
+          "clock": "00:58:09",
+          "speaker_name": "Sen. Alan Peter Cayetano"
+        },
+        {
+          "segment_id": "S00081",
+          "start_seconds": 3526.41,
+          "clock": "00:58:46",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S00082",
+          "start_seconds": 3533.33,
+          "clock": "00:58:53",
+          "speaker_name": "Sen. Alan Peter Cayetano"
+        },
+        {
+          "segment_id": "S00083",
+          "start_seconds": 3547.09,
+          "clock": "00:59:07",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S00361",
+          "start_seconds": 15936.28,
+          "clock": "04:25:36",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        }
+      ],
+      "heading": "Vote 2",
+      "id": "P006",
+      "kind": "finding",
+      "text": "Alan Peter Cayetano asked to file an extended explanation and registered his continuing objection to the threshold. He voted for a mistrial, citing changes in Senate leadership, disclosures of Anti-Money Laundering Council documents and the exclusion of four senators. He disputed the abstention label, and Escudero explained how the vote would appear in the count."
+    },
+    {
+      "citations": [
+        {
+          "segment_id": "S00084",
+          "start_seconds": 3554.15,
+          "clock": "00:59:14",
+          "speaker_name": "Atty. Renato N. Bantug Jr."
+        },
+        {
+          "segment_id": "S00086",
+          "start_seconds": 3593.3199999999997,
+          "clock": "00:59:53",
+          "speaker_name": "Sen. Pia S. Cayetano"
+        },
+        {
+          "segment_id": "S00089",
+          "start_seconds": 3610.42,
+          "clock": "01:00:10",
+          "speaker_name": "Sen. Pia S. Cayetano"
+        },
+        {
+          "segment_id": "S00091",
+          "start_seconds": 3654.73,
+          "clock": "01:00:54",
+          "speaker_name": "Sen. Pia S. Cayetano"
+        },
+        {
+          "segment_id": "S00102",
+          "start_seconds": 3781.1,
+          "clock": "01:03:01",
+          "speaker_name": "Sen. Pia S. Cayetano"
+        },
+        {
+          "segment_id": "S00103",
+          "start_seconds": 3805.16,
+          "clock": "01:03:25",
+          "speaker_name": "Sen. Pia S. Cayetano"
+        },
+        {
+          "segment_id": "S00103_P3",
+          "start_seconds": 3866.49,
+          "clock": "01:04:26",
+          "speaker_name": "Sen. Pia S. Cayetano"
+        },
+        {
+          "segment_id": "S00106_P2",
+          "start_seconds": 3919.52,
+          "clock": "01:05:19",
+          "speaker_name": "Sen. Pia S. Cayetano"
+        },
+        {
+          "segment_id": "S00106_P3",
+          "start_seconds": 3948.87,
+          "clock": "01:05:48",
+          "speaker_name": "Sen. Pia S. Cayetano"
+        },
+        {
+          "segment_id": "S00106_P6",
+          "start_seconds": 4060.69,
+          "clock": "01:07:40",
+          "speaker_name": "Sen. Pia S. Cayetano"
+        },
+        {
+          "segment_id": "S00106_P7",
+          "start_seconds": 4104.12,
+          "clock": "01:08:24",
+          "speaker_name": "Sen. Pia S. Cayetano"
+        },
+        {
+          "segment_id": "S00111",
+          "start_seconds": 4146.8,
+          "clock": "01:09:06",
+          "speaker_name": "Sen. Pia S. Cayetano"
+        },
+        {
+          "segment_id": "S00112",
+          "start_seconds": 4151.9400000000005,
+          "clock": "01:09:11",
+          "speaker_name": "Sen. Pia S. Cayetano"
+        }
+      ],
+      "heading": "Vote 3",
+      "id": "P007",
+      "kind": "finding",
+      "text": "Senator Pia S. Cayetano voted guilty on Article Two, citing unexplained discrepancies between the Vice President’s S A L N and financial records despite rejecting prosecution assumptions and computations. She maintained that conviction required 16 votes from the 24-member Senate, criticized the revised threshold and alleged political persecution, and said those concerns did not erase the evidence of a culpable constitutional violation."
+    },
+    {
+      "citations": [
+        {
+          "segment_id": "S50_G094_1",
+          "start_seconds": 4259.5,
+          "clock": "01:10:59",
+          "speaker_name": "Atty. Renato N. Bantug Jr."
+        },
+        {
+          "segment_id": "S50_G094_2",
+          "start_seconds": 4267.1,
+          "clock": "01:11:07",
+          "speaker_name": "Sen. Joseph Victor \"JV\" G. Ejercito"
+        },
+        {
+          "segment_id": "S00116",
+          "start_seconds": 4274.75,
+          "clock": "01:11:14",
+          "speaker_name": "Sen. Joseph Victor \"JV\" G. Ejercito"
+        },
+        {
+          "segment_id": "S00116_P2",
+          "start_seconds": 4315.83,
+          "clock": "01:11:55",
+          "speaker_name": "Sen. Joseph Victor \"JV\" G. Ejercito"
+        }
+      ],
+      "heading": "Vote 4",
+      "id": "P008",
+      "kind": "finding",
+      "text": "Senator Joseph Victor \"JV\" G. Ejercito voted to convict, saying the Vice President’s sworn declarations, documentary and government records, and testimony under oath showed that she violated the Constitution and betrayed public trust. He acknowledged the divisions caused by impeachment, praised her courage in facing the court, and called for national healing after the verdict."
+    },
+    {
+      "citations": [
+        {
+          "segment_id": "S50_G095_1",
+          "start_seconds": 4359.6,
+          "clock": "01:12:39",
+          "speaker_name": "Atty. Renato N. Bantug Jr."
+        },
+        {
+          "segment_id": "S50_G095_2",
+          "start_seconds": 4376.5,
+          "clock": "01:12:56",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S00117",
+          "start_seconds": 4380.97,
+          "clock": "01:13:00",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S00118_P3",
+          "start_seconds": 4498.92,
+          "clock": "01:14:58",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S00118_P4",
+          "start_seconds": 4532.48,
+          "clock": "01:15:32",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S00118_P5",
+          "start_seconds": 4561.71,
+          "clock": "01:16:01",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S00118_P6",
+          "start_seconds": 4593.76,
+          "clock": "01:16:33",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S00118_P8",
+          "start_seconds": 4657.49,
+          "clock": "01:17:37",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S00119",
+          "start_seconds": 4691.4,
+          "clock": "01:18:11",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S00120",
+          "start_seconds": 4745.23,
+          "clock": "01:19:05",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S00120_P2",
+          "start_seconds": 4784.0,
+          "clock": "01:19:44",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S00121",
+          "start_seconds": 4830.21,
+          "clock": "01:20:30",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S00121_P2",
+          "start_seconds": 4864.64,
+          "clock": "01:21:04",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S00121_P3",
+          "start_seconds": 4893.85,
+          "clock": "01:21:33",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S00121_P4",
+          "start_seconds": 4922.73,
+          "clock": "01:22:02",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S00121_P5",
+          "start_seconds": 4960.2,
+          "clock": "01:22:40",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S00121_P6",
+          "start_seconds": 4994.93,
+          "clock": "01:23:14",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S00121_P15",
+          "start_seconds": 5306.55,
+          "clock": "01:28:26",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        }
+      ],
+      "heading": "Vote 5",
+      "id": "P009",
+      "kind": "finding",
+      "text": "In his own vote, Escudero found Duterte guilty. He disputed several prosecution claims and the forensic calculations, but his own figures showed repeated omissions that he considered inexcusable neglect and a betrayal of public trust. He found the explanations involving reliance on her husband, third-party ownership and later corrections insufficient."
+    },
+    {
+      "citations": [
+        {
+          "segment_id": "S00126",
+          "start_seconds": 5406.28,
+          "clock": "01:30:06",
+          "speaker_name": "Atty. Renato N. Bantug Jr."
+        },
+        {
+          "segment_id": "S00132_P2",
+          "start_seconds": 5526.22,
+          "clock": "01:32:06",
+          "speaker_name": "Sen. Christopher Bong Go"
+        },
+        {
+          "segment_id": "S00132_P4",
+          "start_seconds": 5594.37,
+          "clock": "01:33:14",
+          "speaker_name": "Sen. Christopher Bong Go"
+        },
+        {
+          "segment_id": "S00132_P5",
+          "start_seconds": 5631.42,
+          "clock": "01:33:51",
+          "speaker_name": "Sen. Christopher Bong Go"
+        },
+        {
+          "segment_id": "S00135",
+          "start_seconds": 5708.58,
+          "clock": "01:35:08",
+          "speaker_name": "Sen. Christopher Bong Go"
+        },
+        {
+          "segment_id": "S00136_P2",
+          "start_seconds": 5802.6,
+          "clock": "01:36:42",
+          "speaker_name": "Sen. Christopher Bong Go"
+        },
+        {
+          "segment_id": "S00136_P3",
+          "start_seconds": 5860.78,
+          "clock": "01:37:40",
+          "speaker_name": "Sen. Christopher Bong Go"
+        },
+        {
+          "segment_id": "S00137",
+          "start_seconds": 5891.69,
+          "clock": "01:38:11",
+          "speaker_name": "Sen. Christopher Bong Go"
+        },
+        {
+          "segment_id": "S00137_P2",
+          "start_seconds": 5922.27,
+          "clock": "01:38:42",
+          "speaker_name": "Sen. Christopher Bong Go"
+        },
+        {
+          "segment_id": "S00138_P2",
+          "start_seconds": 6028.74,
+          "clock": "01:40:28",
+          "speaker_name": "Sen. Christopher Bong Go"
+        }
+      ],
+      "heading": "Vote 6",
+      "id": "P010",
+      "kind": "finding",
+      "text": "Senator Christopher Bong Go voted to acquit, saying the evidence did not establish bad faith or justify removal and permanent disqualification, and treating the respondent's amended S A L N and testimony as signs of good faith. He urged respect for voters' choice and said, drawing on his service to the respondent's father, that children may not know all their parents' actions without concealing anything."
+    },
+    {
+      "citations": [
+        {
+          "segment_id": "S50_G113_1",
+          "start_seconds": 6068.68,
+          "clock": "01:41:08",
+          "speaker_name": "Atty. Renato N. Bantug Jr."
+        },
+        {
+          "segment_id": "S00147",
+          "start_seconds": 6137.9,
+          "clock": "01:42:17",
+          "speaker_name": "Sen. Risa Hontiveros"
+        },
+        {
+          "segment_id": "S00148",
+          "start_seconds": 6169.11,
+          "clock": "01:42:49",
+          "speaker_name": "Sen. Risa Hontiveros"
+        },
+        {
+          "segment_id": "S00156",
+          "start_seconds": 6367.6,
+          "clock": "01:46:07",
+          "speaker_name": "Sen. Risa Hontiveros"
+        },
+        {
+          "segment_id": "S00156_P2",
+          "start_seconds": 6398.9,
+          "clock": "01:46:38",
+          "speaker_name": "Sen. Risa Hontiveros"
+        },
+        {
+          "segment_id": "S00156_P3",
+          "start_seconds": 6437.42,
+          "clock": "01:47:17",
+          "speaker_name": "Sen. Risa Hontiveros"
+        },
+        {
+          "segment_id": "S00156_P4",
+          "start_seconds": 6472.68,
+          "clock": "01:47:52",
+          "speaker_name": "Sen. Risa Hontiveros"
+        },
+        {
+          "segment_id": "S00156_P5",
+          "start_seconds": 6503.42,
+          "clock": "01:48:23",
+          "speaker_name": "Sen. Risa Hontiveros"
+        },
+        {
+          "segment_id": "S00157_P2",
+          "start_seconds": 6598.18,
+          "clock": "01:49:58",
+          "speaker_name": "Sen. Risa Hontiveros"
+        },
+        {
+          "segment_id": "S00157_P3",
+          "start_seconds": 6642.66,
+          "clock": "01:50:42",
+          "speaker_name": "Sen. Risa Hontiveros"
+        },
+        {
+          "segment_id": "S00163",
+          "start_seconds": 6755.9,
+          "clock": "01:52:35",
+          "speaker_name": "Sen. Risa Hontiveros"
+        },
+        {
+          "segment_id": "S00164",
+          "start_seconds": 6774.8,
+          "clock": "01:52:54",
+          "speaker_name": "Sen. Risa Hontiveros"
+        },
+        {
+          "segment_id": "S00165",
+          "start_seconds": 6789.41,
+          "clock": "01:53:09",
+          "speaker_name": "Sen. Risa Hontiveros"
+        }
+      ],
+      "heading": "Vote 7",
+      "id": "P011",
+      "kind": "finding",
+      "text": "Senator Risa Hontiveros voted to convict, citing the Vice President's statement that her S A L N did not reflect what happened, an expert's finding of eight hundred seventeen million pesos in undeclared income and assets, and bank balances exceeding declared personal property in four consecutive years. She rejected informal family arrangements as justification for nondisclosure and called the repeated misdeclarations a betrayal of public trust."
+    },
+    {
+      "citations": [
+        {
+          "segment_id": "S00166",
+          "start_seconds": 6837.24,
+          "clock": "01:53:57",
+          "speaker_name": "Atty. Renato N. Bantug Jr."
+        },
+        {
+          "segment_id": "S00167_P2",
+          "start_seconds": 6882.28,
+          "clock": "01:54:42",
+          "speaker_name": "Sen. Panfilo “Ping” M. Lacson"
+        },
+        {
+          "segment_id": "S00170",
+          "start_seconds": 7085.88,
+          "clock": "01:58:05",
+          "speaker_name": "Sen. Panfilo “Ping” M. Lacson"
+        },
+        {
+          "segment_id": "S00170_P2",
+          "start_seconds": 7114.99,
+          "clock": "01:58:34",
+          "speaker_name": "Sen. Panfilo “Ping” M. Lacson"
+        },
+        {
+          "segment_id": "S00170_P3",
+          "start_seconds": 7144.4400000000005,
+          "clock": "01:59:04",
+          "speaker_name": "Sen. Panfilo “Ping” M. Lacson"
+        },
+        {
+          "segment_id": "S00170_P4",
+          "start_seconds": 7189.73,
+          "clock": "01:59:49",
+          "speaker_name": "Sen. Panfilo “Ping” M. Lacson"
+        },
+        {
+          "segment_id": "S00170_P5",
+          "start_seconds": 7221.55,
+          "clock": "02:00:21",
+          "speaker_name": "Sen. Panfilo “Ping” M. Lacson"
+        },
+        {
+          "segment_id": "S00170_P6",
+          "start_seconds": 7251.6,
+          "clock": "02:00:51",
+          "speaker_name": "Sen. Panfilo “Ping” M. Lacson"
+        }
+      ],
+      "heading": "Vote 8",
+      "id": "P012",
+      "kind": "finding",
+      "text": "Senator Panfilo “Ping” M. Lacson voted guilty of culpable violation of the Constitution and betrayal of public trust, citing repeated manager’s check transactions that he said concealed assets, an unexplained forty-one million peso withdrawal, inward remittances he characterized as money laundering red flags, and a donated condominium and parking lot declared as a purchase. He said evidence determined his judgment."
+    },
+    {
+      "citations": [
+        {
+          "segment_id": "S00173",
+          "start_seconds": 7290.41,
+          "clock": "02:01:30",
+          "speaker_name": "Atty. Renato N. Bantug Jr."
+        },
+        {
+          "segment_id": "S00178",
+          "start_seconds": 7363.66,
+          "clock": "02:02:43",
+          "speaker_name": "Sen. Manuel “Lito” M. Lapid"
+        },
+        {
+          "segment_id": "S00179",
+          "start_seconds": 7392.69,
+          "clock": "02:03:12",
+          "speaker_name": "Sen. Manuel “Lito” M. Lapid"
+        },
+        {
+          "segment_id": "S00180",
+          "start_seconds": 7422.22,
+          "clock": "02:03:42",
+          "speaker_name": "Sen. Manuel “Lito” M. Lapid"
+        },
+        {
+          "segment_id": "S50_G148_1",
+          "start_seconds": 7431.33,
+          "clock": "02:03:51",
+          "speaker_name": "Sen. Manuel “Lito” M. Lapid"
+        },
+        {
+          "segment_id": "S00182",
+          "start_seconds": 7459.96,
+          "clock": "02:04:19",
+          "speaker_name": "Sen. Manuel “Lito” M. Lapid"
+        },
+        {
+          "segment_id": "S00183",
+          "start_seconds": 7462.6,
+          "clock": "02:04:22",
+          "speaker_name": "Sen. Manuel “Lito” M. Lapid"
+        },
+        {
+          "segment_id": "S00184",
+          "start_seconds": 7472.11,
+          "clock": "02:04:32",
+          "speaker_name": "Sen. Manuel “Lito” M. Lapid"
+        },
+        {
+          "segment_id": "S00185",
+          "start_seconds": 7497.58,
+          "clock": "02:04:57",
+          "speaker_name": "Sen. Manuel “Lito” M. Lapid"
+        },
+        {
+          "segment_id": "S00186",
+          "start_seconds": 7511.93,
+          "clock": "02:05:11",
+          "speaker_name": "Sen. Manuel “Lito” M. Lapid"
+        },
+        {
+          "segment_id": "S00191",
+          "start_seconds": 7535.2,
+          "clock": "02:05:35",
+          "speaker_name": "Sen. Manuel “Lito” M. Lapid"
+        },
+        {
+          "segment_id": "S00192",
+          "start_seconds": 7562.41,
+          "clock": "02:06:02",
+          "speaker_name": "Sen. Manuel “Lito” M. Lapid"
+        },
+        {
+          "segment_id": "S00193",
+          "start_seconds": 7575.41,
+          "clock": "02:06:15",
+          "speaker_name": "Sen. Manuel “Lito” M. Lapid"
+        },
+        {
+          "segment_id": "S00194",
+          "start_seconds": 7580.02,
+          "clock": "02:06:20",
+          "speaker_name": "Sen. Manuel “Lito” M. Lapid"
+        },
+        {
+          "segment_id": "S00195",
+          "start_seconds": 7597.93,
+          "clock": "02:06:37",
+          "speaker_name": "Sen. Manuel “Lito” M. Lapid"
+        },
+        {
+          "segment_id": "S00199",
+          "start_seconds": 7728.72,
+          "clock": "02:08:48",
+          "speaker_name": "Sen. Manuel “Lito” M. Lapid"
+        },
+        {
+          "segment_id": "S00202",
+          "start_seconds": 7762.23,
+          "clock": "02:09:22",
+          "speaker_name": "Sen. Manuel “Lito” M. Lapid"
+        },
+        {
+          "segment_id": "S00204",
+          "start_seconds": 7787.01,
+          "clock": "02:09:47",
+          "speaker_name": "Sen. Manuel “Lito” M. Lapid"
+        },
+        {
+          "segment_id": "S00205",
+          "start_seconds": 7803.2,
+          "clock": "02:10:03",
+          "speaker_name": "Sen. Manuel “Lito” M. Lapid"
+        },
+        {
+          "segment_id": "S00206",
+          "start_seconds": 7807.12,
+          "clock": "02:10:07",
+          "speaker_name": "Sen. Manuel “Lito” M. Lapid"
+        },
+        {
+          "segment_id": "S00207",
+          "start_seconds": 7809.29,
+          "clock": "02:10:09",
+          "speaker_name": "Sen. Manuel “Lito” M. Lapid"
+        }
+      ],
+      "heading": "Vote 9",
+      "id": "P013",
+      "kind": "finding",
+      "text": "Senator Manuel “Lito” M. Lapid voted guilty, arguing that the Vice President should have disclosed marital assets despite the couple’s separate finances and citing her acknowledgment of S A L N errors and corrections after impeachment. He also recalled testimony on the threats and confidential funds, and said his vote followed study, consultation and conscience, without personal or family allegiance."
+    },
+    {
+      "citations": [
+        {
+          "segment_id": "S00208",
+          "start_seconds": 7821.07,
+          "clock": "02:10:21",
+          "speaker_name": "Atty. Renato N. Bantug Jr."
+        },
+        {
+          "segment_id": "S00209_P7",
+          "start_seconds": 8036.71,
+          "clock": "02:13:56",
+          "speaker_name": "Sen. Imee Marcos"
+        },
+        {
+          "segment_id": "S00209_P8",
+          "start_seconds": 8066.5,
+          "clock": "02:14:26",
+          "speaker_name": "Sen. Imee Marcos"
+        },
+        {
+          "segment_id": "S00209_P9",
+          "start_seconds": 8100.12,
+          "clock": "02:15:00",
+          "speaker_name": "Sen. Imee Marcos"
+        },
+        {
+          "segment_id": "S00209_P10",
+          "start_seconds": 8132.22,
+          "clock": "02:15:32",
+          "speaker_name": "Sen. Imee Marcos"
+        },
+        {
+          "segment_id": "S00209_P11",
+          "start_seconds": 8169.05,
+          "clock": "02:16:09",
+          "speaker_name": "Sen. Imee Marcos"
+        },
+        {
+          "segment_id": "S00209_P12",
+          "start_seconds": 8203.38,
+          "clock": "02:16:43",
+          "speaker_name": "Sen. Imee Marcos"
+        },
+        {
+          "segment_id": "S00209_P14",
+          "start_seconds": 8267.06,
+          "clock": "02:17:47",
+          "speaker_name": "Sen. Imee Marcos"
+        },
+        {
+          "segment_id": "S00209_P15",
+          "start_seconds": 8309.119999999999,
+          "clock": "02:18:29",
+          "speaker_name": "Sen. Imee Marcos"
+        },
+        {
+          "segment_id": "S00209_P18",
+          "start_seconds": 8405.74,
+          "clock": "02:20:05",
+          "speaker_name": "Sen. Imee Marcos"
+        },
+        {
+          "segment_id": "S00209_P19",
+          "start_seconds": 8445.6,
+          "clock": "02:20:45",
+          "speaker_name": "Sen. Imee Marcos"
+        },
+        {
+          "segment_id": "S00209_P20",
+          "start_seconds": 8477.05,
+          "clock": "02:21:17",
+          "speaker_name": "Sen. Imee Marcos"
+        },
+        {
+          "segment_id": "S00209_P21",
+          "start_seconds": 8513.9,
+          "clock": "02:21:53",
+          "speaker_name": "Sen. Imee Marcos"
+        },
+        {
+          "segment_id": "S00210_P2",
+          "start_seconds": 8584.23,
+          "clock": "02:23:04",
+          "speaker_name": "Sen. Imee Marcos"
+        },
+        {
+          "segment_id": "S00210_P3",
+          "start_seconds": 8614.08,
+          "clock": "02:23:34",
+          "speaker_name": "Sen. Imee Marcos"
+        },
+        {
+          "segment_id": "S00212_P3",
+          "start_seconds": 8759.22,
+          "clock": "02:25:59",
+          "speaker_name": "Sen. Imee Marcos"
+        }
+      ],
+      "heading": "Vote 10",
+      "id": "P014",
+      "kind": "finding",
+      "text": "Senator Imee Marcos voted to acquit on Article Two, questioning jurisdiction, the conviction threshold, older transactions and expanded allegations. She argued that bank inflows and repeated balances did not establish personal wealth, corporate income did not automatically belong to shareholders, and deliberate S A L N concealment and actual business participation required proof. She said the evidence fell short of an impeachable offense."
+    },
+    {
+      "citations": [
+        {
+          "segment_id": "S00213",
+          "start_seconds": 8790.05,
+          "clock": "02:26:30",
+          "speaker_name": "Atty. Renato N. Bantug Jr."
+        },
+        {
+          "segment_id": "S00214_P4",
+          "start_seconds": 8920.369999999999,
+          "clock": "02:28:40",
+          "speaker_name": "Sen. Robinhood “Robin” Padilla"
+        },
+        {
+          "segment_id": "S00214_P5",
+          "start_seconds": 8959.55,
+          "clock": "02:29:19",
+          "speaker_name": "Sen. Robinhood “Robin” Padilla"
+        },
+        {
+          "segment_id": "S00214_P6",
+          "start_seconds": 9007.22,
+          "clock": "02:30:07",
+          "speaker_name": "Sen. Robinhood “Robin” Padilla"
+        },
+        {
+          "segment_id": "S00214_P7",
+          "start_seconds": 9048.43,
+          "clock": "02:30:48",
+          "speaker_name": "Sen. Robinhood “Robin” Padilla"
+        },
+        {
+          "segment_id": "S00215",
+          "start_seconds": 9080.79,
+          "clock": "02:31:20",
+          "speaker_name": "Sen. Robinhood “Robin” Padilla"
+        },
+        {
+          "segment_id": "S00215_P2",
+          "start_seconds": 9112.46,
+          "clock": "02:31:52",
+          "speaker_name": "Sen. Robinhood “Robin” Padilla"
+        },
+        {
+          "segment_id": "S00215_P3",
+          "start_seconds": 9148.13,
+          "clock": "02:32:28",
+          "speaker_name": "Sen. Robinhood “Robin” Padilla"
+        },
+        {
+          "segment_id": "S00215_P4",
+          "start_seconds": 9190.17,
+          "clock": "02:33:10",
+          "speaker_name": "Sen. Robinhood “Robin” Padilla"
+        },
+        {
+          "segment_id": "S00215_P5",
+          "start_seconds": 9238.67,
+          "clock": "02:33:58",
+          "speaker_name": "Sen. Robinhood “Robin” Padilla"
+        },
+        {
+          "segment_id": "S00216_P3",
+          "start_seconds": 9384.72,
+          "clock": "02:36:24",
+          "speaker_name": "Sen. Robinhood “Robin” Padilla"
+        },
+        {
+          "segment_id": "S00216_P4",
+          "start_seconds": 9420.92,
+          "clock": "02:37:00",
+          "speaker_name": "Sen. Robinhood “Robin” Padilla"
+        },
+        {
+          "segment_id": "S00217_P2",
+          "start_seconds": 9514.75,
+          "clock": "02:38:34",
+          "speaker_name": "Sen. Robinhood “Robin” Padilla"
+        },
+        {
+          "segment_id": "S00217_P3",
+          "start_seconds": 9545.07,
+          "clock": "02:39:05",
+          "speaker_name": "Sen. Robinhood “Robin” Padilla"
+        },
+        {
+          "segment_id": "S00220",
+          "start_seconds": 9657.35,
+          "clock": "02:40:57",
+          "speaker_name": "Sen. Robinhood “Robin” Padilla"
+        }
+      ],
+      "heading": "Vote 11",
+      "id": "P015",
+      "kind": "finding",
+      "text": "Senator Robinhood “Robin” Padilla voted not guilty, arguing that prosecutors failed to prove unexplained wealth or a business conflict of interest and that property declarations, bank-record errors and family funds explained the financial allegations. He challenged the handling of bank records, warned that absent senator-judges and alleged political inducements tainted the process, and called for further witnesses on those allegations."
+    },
+    {
+      "citations": [
+        {
+          "segment_id": "S50_G178_1",
+          "start_seconds": 9702.96,
+          "clock": "02:41:42",
+          "speaker_name": "Atty. Renato N. Bantug Jr."
+        },
+        {
+          "segment_id": "S00227_P2",
+          "start_seconds": 10272.02,
+          "clock": "02:51:12",
+          "speaker_name": "Sen. Francis “Kiko” Pangilinan"
+        },
+        {
+          "segment_id": "S00227_P3",
+          "start_seconds": 10301.85,
+          "clock": "02:51:41",
+          "speaker_name": "Sen. Francis “Kiko” Pangilinan"
+        },
+        {
+          "segment_id": "S00227_P4",
+          "start_seconds": 10348.6,
+          "clock": "02:52:28",
+          "speaker_name": "Sen. Francis “Kiko” Pangilinan"
+        },
+        {
+          "segment_id": "S00227_P5",
+          "start_seconds": 10395.94,
+          "clock": "02:53:15",
+          "speaker_name": "Sen. Francis “Kiko” Pangilinan"
+        },
+        {
+          "segment_id": "S00232",
+          "start_seconds": 10465.61,
+          "clock": "02:54:25",
+          "speaker_name": "Sen. Francis “Kiko” Pangilinan"
+        },
+        {
+          "segment_id": "S00232_P2",
+          "start_seconds": 10497.42,
+          "clock": "02:54:57",
+          "speaker_name": "Sen. Francis “Kiko” Pangilinan"
+        },
+        {
+          "segment_id": "S00232_P3",
+          "start_seconds": 10528.59,
+          "clock": "02:55:28",
+          "speaker_name": "Sen. Francis “Kiko” Pangilinan"
+        },
+        {
+          "segment_id": "S00234_P2",
+          "start_seconds": 10723.28,
+          "clock": "02:58:43",
+          "speaker_name": "Sen. Francis “Kiko” Pangilinan"
+        }
+      ],
+      "heading": "Vote 12",
+      "id": "P016",
+      "kind": "finding",
+      "text": "Senator Francis “Kiko” Pangilinan voted guilty on Article Two, citing repeated S A L N omissions, unexplained wealth and inadequate explanations of discrepancies between declared assets, tax records and bank balances. He argued that the Vice President's business interests violated constitutional restrictions and that GenCorp's contracts with the city government led by her brother created a conflict of interest."
+    },
+    {
+      "citations": [
+        {
+          "segment_id": "S50_G188_1",
+          "start_seconds": 10760.04,
+          "clock": "02:59:20",
+          "speaker_name": "Atty. Renato N. Bantug Jr."
+        },
+        {
+          "segment_id": "S00241",
+          "start_seconds": 10815.1,
+          "clock": "03:00:15",
+          "speaker_name": "Sen. Vicente C. Sotto III"
+        },
+        {
+          "segment_id": "S00241_P2",
+          "start_seconds": 10850.1,
+          "clock": "03:00:50",
+          "speaker_name": "Sen. Vicente C. Sotto III"
+        },
+        {
+          "segment_id": "S00246",
+          "start_seconds": 11041.0,
+          "clock": "03:04:01",
+          "speaker_name": "Sen. Vicente C. Sotto III"
+        },
+        {
+          "segment_id": "S00250",
+          "start_seconds": 11132.08,
+          "clock": "03:05:32",
+          "speaker_name": "Sen. Vicente C. Sotto III"
+        },
+        {
+          "segment_id": "S00251",
+          "start_seconds": 11149.23,
+          "clock": "03:05:49",
+          "speaker_name": "Sen. Vicente C. Sotto III"
+        },
+        {
+          "segment_id": "S00253",
+          "start_seconds": 11178.21,
+          "clock": "03:06:18",
+          "speaker_name": "Sen. Vicente C. Sotto III"
+        },
+        {
+          "segment_id": "S00257",
+          "start_seconds": 11243.12,
+          "clock": "03:07:23",
+          "speaker_name": "Sen. Vicente C. Sotto III"
+        },
+        {
+          "segment_id": "S00259",
+          "start_seconds": 11285.44,
+          "clock": "03:08:05",
+          "speaker_name": "Sen. Vicente C. Sotto III"
+        },
+        {
+          "segment_id": "S00264",
+          "start_seconds": 11337.75,
+          "clock": "03:08:57",
+          "speaker_name": "Sen. Vicente C. Sotto III"
+        }
+      ],
+      "heading": "Vote 13",
+      "id": "P017",
+      "kind": "finding",
+      "text": "Senator Vicente C. Sotto III voted guilty of betrayal of public trust under Article Two, saying the defense failed to corroborate its explanations for discrepancies between the respondent's S A L Ns and tax, regulatory and bank records. Citing sanctions against a court employee and a former chief justice, he argued that disclosure laws must apply equally and that an electoral mandate cannot excuse irregularities."
+    },
+    {
+      "citations": [
+        {
+          "segment_id": "S50_G216_1",
+          "start_seconds": 11358.66,
+          "clock": "03:09:18",
+          "speaker_name": "Atty. Renato N. Bantug Jr."
+        },
+        {
+          "segment_id": "S00268_P3",
+          "start_seconds": 11532.11,
+          "clock": "03:12:12",
+          "speaker_name": "Sen. Erwin Tulfo"
+        },
+        {
+          "segment_id": "S00268_P4",
+          "start_seconds": 11562.19,
+          "clock": "03:12:42",
+          "speaker_name": "Sen. Erwin Tulfo"
+        },
+        {
+          "segment_id": "S00269",
+          "start_seconds": 11605.67,
+          "clock": "03:13:25",
+          "speaker_name": "Sen. Erwin Tulfo"
+        },
+        {
+          "segment_id": "S00269_P2",
+          "start_seconds": 11636.66,
+          "clock": "03:13:56",
+          "speaker_name": "Sen. Erwin Tulfo"
+        },
+        {
+          "segment_id": "S00271_P3",
+          "start_seconds": 11800.33,
+          "clock": "03:16:40",
+          "speaker_name": "Sen. Erwin Tulfo"
+        }
+      ],
+      "heading": "Vote 14",
+      "id": "P018",
+      "kind": "finding",
+      "text": "Senator Erwin Tulfo voted guilty on Article Two, arguing that the respondent’s continued financial interests in businesses, particularly GenCorp and its Davao City government contracts, violated the Constitution’s restrictions on the vice president. He said the prohibition covered indirect financial interests regardless of personal involvement in managing companies or awarding contracts, and that she should have divested."
+    },
+    {
+      "citations": [
+        {
+          "segment_id": "S00272",
+          "start_seconds": 11833.96,
+          "clock": "03:17:13",
+          "speaker_name": "Atty. Renato N. Bantug Jr."
+        },
+        {
+          "segment_id": "S00273",
+          "start_seconds": 11847.65,
+          "clock": "03:17:27",
+          "speaker_name": "Sen. Raffy T. Tulfo"
+        },
+        {
+          "segment_id": "S00273_P2",
+          "start_seconds": 11878.23,
+          "clock": "03:17:58",
+          "speaker_name": "Sen. Raffy T. Tulfo"
+        },
+        {
+          "segment_id": "S00273_P3",
+          "start_seconds": 11906.66,
+          "clock": "03:18:26",
+          "speaker_name": "Sen. Raffy T. Tulfo"
+        },
+        {
+          "segment_id": "S00273_P4",
+          "start_seconds": 11939.61,
+          "clock": "03:18:59",
+          "speaker_name": "Sen. Raffy T. Tulfo"
+        },
+        {
+          "segment_id": "S00274",
+          "start_seconds": 11983.34,
+          "clock": "03:19:43",
+          "speaker_name": "Sen. Raffy T. Tulfo"
+        },
+        {
+          "segment_id": "S00274_P2",
+          "start_seconds": 12018.97,
+          "clock": "03:20:18",
+          "speaker_name": "Sen. Raffy T. Tulfo"
+        },
+        {
+          "segment_id": "S00275",
+          "start_seconds": 12064.869999999999,
+          "clock": "03:21:04",
+          "speaker_name": "Sen. Raffy T. Tulfo"
+        },
+        {
+          "segment_id": "S00277",
+          "start_seconds": 12103.0,
+          "clock": "03:21:43",
+          "speaker_name": "Sen. Raffy T. Tulfo"
+        },
+        {
+          "segment_id": "S00280",
+          "start_seconds": 12122.96,
+          "clock": "03:22:02",
+          "speaker_name": "Sen. Raffy T. Tulfo"
+        },
+        {
+          "segment_id": "S00281",
+          "start_seconds": 12137.25,
+          "clock": "03:22:17",
+          "speaker_name": "Sen. Raffy T. Tulfo"
+        },
+        {
+          "segment_id": "S00281_P2",
+          "start_seconds": 12170.04,
+          "clock": "03:22:50",
+          "speaker_name": "Sen. Raffy T. Tulfo"
+        },
+        {
+          "segment_id": "S00281_P3",
+          "start_seconds": 12214.51,
+          "clock": "03:23:34",
+          "speaker_name": "Sen. Raffy T. Tulfo"
+        }
+      ],
+      "heading": "Vote 15",
+      "id": "P019",
+      "kind": "finding",
+      "text": "Senator Raffy T. Tulfo voted to convict on Article Two, citing unexplained wealth, undeclared assets and retained business interests, and finding the defense’s explanations inadequate. He urged the same S A L N accountability applied to a former chief justice and a court interpreter, and rejected the defense’s argument that removal would undo the voters’ will, describing impeachment as a constitutional means of accountability."
+    },
+    {
+      "citations": [
+        {
+          "segment_id": "S00282",
+          "start_seconds": 12267.08,
+          "clock": "03:24:27",
+          "speaker_name": "Atty. Renato N. Bantug Jr."
+        },
+        {
+          "segment_id": "S00301",
+          "start_seconds": 12873.0,
+          "clock": "03:34:33",
+          "speaker_name": "Sen. Joel Villanueva"
+        },
+        {
+          "segment_id": "S00302",
+          "start_seconds": 12891.16,
+          "clock": "03:34:51",
+          "speaker_name": "Sen. Joel Villanueva"
+        },
+        {
+          "segment_id": "S00303",
+          "start_seconds": 12948.49,
+          "clock": "03:35:48",
+          "speaker_name": "Sen. Joel Villanueva"
+        },
+        {
+          "segment_id": "S00303_P2",
+          "start_seconds": 12981.69,
+          "clock": "03:36:21",
+          "speaker_name": "Sen. Joel Villanueva"
+        },
+        {
+          "segment_id": "S00305",
+          "start_seconds": 13016.98,
+          "clock": "03:36:56",
+          "speaker_name": "Sen. Joel Villanueva"
+        },
+        {
+          "segment_id": "S00308",
+          "start_seconds": 13072.62,
+          "clock": "03:37:52",
+          "speaker_name": "Sen. Joel Villanueva"
+        },
+        {
+          "segment_id": "S00308_P2",
+          "start_seconds": 13104.0,
+          "clock": "03:38:24",
+          "speaker_name": "Sen. Joel Villanueva"
+        },
+        {
+          "segment_id": "S00309",
+          "start_seconds": 13186.93,
+          "clock": "03:39:46",
+          "speaker_name": "Sen. Joel Villanueva"
+        },
+        {
+          "segment_id": "S00312",
+          "start_seconds": 13258.95,
+          "clock": "03:40:58",
+          "speaker_name": "Sen. Joel Villanueva"
+        },
+        {
+          "segment_id": "S00319",
+          "start_seconds": 13459.29,
+          "clock": "03:44:19",
+          "speaker_name": "Sen. Joel Villanueva"
+        },
+        {
+          "segment_id": "S50_G259_1",
+          "start_seconds": 13485.38,
+          "clock": "03:44:45",
+          "speaker_name": "Sen. Joel Villanueva"
+        },
+        {
+          "segment_id": "S00320",
+          "start_seconds": 13489.79,
+          "clock": "03:44:49",
+          "speaker_name": "Sen. Joel Villanueva"
+        }
+      ],
+      "heading": "Vote 16",
+      "id": "P020",
+      "kind": "finding",
+      "text": "Senator Joel Villanueva voted guilty on Article Two, citing the duty to disclose spousal assets and the constitutional ban on the Vice President’s business participation through a directorship. He rejected the prosecution’s eight hundred seventeen point eight seven million peso calculation but highlighted five hundred sixty-eight million pesos in Calie eighty-eight inflows he said remained unexplained, arguing that truthful asset disclosure was required regardless of whether wealth was lawful."
+    },
+    {
+      "citations": [
+        {
+          "segment_id": "S00321",
+          "start_seconds": 13496.88,
+          "clock": "03:44:56",
+          "speaker_name": "Atty. Renato N. Bantug Jr."
+        },
+        {
+          "segment_id": "S00328_P2",
+          "start_seconds": 13777.17,
+          "clock": "03:49:37",
+          "speaker_name": "Sen. Camille Villar"
+        },
+        {
+          "segment_id": "S00328_P3",
+          "start_seconds": 13805.78,
+          "clock": "03:50:05",
+          "speaker_name": "Sen. Camille Villar"
+        },
+        {
+          "segment_id": "S00329",
+          "start_seconds": 13829.71,
+          "clock": "03:50:29",
+          "speaker_name": "Sen. Camille Villar"
+        },
+        {
+          "segment_id": "S00330",
+          "start_seconds": 13852.44,
+          "clock": "03:50:52",
+          "speaker_name": "Sen. Camille Villar"
+        },
+        {
+          "segment_id": "S00331",
+          "start_seconds": 13942.84,
+          "clock": "03:52:22",
+          "speaker_name": "Sen. Camille Villar"
+        },
+        {
+          "segment_id": "S00332",
+          "start_seconds": 13975.93,
+          "clock": "03:52:55",
+          "speaker_name": "Sen. Camille Villar"
+        }
+      ],
+      "heading": "Vote 17",
+      "id": "P021",
+      "kind": "finding",
+      "text": "Senator Camille Villar voted not guilty, saying the evidence was insufficient and suspicion, outrage and assumptions could not substitute for proof. She argued that overturning the Vice President's electoral mandate required stronger evidence, while stressing that accountability must be exercised with fairness, due process and impartiality."
+    },
+    {
+      "citations": [
+        {
+          "segment_id": "S50_G272_1",
+          "start_seconds": 14034.9,
+          "clock": "03:53:54",
+          "speaker_name": "Atty. Renato N. Bantug Jr."
+        },
+        {
+          "segment_id": "S50_G272_2",
+          "start_seconds": 14051.8,
+          "clock": "03:54:11",
+          "speaker_name": "Sen. Mark A. Villar"
+        }
+      ],
+      "heading": "Vote 18",
+      "id": "P022",
+      "kind": "finding",
+      "text": "Senator Mark A. Villar voted guilty."
+    },
+    {
+      "citations": [
+        {
+          "segment_id": "S50_G272_3",
+          "start_seconds": 14068.09,
+          "clock": "03:54:28",
+          "speaker_name": "Atty. Renato N. Bantug Jr."
+        },
+        {
+          "segment_id": "S00333",
+          "start_seconds": 14069.74,
+          "clock": "03:54:29",
+          "speaker_name": "Atty. Renato N. Bantug Jr."
+        },
+        {
+          "segment_id": "S00334",
+          "start_seconds": 14081.42,
+          "clock": "03:54:41",
+          "speaker_name": "Sen. Juan Miguel “Migz” F. Zubiri"
+        },
+        {
+          "segment_id": "S00337",
+          "start_seconds": 14151.5,
+          "clock": "03:55:51",
+          "speaker_name": "Sen. Juan Miguel “Migz” F. Zubiri"
+        },
+        {
+          "segment_id": "S00337_P2",
+          "start_seconds": 14182.48,
+          "clock": "03:56:22",
+          "speaker_name": "Sen. Juan Miguel “Migz” F. Zubiri"
+        },
+        {
+          "segment_id": "S00337_P3",
+          "start_seconds": 14226.619999999999,
+          "clock": "03:57:06",
+          "speaker_name": "Sen. Juan Miguel “Migz” F. Zubiri"
+        },
+        {
+          "segment_id": "S00337_P4",
+          "start_seconds": 14260.880000000001,
+          "clock": "03:57:40",
+          "speaker_name": "Sen. Juan Miguel “Migz” F. Zubiri"
+        },
+        {
+          "segment_id": "S00337_P5",
+          "start_seconds": 14291.02,
+          "clock": "03:58:11",
+          "speaker_name": "Sen. Juan Miguel “Migz” F. Zubiri"
+        },
+        {
+          "segment_id": "S50_G277_1",
+          "start_seconds": 14391.65,
+          "clock": "03:59:51",
+          "speaker_name": "Sen. Juan Miguel “Migz” F. Zubiri"
+        },
+        {
+          "segment_id": "S00340_P3",
+          "start_seconds": 14487.54,
+          "clock": "04:01:27",
+          "speaker_name": "Sen. Juan Miguel “Migz” F. Zubiri"
+        },
+        {
+          "segment_id": "S00341",
+          "start_seconds": 14505.29,
+          "clock": "04:01:45",
+          "speaker_name": "Sen. Juan Miguel “Migz” F. Zubiri"
+        },
+        {
+          "segment_id": "S00341_P2",
+          "start_seconds": 14543.88,
+          "clock": "04:02:23",
+          "speaker_name": "Sen. Juan Miguel “Migz” F. Zubiri"
+        },
+        {
+          "segment_id": "S00343",
+          "start_seconds": 14633.02,
+          "clock": "04:03:53",
+          "speaker_name": "Sen. Juan Miguel “Migz” F. Zubiri"
+        },
+        {
+          "segment_id": "S00343_P2",
+          "start_seconds": 14664.76,
+          "clock": "04:04:24",
+          "speaker_name": "Sen. Juan Miguel “Migz” F. Zubiri"
+        },
+        {
+          "segment_id": "S00343_P3",
+          "start_seconds": 14701.6,
+          "clock": "04:05:01",
+          "speaker_name": "Sen. Juan Miguel “Migz” F. Zubiri"
+        },
+        {
+          "segment_id": "S00345",
+          "start_seconds": 14750.78,
+          "clock": "04:05:50",
+          "speaker_name": "Sen. Juan Miguel “Migz” F. Zubiri"
+        },
+        {
+          "segment_id": "S00346",
+          "start_seconds": 14793.68,
+          "clock": "04:06:33",
+          "speaker_name": "Sen. Juan Miguel “Migz” F. Zubiri"
+        }
+      ],
+      "heading": "Vote 19",
+      "id": "P023",
+      "kind": "finding",
+      "text": "Senator Juan Miguel “Migz” F. Zubiri voted guilty on Article Two, citing GenCorp income and contracts, S A L N discrepancies and unexplained Calie eighty-eight receipts that he said raised national security concerns. He rejected ignorance of spousal finances as an explanation and said he likely would have acquitted on bribery and grave threats and sedition, but conscience outweighed regional and political pressure."
+    },
+    {
+      "citations": [
+        {
+          "segment_id": "S00347",
+          "start_seconds": 14885.13,
+          "clock": "04:08:05",
+          "speaker_name": "Atty. Renato N. Bantug Jr."
+        },
+        {
+          "segment_id": "S00350_P3",
+          "start_seconds": 15077.76,
+          "clock": "04:11:17",
+          "speaker_name": "Sen. Sherwin T. Gatchalian"
+        },
+        {
+          "segment_id": "S00354_P2",
+          "start_seconds": 15310.69,
+          "clock": "04:15:10",
+          "speaker_name": "Sen. Sherwin T. Gatchalian"
+        },
+        {
+          "segment_id": "S00354_P6",
+          "start_seconds": 15441.08,
+          "clock": "04:17:21",
+          "speaker_name": "Sen. Sherwin T. Gatchalian"
+        },
+        {
+          "segment_id": "S00356",
+          "start_seconds": 15562.29,
+          "clock": "04:19:22",
+          "speaker_name": "Sen. Sherwin T. Gatchalian"
+        },
+        {
+          "segment_id": "S00357",
+          "start_seconds": 15635.76,
+          "clock": "04:20:35",
+          "speaker_name": "Sen. Sherwin T. Gatchalian"
+        },
+        {
+          "segment_id": "S00357_P2",
+          "start_seconds": 15675.97,
+          "clock": "04:21:15",
+          "speaker_name": "Sen. Sherwin T. Gatchalian"
+        },
+        {
+          "segment_id": "S00359_P3",
+          "start_seconds": 15794.1,
+          "clock": "04:23:14",
+          "speaker_name": "Sen. Sherwin T. Gatchalian"
+        },
+        {
+          "segment_id": "S00360_P2",
+          "start_seconds": 15883.77,
+          "clock": "04:24:43",
+          "speaker_name": "Sen. Sherwin T. Gatchalian"
+        }
+      ],
+      "heading": "Vote 20",
+      "id": "P024",
+      "kind": "finding",
+      "text": "Senator Sherwin T. Gatchalian voted guilty of culpable violation of the Constitution and betrayal of public trust, citing repeated, substantial S A L N underdeclarations from twenty twenty-two through twenty twenty-five and continued membership on a private corporation’s board. He rejected incomplete information and lack of conflict of interest as explanations, arguing that truthful disclosure and the constitutional prohibition on business participation bound the Vice President."
+    },
+    {
+      "citations": [
+        {
+          "segment_id": "S00364",
+          "start_seconds": 16008.66,
+          "clock": "04:26:48",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S00365",
+          "start_seconds": 16034.68,
+          "clock": "04:27:14",
+          "speaker_name": "Atty. Renato N. Bantug Jr."
+        },
+        {
+          "segment_id": "S00365_P2",
+          "start_seconds": 16074.26,
+          "clock": "04:27:54",
+          "speaker_name": "Atty. Renato N. Bantug Jr."
+        },
+        {
+          "segment_id": "S00366",
+          "start_seconds": 16102.03,
+          "clock": "04:28:22",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S00367",
+          "start_seconds": 16136.99,
+          "clock": "04:28:56",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        }
+      ],
+      "heading": "Closing the court",
+      "id": "P025",
+      "kind": "finding",
+      "text": "Clerk of Court Attorney Renato N. Bantug Jr. read the judgment. Escudero ordered certified copies sent to Duterte, her counsel, the House of Representatives, the Office of the President, the Civil Service Commission and the Commission on Elections. He closed the trial and adjourned the court sine die."
+    },
+    {
+      "citations": [
+        {
+          "segment_id": "S00037_P2",
+          "start_seconds": 1884.18,
+          "clock": "00:31:24",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S00361",
+          "start_seconds": 15936.28,
+          "clock": "04:25:36",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S00366",
+          "start_seconds": 16102.03,
+          "clock": "04:28:22",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S00023",
+          "start_seconds": 1055.45,
+          "clock": "00:17:35",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        },
+        {
+          "segment_id": "S50_G018_1",
+          "start_seconds": 1089.97,
+          "clock": "00:18:09",
+          "speaker_name": "Sen. Francis \"Chiz\" G. Escudero"
+        }
+      ],
+      "heading": "Records after judgment",
+      "id": "P026",
+      "kind": "finding",
+      "text": "Senators could still submit extended written explanations for the journal. The judgment was to be entered in the journal and deposited with the Senate Secretary. Confidential financial records and sealed waivers remained under seal, with exceptional access requiring the Senate President's authorization on lawful and justifiable grounds."
+    },
+    {
+      "citations": [],
+      "heading": "Closing",
+      "id": "P027",
+      "kind": "outro",
+      "text": "Each substantive point in this overview links to the reviewed transcript and the official Senate video. This has been the December 17, 2026 audio overview."
+    }
+  ],
+  "title": "The Article Two verdict and the disputed conviction threshold"
+}
